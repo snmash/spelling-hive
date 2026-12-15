@@ -1,0 +1,947 @@
+{"id": "ui:hello", "text": "Hi! Welcome to the hive. Let's make some honey!", "asr": "Hi, welcome to the hive. Let's make some honey.", "ratio": 1.0, "ps": "hˈI! wˈɛlkəm tə ðə hˈIv. lˈɛts mˌAk sˌʌm hˈʌni!", "dur": 2.87}
+{"id": "ui:back", "text": "Welcome back! Let's make some honey.", "asr": "Welcome back. Let's make some honey.", "ratio": 1.0, "ps": "wˈɛlkəm bˈæk! lˈɛts mˌAk sˌʌm hˈʌni.", "dur": 1.97}
+{"id": "ui:home_help", "text": "Tap the big yellow button to play.", "asr": "Tap the big yellow button to play.", "ratio": 1.0, "ps": "tˈæp ðə bˈɪɡ jˈɛlO bˈʌtn tə plˈA.", "dur": 1.81}
+{"id": "ui:place_intro", "text": "Let's find out what you already know. I will say a word. You tap the letters to spell it.", "asr": "Let's find out what you already know. I will say a word. You tap the letters to spell it.", "ratio": 1.0, "ps": "lˈɛts fˈInd ˈWt wˌʌt ju ˌɔlɹˈɛdi nˈO. ˌI wɪl sˈA ɐ wˈɜɹd. jˌu tˈæp ðə lˈɛTəɹz tə spˈɛl ɪt.", "dur": 4.89}
+{"id": "ui:place_done", "text": "Great spelling! Now I know just where to start.", "asr": "Great spelling, now I know just where to start.", "ratio": 1.0, "ps": "ɡɹˈAt spˈɛlɪŋ! nˈW ˌI nˈO ʤˈʌst wˌɛɹ tə stˈɑɹt.", "dur": 2.42}
+{"id": "ui:tut_listen", "text": "Listen to the word.", "asr": "Listen to the word.", "ratio": 1.0, "ps": "lˈɪsᵊn tə ðə wˈɜɹd.", "dur": 1.1}
+{"id": "ui:tut_tap", "text": "Now tap the letters to spell it. Start with the first sound.", "asr": "Now tap the letters to spell it. Start with the first sound.", "ratio": 1.0, "ps": "nˈW tˈæp ðə lˈɛTəɹz tə spˈɛl ɪt. stˈɑɹt wɪð ðə fˈɜɹst sˈWnd.", "dur": 3.27}
+{"id": "ui:build_help", "text": "Tap the letters to spell the word. Tap the speaker to hear it again. Tap the turtle to hear it slowly.", "asr": "Tap the letters to spell the word. Tap the speaker to hear it again. Tap the turtle to hear it slowly.", "ratio": 1.0, "ps": "tˈæp ðə lˈɛTəɹz tə spˈɛl ðə wˈɜɹd. tˈæp ðə spˈikəɹ tə hˈɪɹ ɪt əɡˈɛn. tˈæp ðə tˈɜɹTᵊl tə hˈɪɹ ɪt slˈOli.", "dur": 6.09}
+{"id": "ui:bee_intro", "text": "Time to spell like a spelling bee! Spell the whole word, all by yourself. Then tap the green check.", "asr": "Time to spell like a spelling bee. Spell the whole word all by yourself, then tap the green check.", "ratio": 1.0, "ps": "tˈIm tə spˈɛl lˈIk ɐ spˈɛlɪŋ bˈi! spˈɛl ðə hˈOl wˈɜɹd, ˈɔl bI jəɹsˈɛlf. ðˈɛn tˈæp ðə ɡɹˈin ʧˈɛk.", "dur": 5.86}
+{"id": "ui:bee_help", "text": "Spell the whole word. Then tap the green check. Tap the arrow to erase a letter.", "asr": "Spell the whole word, then tap the green check. Tap the arrow to erase a letter.", "ratio": 1.0, "ps": "spˈɛl ðə hˈOl wˈɜɹd. ðˈɛn tˈæp ðə ɡɹˈin ʧˈɛk. tˈæp ði ˈɛɹO tʊ əɹˈAs ɐ lˈɛTəɹ.", "dur": 4.78}
+{"id": "ui:sleepy", "text": "A sleepy bee! Spell its word to wake it up.", "asr": "A sleepy bee, spell its word to wake it up.", "ratio": 1.0, "ps": "ɐ slˈipi bˈi! spˈɛl ɪts wˈɜɹd tə wˈAk ɪt ˌʌp.", "dur": 2.57}
+{"id": "ui:woke", "text": "You woke up the bee!", "asr": "You woke up the bee.", "ratio": 1.0, "ps": "jˌu wˈOk ˌʌp ðə bˈi!", "dur": 1.02}
+{"id": "ui:almost", "text": "Almost! Let's build it together.", "asr": "Almost, let's build it together.", "ratio": 1.0, "ps": "ˈɔlmOst! lˈɛts bˈɪld ɪt təɡˈɛðəɹ.", "dur": 1.9}
+{"id": "ui:try1", "text": "Try a different letter.", "asr": "Try a different letter.", "ratio": 1.0, "ps": "tɹˈI ɐ dˈɪfəɹənt lˈɛTəɹ.", "dur": 1.22}
+{"id": "ui:try2", "text": "Listen again.", "asr": "Listen again.", "ratio": 1.0, "ps": "jˌu spˈɛld ðə wˈɜɹd! lˈɪsᵊn əɡˈɛn.", "dur": 0.82}
+{"id": "ui:try3", "text": "Not that one. Try again.", "asr": "Not that one. Try again.", "ratio": 1.0, "ps": "nˌɑt ðˈæt wˈʌn. tɹˈI əɡˈɛn.", "dur": 1.48}
+{"id": "ui:hint", "text": "Tap the glowing letter.", "asr": "Tap the glowing letter.", "ratio": 1.0, "ps": "tˈæp ðə ɡlˈOɪŋ lˈɛTəɹ.", "dur": 1.25}
+{"id": "ui:p1", "text": "Great job!", "asr": "Great job!", "ratio": 1.0, "ps": "jˌu spˈɛld ðə wˈɜɹd! ɡɹˈAt ʤˈɑb!", "dur": 0.74}
+{"id": "ui:p2", "text": "You got it!", "asr": "You got it.", "ratio": 1.0, "ps": "jˌu spˈɛld ðə wˈɜɹd! jˌu ɡɑt ɪt!", "dur": 0.67}
+{"id": "ui:p3", "text": "Super spelling!", "asr": "Super spelling", "ratio": 1.0, "ps": "jˌu spˈɛld ðə wˈɜɹd! sˈupəɹ spˈɛlɪŋ!", "dur": 0.96}
+{"id": "ui:p4", "text": "Sweet as honey!", "asr": "Sweet as honey", "ratio": 1.0, "ps": "jˌu spˈɛld ðə wˈɜɹd! swˈit æz hˈʌni!", "dur": 0.95}
+{"id": "ui:p5", "text": "Wonderful!", "asr": "Wonderful.", "ratio": 1.0, "ps": "jˌu spˈɛld ðə wˈɜɹd! wˈʌndəɹfᵊl!", "dur": 0.7}
+{"id": "ui:p6", "text": "You did it!", "asr": "You did it!", "ratio": 1.0, "ps": "jˌu spˈɛld ðə wˈɜɹd! jˌu dˈɪd ɪt!", "dur": 0.66}
+{"id": "ui:p7", "text": "Buzz, buzz! Well done!", "asr": "Buzz buzz well done", "ratio": 1.0, "ps": "bˈʌz, bˈʌz! wˈɛl dˈʌn!", "dur": 1.43}
+{"id": "ui:p8", "text": "Perfect!", "asr": "Perfect", "ratio": 1.0, "ps": "jˌu spˈɛld ðə wˈɜɹd! pˈɜɹfəkt!", "dur": 0.7}
+{"id": "ui:h1", "text": "Good fixing!", "asr": "Good fixing", "ratio": 1.0, "ps": "jˌu spˈɛld ðə wˈɜɹd! ɡˈʊd fˈɪksɪŋ!", "dur": 0.78}
+{"id": "ui:h2", "text": "You kept trying. Nice work!", "asr": "You kept trying, nice work.", "ratio": 1.0, "ps": "jˌu kˈɛpt tɹˈIɪŋ. nˈIs wˈɜɹk!", "dur": 1.74}
+{"id": "ui:h3", "text": "There it is!", "asr": "There it is.", "ratio": 1.0, "ps": "jˌu spˈɛld ðə wˈɜɹd! ðˌɛɹ ɪt ɪz!", "dur": 0.76}
+{"id": "ui:heart", "text": "You know this word by heart!", "asr": "You know this word by heart.", "ratio": 1.0, "ps": "jˌu nˈO ðɪs wˈɜɹd bI hˈɑɹt!", "dur": 1.4}
+{"id": "ui:stretch", "text": "Here comes a tricky one. Just try your best!", "asr": "Here comes a tricky one, just try your best.", "ratio": 1.0, "ps": "hˈɪɹ kˈʌmz ɐ tɹˈɪki wˈʌn. ʤˈʌst tɹˈI jʊɹ bˈɛst!", "dur": 2.42}
+{"id": "ui:end1", "text": "All done! Look at all that honey!", "asr": "All done, look at all that honey.", "ratio": 1.0, "ps": "ˈɔl dˈʌn! lˈʊk æt ˈɔl ðˈæt hˈʌni!", "dur": 1.77}
+{"id": "ui:end2", "text": "The hive is growing. See you next time!", "asr": "The hive is growing, see you next time.", "ratio": 1.0, "ps": "ðə hˈIv ɪz ɡɹˈOɪŋ. sˈi ju nˈɛkst tˈIm!", "dur": 2.11}
+{"id": "ui:levelup", "text": "You opened a new honeycomb! A new bee friend came to say hello.", "asr": "You opened a new honeycomb. A new bee friend came to say hello.", "ratio": 1.0, "ps": "jˌu ˈOpᵊnd ɐ nˈu hˈʌnikˌOm! ɐ nˈu bˈi fɹˈɛnd kˈAm tə sˈA həlˈO.", "dur": 3.72}
+{"id": "ui:lesson_intro", "text": "The queen bee has a secret to share.", "asr": "The queen bee has a secret to share.", "ratio": 1.0, "ps": "ðə kwˈin bˈi hæz ɐ sˈikɹət tə ʃˈɛɹ.", "dur": 2.02}
+{"id": "ui:lesson_done", "text": "Now you know the queen's secret!", "asr": "Now you know the queen's secret.", "ratio": 1.0, "ps": "nˈW ju nˈO ðə kwˈinz sˈikɹət!", "dur": 1.6}
+{"id": "ui:lesson_wrong", "text": "Not quite. Try another one.", "asr": "Not quite, try another one.", "ratio": 1.0, "ps": "nˌɑt kwˈIt. tɹˈI ənˈʌðəɹ wˈʌn.", "dur": 1.77}
+{"id": "ui:tap_next", "text": "Tap the arrow to keep going.", "asr": "Tap the arrow to keep going.", "ratio": 1.0, "ps": "tˈæp ði ˈɛɹO tə kˈip ɡˈOɪŋ.", "dur": 1.53}
+{"id": "ls:vowels_0", "text": "These five letters are the vowels. A, E, I, O, U. In our hive, the vowels are golden, like honey.", "asr": "These five letters are the vowels. A-E-I-O-U. In our hive, the vowels are golden like honey.", "ratio": 0.83, "ps": "ðˌiz fˈIv lˈɛTəɹz ɑɹ ðə vˈWᵊlz. ˈA, ˈi, ˈI, ˈO, jˈu. ɪn ˌWəɹ hˈIv, ðə vˈWᵊlz ɑɹ ɡˈOldən, lˈIk hˈʌni.", "dur": 6.58}
+{"id": "ls:vowels_1", "text": "Every word needs a vowel. Look. Cat has A in the middle.", "asr": "Every word needs a vowel. Look, cat has A in the middle.", "ratio": 1.0, "ps": "ˈɛvəɹi wˈɜɹd nˈidz ɐ vˈWᵊl. lˈʊk. kˈæt hˈæz ˈA ɪn ðə mˈɪdᵊl.", "dur": 3.56}
+{"id": "ls:vowels_2", "text": "Which one of these is a vowel?", "asr": "Which one of these is a vowel?", "ratio": 1.0, "ps": "wˌɪʧ wˈʌn ʌv ðiz ɪz ɐ vˈWᵊl?", "dur": 1.5}
+{"id": "ls:vowels_2a", "text": "Yes! O is a vowel.", "asr": "Yes, O is a vowel.", "ratio": 1.0, "ps": "jˈɛs! ˈO ɪz ɐ vˈWᵊl.", "dur": 1.37}
+{"id": "ls:vowels_3", "text": "Tap the vowel in the word sun.", "asr": "Tap the vowel in the word \"sun.\"", "ratio": 1.0, "ps": "tˈæp ðə vˈWᵊl ɪn ðə wˈɜɹd sˈʌn.", "dur": 1.6}
+{"id": "ls:vowels_3a", "text": "That's it! U is the vowel in sun.", "asr": "That's it. You is the vowel and son.", "ratio": 0.62, "ps": "ðˈæts ɪt! jˈu ɪz ðə vˈWᵊl ɪn sˈʌn.", "dur": 2.04}
+{"id": "ls:vowels_4", "text": "When you spell, listen for the vowel hiding in the middle.", "asr": "When you spell, listen for the vowel hiding in the middle.", "ratio": 1.0, "ps": "wˌɛn ju spˈɛl, lˈɪsᵊn fɔɹ ðə vˈWᵊl hˈIdɪŋ ɪn ðə mˈɪdᵊl.", "dur": 2.87}
+{"id": "ls:c-k_0", "text": "C and K can make the very same sound. So how do we pick?", "asr": "C and K can make the very same sound, so how do we pick?", "ratio": 1.0, "ps": "sˈi ænd kˈA kæn mˌAk ðə vˈɛɹi sˈAm sˈWnd. sˌO hˌW dˈu wi pˈɪk?", "dur": 3.6}
+{"id": "ls:c-k_1", "text": "K goes in front of E and I. Like kit, and keg.", "asr": "K goes in front of E and I, like Kit and Keg.", "ratio": 1.0, "ps": "kˈA ɡˈOz ɪn fɹˈʌnt ʌv ˈi ænd ˈI. lˈIk kˈɪt, ænd kˈɛɡ.", "dur": 3.17}
+{"id": "ls:c-k_2", "text": "C goes in front of A, O, and U. Like cat, cot, and cup.", "asr": "C goes in front of A, O, and U, like cat, cot, and cup.", "ratio": 1.0, "ps": "sˈi ɡˈOz ɪn fɹˈʌnt ʌv ˈA, ˈO, ænd jˈu. lˈIk kˈæt, kˈɑt, ænd kˈʌp.", "dur": 4.08}
+{"id": "ls:c-k_3", "text": "Which letter starts the word kid?", "asr": "Which letter starts the word \"kid\"?", "ratio": 1.0, "ps": "wˌɪʧ lˈɛTəɹ stˈɑɹts ðə wˈɜɹd kˈɪd?", "dur": 1.77}
+{"id": "ls:c-k_3a", "text": "Yes! K goes before I.", "asr": "Yes, K goes before I.", "ratio": 1.0, "ps": "jˈɛs! kˈA ɡˈOz bəfˈɔɹ ˈI.", "dur": 1.67}
+{"id": "ls:c-k_4", "text": "Which letter starts the word cup?", "asr": "Which letter starts the word cup?", "ratio": 1.0, "ps": "wˌɪʧ lˈɛTəɹ stˈɑɹts ðə wˈɜɹd kˈʌp?", "dur": 1.75}
+{"id": "ls:c-k_4a", "text": "Yes! C goes before U.", "asr": "Yes, Z goes before you.", "ratio": 0.6, "ps": "jˈɛs! sˈi ɡˈOz bəfˈɔɹ jˈu.", "dur": 1.62}
+{"id": "ls:c-k_5", "text": "Which letter starts the word cat?", "asr": "Which letter starts the word \"cat\"?", "ratio": 1.0, "ps": "wˌɪʧ lˈɛTəɹ stˈɑɹts ðə wˈɜɹd kˈæt?", "dur": 1.76}
+{"id": "ls:c-k_5a", "text": "You got it. C goes before A.", "asr": "You got it. C goes before A.", "ratio": 1.0, "ps": "jˌu ɡɑt ɪt. sˈi ɡˈOz bəfˈɔɹ ˈA.", "dur": 1.91}
+{"id": "ls:c-k_6", "text": "Remember. K before E and I. C before A, O, and U.", "asr": "Remember K before E and I, C before A, O and U.", "ratio": 1.0, "ps": "ɹəmˈɛmbəɹ. kˈA bəfˈɔɹ ˈi ænd ˈI. sˈi bəfˈɔɹ ˈA, ˈO, ænd jˈu.", "dur": 4.04}
+{"id": "ls:ck_0", "text": "At the end of a short word, right after a short vowel, we use C and K together. Two letters, one sound.", "asr": "At the end of a short word, right after a short vowel, we use C and K together. Two letters, one sound.", "ratio": 1.0, "ps": "ˌæt ði ˈɛnd ʌv ɐ ʃˈɔɹt wˈɜɹd, ɹˈIt ˈæftəɹ ɐ ʃˈɔɹt vˈWᵊl, wi jˈuz sˈi ænd kˈA təɡˈɛðəɹ. tˈu lˈɛTəɹz, wˈʌn sˈWnd.", "dur": 6.75}
+{"id": "ls:ck_1", "text": "Duck. Sock. Rock. They all end with C K.", "asr": "Duck, Sock, Rock, they all end with CK.", "ratio": 0.82, "ps": "dˈʌk. sˈɑk. ɹˈɑk. ðˌA ˈɔl ˈɛnd wɪð sˈi kˈA.", "dur": 2.83}
+{"id": "ls:ck_2", "text": "How does the word lock end?", "asr": "How does the word lock end?", "ratio": 1.0, "ps": "hˌW dˈʌz ðə wˈɜɹd lˈɑk ˈɛnd?", "dur": 1.53}
+{"id": "ls:ck_2a", "text": "Yes! Lock ends with C K.", "asr": "Yes, lock ends with CK.", "ratio": 0.73, "ps": "jˈɛs! lˈɑk ˈɛndz wɪð sˈi kˈA.", "dur": 1.84}
+{"id": "ls:ck_3", "text": "How does the word neck end?", "asr": "How does the word neck end?", "ratio": 1.0, "ps": "hˌW dˈʌz ðə wˈɜɹd nˈɛk ˈɛnd?", "dur": 1.49}
+{"id": "ls:ck_3a", "text": "Right! Neck ends with C K.", "asr": "Right neck ends with CK.", "ratio": 0.73, "ps": "ɹˈIt! nˈɛk ˈɛndz wɪð sˈi kˈA.", "dur": 1.64}
+{"id": "ls:ck_4", "text": "A short vowel, and then that sound at the end? Use C K.", "asr": "A short vowel and then that sound at the end. Use C-K.", "ratio": 0.88, "ps": "ɐ ʃˈɔɹt vˈWᵊl, ænd ðˈɛn ðˈæt sˈWnd æt ði ˈɛnd? jˈuz sˈi kˈA.", "dur": 3.4}
+{"id": "ls:doubles_0", "text": "Some letters bring a twin to the end of a short word. F, L, S, and Z.", "asr": "Some letters bring a twin to the end of a short word. F, L, S, and Z.", "ratio": 1.0, "ps": "sˌʌm lˈɛTəɹz bɹˈɪŋ ɐ twˈɪn tə ði ˈɛnd ʌv ɐ ʃˈɔɹt wˈɜɹd. ˈɛf, ˈɛl, ˈɛs, ænd zˈi.", "dur": 4.76}
+{"id": "ls:doubles_1", "text": "Bell ends with two L's. Kiss ends with two S's.", "asr": "Bell ends with two Ls. Kiss ends with two Ss.", "ratio": 0.8, "ps": "bˈɛl ˈɛndz wɪð tˈu ˈɛlz. kˈɪs ˈɛndz wɪð tˈu ˈɛsᵻz.", "dur": 3.41}
+{"id": "ls:doubles_2", "text": "Puff ends with two F's. Buzz ends with two Z's.", "asr": "Puff ends with two Fs. Buzz ends with two Zs.", "ratio": 0.8, "ps": "pˈʌf ˈɛndz wɪð tˈu ˈɛfs. bˈʌz ˈɛndz wɪð tˈu zˈiz.", "dur": 3.23}
+{"id": "ls:doubles_3", "text": "How does the word hill end?", "asr": "How does the word \"hill\" end?", "ratio": 1.0, "ps": "hˌW dˈʌz ðə wˈɜɹd hˈɪl ˈɛnd?", "dur": 1.46}
+{"id": "ls:doubles_3a", "text": "Yes! Hill has twin L's.", "asr": "Yes, Hill has twin L's.", "ratio": 1.0, "ps": "jˈɛs! hˈɪl hæz twˈɪn ˈɛlz.", "dur": 1.64}
+{"id": "ls:doubles_4", "text": "How does the word miss end?", "asr": "How does the word \"misend\"?", "ratio": 0.73, "ps": "hˌW dˈʌz ðə wˈɜɹd mˈɪs ˈɛnd?", "dur": 1.4}
+{"id": "ls:doubles_4a", "text": "Yes! Miss has twin S's.", "asr": "Yes, Miss has twin asses.", "ratio": 0.8, "ps": "jˈɛs! mˈɪs hæz twˈɪn ˈɛsᵻz.", "dur": 1.61}
+{"id": "ls:doubles_5", "text": "How does the word buzz end?", "asr": "How does the word \"buzz\" end?", "ratio": 1.0, "ps": "hˌW dˈʌz ðə wˈɜɹd bˈʌz ˈɛnd?", "dur": 1.44}
+{"id": "ls:doubles_5a", "text": "Yes! Buzz has twin Z's.", "asr": "Yes, Buzz has twin Z's.", "ratio": 1.0, "ps": "jˈɛs! bˈʌz hæz twˈɪn zˈiz.", "dur": 1.62}
+{"id": "ls:doubles_6", "text": "A short word, a short vowel, and then F, L, S, or Z? Bring the twin!", "asr": "A short word, a short vowel and then FLS or Z. Bring the twin.", "ratio": 0.87, "ps": "ɐ ʃˈɔɹt wˈɜɹd, ɐ ʃˈɔɹt vˈWᵊl, ænd ðˈɛn ˈɛf, ˈɛl, ˈɛs, ɔɹ zˈi? bɹˈɪŋ ðə twˈɪn!", "dur": 4.46}
+{"id": "ls:digraphs_0", "text": "Sometimes two letters hold hands, and make one brand new sound.", "asr": "Sometimes two letters hold hands and make one brand new sound.", "ratio": 1.0, "ps": "sˈʌmtˌImz tˈu lˈɛTəɹz hˈOld hˈændz, ænd mˌAk wˈʌn bɹˈænd nˈu sˈWnd.", "dur": 3.86}
+{"id": "ls:digraphs_1", "text": "S and H together start the word ship.", "asr": "S and H together start the wordship.", "ratio": 0.8, "ps": "ˈɛs ænd ˈAʧ təɡˈɛðəɹ stˈɑɹt ðə wˈɜɹd ʃˈɪp.", "dur": 2.13}
+{"id": "ls:digraphs_2", "text": "C and H together start the word chip.", "asr": "C and H together start the word chip.", "ratio": 1.0, "ps": "sˈi ænd ˈAʧ təɡˈɛðəɹ stˈɑɹt ðə wˈɜɹd ʧˈɪp.", "dur": 2.15}
+{"id": "ls:digraphs_3", "text": "T and H together start the word thin.", "asr": "T and H together start the word \"thin.\"", "ratio": 1.0, "ps": "tˈi ænd ˈAʧ təɡˈɛðəɹ stˈɑɹt ðə wˈɜɹd θˈɪn.", "dur": 2.2}
+{"id": "ls:digraphs_4", "text": "Which pair starts the word shop?", "asr": "Which pair starts the word shop?", "ratio": 1.0, "ps": "wˌɪʧ pˈɛɹ stˈɑɹts ðə wˈɜɹd ʃˈɑp?", "dur": 1.54}
+{"id": "ls:digraphs_4a", "text": "Yes! S H starts shop.", "asr": "Yes, SH starts shop.", "ratio": 0.67, "ps": "jˈɛs! ˈɛs ˈAʧ stˈɑɹts ʃˈɑp.", "dur": 1.54}
+{"id": "ls:digraphs_5", "text": "Which pair starts the word chin?", "asr": "Which pair starts the word chin?", "ratio": 1.0, "ps": "wˌɪʧ pˈɛɹ stˈɑɹts ðə wˈɜɹd ʧˈɪn?", "dur": 1.55}
+{"id": "ls:digraphs_5a", "text": "Yes! C H starts chin.", "asr": "Yes, CH starts chin.", "ratio": 0.67, "ps": "jˈɛs! sˈi ˈAʧ stˈɑɹts ʧˈɪn.", "dur": 1.52}
+{"id": "ls:digraphs_6", "text": "Which pair ends the word bath?", "asr": "Which pair ends the word \"bath\"?", "ratio": 1.0, "ps": "wˌɪʧ pˈɛɹ ˈɛndz ðə wˈɜɹd bˈæθ?", "dur": 1.54}
+{"id": "ls:digraphs_6a", "text": "Yes! T H ends bath.", "asr": "Yes, Th in bath.", "ratio": 0.44, "ps": "jˈɛs! tˈi ˈAʧ ˈɛndz bˈæθ.", "dur": 1.48}
+{"id": "ls:blends_0", "text": "Some words start with two consonants, side by side. You can hear both of them.", "asr": "Some words start with two consonants, side by side. You can hear both of them.", "ratio": 1.0, "ps": "sˌʌm wˈɜɹdz stˈɑɹt wɪð tˈu kˈɑnsənənts, sˈId bI sˈId. jˌu kæn hˈɪɹ bˈOθ ʌv ðˌɛm.", "dur": 4.92}
+{"id": "ls:blends_1", "text": "Stop starts with S, then T. Frog starts with F, then R.", "asr": "Stop starts with S then T. Frog starts with F then R.", "ratio": 1.0, "ps": "stˈɑp stˈɑɹts wɪð ˈɛs, ðˈɛn tˈi. fɹˈɔɡ stˈɑɹts wɪð ˈɛf, ðˈɛn ˈɑɹ.", "dur": 4.1}
+{"id": "ls:blends_2", "text": "Say the word slowly, and catch every sound. The turtle button can help you.", "asr": "Say the word slowly and catch every sound. The turtle button can help you.", "ratio": 1.0, "ps": "sˈA ðə wˈɜɹd slˈOli, ænd kˈɛʧ ˈɛvəɹi sˈWnd. ðə tˈɜɹTᵊl bˈʌtn kæn hˈɛlp ju.", "dur": 4.39}
+{"id": "ls:blends_3", "text": "What are the first two letters of the word flag?", "asr": "What are the first two letters of the word flag?", "ratio": 1.0, "ps": "wˌʌt ɑɹ ðə fˈɜɹst tˈu lˈɛTəɹz ʌv ðə wˈɜɹd flˈæɡ?", "dur": 2.17}
+{"id": "ls:blends_3a", "text": "Yes! Flag starts with F, L.", "asr": "Yes, flag starts with FL.", "ratio": 0.73, "ps": "jˈɛs! flˈæɡ stˈɑɹts wɪð ˈɛf, ˈɛl.", "dur": 1.85}
+{"id": "ls:blends_4", "text": "What are the first two letters of the word drum?", "asr": "What are the first two letters of the word drum?", "ratio": 1.0, "ps": "wˌʌt ɑɹ ðə fˈɜɹst tˈu lˈɛTəɹz ʌv ðə wˈɜɹd dɹˈʌm?", "dur": 2.14}
+{"id": "ls:blends_4a", "text": "Yes! Drum starts with D, R.", "asr": "Yes, drum starts with DR.", "ratio": 0.73, "ps": "jˈɛs! dɹˈʌm stˈɑɹts wɪð dˈi, ˈɑɹ.", "dur": 1.97}
+{"id": "ls:blends_5", "text": "What are the last two letters of the word jump?", "asr": "What are the last two letters of the word jump?", "ratio": 1.0, "ps": "wˌʌt ɑɹ ðə lˈæst tˈu lˈɛTəɹz ʌv ðə wˈɜɹd ʤˈʌmp?", "dur": 2.17}
+{"id": "ls:blends_5a", "text": "Yes! Jump ends with M, P.", "asr": "Yes, jump ends with MP.", "ratio": 0.73, "ps": "jˈɛs! ʤˈʌmp ˈɛndz wɪð ˈɛm, pˈi.", "dur": 1.85}
+{"id": "ls:ng_0", "text": "N and G together make the sound at the end of ring, and song.", "asr": "N and G together make the sound at the end of \"ring\" and \"song\".", "ratio": 1.0, "ps": "ˈɛn ænd ʤˈi təɡˈɛðəɹ mˌAk ðə sˈWnd æt ði ˈɛnd ʌv ɹˈɪŋ, ænd sˈɔŋ.", "dur": 3.39}
+{"id": "ls:ng_1", "text": "When you hear a K sound right after it, like in pink, and bank, we write N, then K.", "asr": "When you hear a K sound right after it, like in pink and bank, we write N then K.", "ratio": 1.0, "ps": "wˌɛn ju hˈɪɹ ɐ kˈA sˈWnd ɹˈIt ˈæftəɹ ɪt, lˈIk ɪn pˈɪŋk, ænd bˈæŋk, wi ɹˈIt ˈɛn, ðˈɛn kˈA.", "dur": 5.03}
+{"id": "ls:ng_2", "text": "How does the word king end?", "asr": "How does the word king end?", "ratio": 1.0, "ps": "hˌW dˈʌz ðə wˈɜɹd kˈɪŋ ˈɛnd?", "dur": 1.43}
+{"id": "ls:ng_2a", "text": "Yes! King ends with N G.", "asr": "Yes, king ends with NG.", "ratio": 0.73, "ps": "jˈɛs! kˈɪŋ ˈɛndz wɪð ˈɛn ʤˈi.", "dur": 1.7}
+{"id": "ls:ng_3", "text": "How does the word sink end?", "asr": "How does the word \"sync\" end?", "ratio": 0.83, "ps": "hˌW dˈʌz ðə wˈɜɹd sˈɪŋk ˈɛnd?", "dur": 1.46}
+{"id": "ls:ng_3a", "text": "Yes! Sink ends with N K.", "asr": "Yes, sync ends with nk.", "ratio": 0.55, "ps": "jˈɛs! sˈɪŋk ˈɛndz wɪð ˈɛn kˈA.", "dur": 1.88}
+{"id": "ls:ng_4", "text": "How does the word song end?", "asr": "How does the word song end?", "ratio": 1.0, "ps": "hˌW dˈʌz ðə wˈɜɹd sˈɔŋ ˈɛnd?", "dur": 1.45}
+{"id": "ls:ng_4a", "text": "Yes! Song ends with N G.", "asr": "Yes, song ends within G.", "ratio": 0.73, "ps": "jˈɛs! sˈɔŋ ˈɛndz wɪð ˈɛn ʤˈi.", "dur": 1.8}
+{"id": "ls:magic-e_0", "text": "This is magic E. It sits at the end of a word, and stays very quiet.", "asr": "This is magic e. It sits at the end of a word and stays very quiet.", "ratio": 1.0, "ps": "ðˌɪs ɪz mˈæʤɪk ˈi. ˌɪt sˈɪts æt ði ˈɛnd ʌv ɐ wˈɜɹd, ænd stˈAz vˈɛɹi kwˈIət.", "dur": 4.5}
+{"id": "ls:magic-e_1", "text": "But it does something amazing. It makes the vowel say its own name.", "asr": "But it does something amazing. It makes the vowel say its own name.", "ratio": 1.0, "ps": "bˌʌt ɪt dˈʌz sˈʌmθˌɪŋ əmˈAzɪŋ. ˌɪt mˌAks ðə vˈWᵊl sˈA ɪts ˈOn nˈAm.", "dur": 3.66}
+{"id": "ls:magic-e_2", "text": "Cap. Add magic E. Cape! Kit. Add magic E. Kite!", "asr": "Cap Ad Magic E Cape Kit, Ad Magic E Kite", "ratio": 0.8, "ps": "kˈæp. ˈæd mˈæʤɪk ˈi. kˈAp! kˈɪt. ˈæd mˈæʤɪk ˈi. kˈIt!", "dur": 3.4}
+{"id": "ls:magic-e_3", "text": "I want to spell the word tape. Which one is right?", "asr": "I want to spell the word tape. Which one is right?", "ratio": 1.0, "ps": "ˌI wˈɑnt tə spˈɛl ðə wˈɜɹd tˈAp. wˌɪʧ wˈʌn ɪz ɹˈIt?", "dur": 2.75}
+{"id": "ls:magic-e_3a", "text": "Yes! Tape needs magic E.", "asr": "Yes, tape needs magic E.", "ratio": 1.0, "ps": "jˈɛs! tˈAp nˈidz mˈæʤɪk ˈi.", "dur": 1.69}
+{"id": "ls:magic-e_4", "text": "I want to spell the word hid. Which one is right?", "asr": "I want to spell the word \"Hid.\" Which one is right?", "ratio": 1.0, "ps": "ˌI wˈɑnt tə spˈɛl ðə wˈɜɹd hˈɪd. wˌɪʧ wˈʌn ɪz ɹˈIt?", "dur": 2.67}
+{"id": "ls:magic-e_4a", "text": "Yes! Hid has no magic E. The I stays short.", "asr": "Yes, hit his no magic E. The I stays short.", "ratio": 0.8, "ps": "jˈɛs! hˈɪd hæz nˈO mˈæʤɪk ˈi. ðə ˈI stˈAz ʃˈɔɹt.", "dur": 3.1}
+{"id": "ls:magic-e_5", "text": "I want to spell the word cake. Which one is right?", "asr": "I want to spell the word \"cake.\" Which one is right?", "ratio": 1.0, "ps": "ˌI wˈɑnt tə spˈɛl ðə wˈɜɹd kˈAk. wˌɪʧ wˈʌn ɪz ɹˈIt?", "dur": 2.75}
+{"id": "ls:magic-e_5a", "text": "Yes! Cake needs magic E.", "asr": "Yes, cake needs magic E.", "ratio": 1.0, "ps": "jˈɛs! kˈAk nˈidz mˈæʤɪk ˈi.", "dur": 1.7}
+{"id": "ls:magic-e_6", "text": "Listen for the vowel. If it says its name, magic E may be hiding at the end.", "asr": "Listen for the vowel. If it says its name, magic E may be hiding at the end.", "ratio": 1.0, "ps": "lˈɪsᵊn fɔɹ ðə vˈWᵊl. ˌɪf ɪt sˈɛz ɪts nˈAm, mˈæʤɪk ˈi mˈA bi hˈIdɪŋ æt ði ˈɛnd.", "dur": 4.73}
+{"id": "ls:ee-ea_0", "text": "The long E sound, like in feet, is often spelled with two letters.", "asr": "The long e sound, like in feet, is often spelled with two letters.", "ratio": 1.0, "ps": "ðə lˈɔŋ ˈi sˈWnd, lˈIk ɪn fˈit, ɪz ˈɔfᵊn spˈɛld wɪð tˈu lˈɛTəɹz.", "dur": 4.04}
+{"id": "ls:ee-ea_1", "text": "Double E. Like in bee, tree, and feet.", "asr": "Double E, like in B tree and feet.", "ratio": 0.88, "ps": "dˈʌbᵊl ˈi. lˈIk ɪn bˈi, tɹˈi, ænd fˈit.", "dur": 2.38}
+{"id": "ls:ee-ea_2", "text": "Or E A. Like in sea, leaf, and eat.", "asr": "or EA, like in Sea Leaf and Eat.", "ratio": 0.82, "ps": "ˌɔɹ ˈi ˈA. lˈIk ɪn sˈi, lˈif, ænd ˈit.", "dur": 2.44}
+{"id": "ls:ee-ea_3", "text": "There is no trick for choosing. We learn each word, one at a time. The pictures will help you remember.", "asr": "There is no trick for choosing. We learn each word one at a time. The pictures will help you remember.", "ratio": 1.0, "ps": "ðˌɛɹ ɪz nˈO tɹˈɪk fɔɹ ʧˈuzɪŋ. wˌi lˈɜɹn ˈiʧ wˈɜɹd, wˈʌn æt ɐ tˈIm. ðə pˈɪkʧəɹz wɪl hˈɛlp ju ɹəmˈɛmbəɹ.", "dur": 6.08}
+{"id": "ls:ee-ea_4", "text": "The buzzing bee is spelled with which one?", "asr": "The buzzing bee is spelled with which one?", "ratio": 1.0, "ps": "ðə bˈʌzɪŋ bˈi ɪz spˈɛld wɪð wˌɪʧ wˈʌn?", "dur": 2.0}
+{"id": "ls:ee-ea_4a", "text": "Yes! Bee has double E.", "asr": "Yes, B has double E.", "ratio": 0.8, "ps": "jˈɛs! bˈi hæz dˈʌbᵊl ˈi.", "dur": 1.5}
+{"id": "ls:ee-ea_5", "text": "Leaf is spelled with which one?", "asr": "Leaf is spelled with which one?", "ratio": 1.0, "ps": "lˈif ɪz spˈɛld wɪð wˌɪʧ wˈʌn?", "dur": 1.7}
+{"id": "ls:ee-ea_5a", "text": "Yes! Leaf has E A.", "asr": "Yes, leaf has EA.", "ratio": 0.67, "ps": "jˈɛs! lˈif hˈæz ˈi ˈA.", "dur": 1.35}
+{"id": "ls:ai-ay_0", "text": "The long A sound has two favorite spellings. A I, and A Y.", "asr": "The long A sound has two favorite spellings, A-I and A-Y.", "ratio": 0.75, "ps": "ðə lˈɔŋ ˈA sˈWnd hæz tˈu fˈAvəɹət spˈɛlɪŋz. ˈA ˈI, ænd ˈA wˈI.", "dur": 4.15}
+{"id": "ls:ai-ay_1", "text": "A I goes in the middle of a word. Like rain, and tail.", "asr": "AI goes in the middle of a word, like \"rain\" and \"tail.\"", "ratio": 0.88, "ps": "ˈA ˈI ɡˈOz ɪn ðə mˈɪdᵊl ʌv ɐ wˈɜɹd. lˈIk ɹˈAn, ænd tˈAl.", "dur": 3.48}
+{"id": "ls:ai-ay_2", "text": "A Y goes at the very end. Like day, and play.", "asr": "AY goes at the very end, like day and play.", "ratio": 0.86, "ps": "ˈA wˈI ɡˈOz æt ðə vˈɛɹi ˈɛnd. lˈIk dˈA, ænd plˈA.", "dur": 3.17}
+{"id": "ls:ai-ay_3", "text": "Which one goes in the middle of train?", "asr": "Which one goes in the middle of train?", "ratio": 1.0, "ps": "wˌɪʧ wˈʌn ɡˈOz ɪn ðə mˈɪdᵊl ʌv tɹˈAn?", "dur": 1.85}
+{"id": "ls:ai-ay_3a", "text": "Yes! In the middle, we use A I.", "asr": "Yes, in the middle we use AI.", "ratio": 0.8, "ps": "jˈɛs! ɪn ðə mˈɪdᵊl, wi jˈuz ˈA ˈI.", "dur": 1.86}
+{"id": "ls:ai-ay_4", "text": "Which one goes at the end of stay?", "asr": "Which one goes at the end of stay?", "ratio": 1.0, "ps": "wˌɪʧ wˈʌn ɡˈOz æt ði ˈɛnd ʌv stˈA?", "dur": 1.73}
+{"id": "ls:ai-ay_4a", "text": "Yes! At the end, we use A Y.", "asr": "Yes, at the end we use AY.", "ratio": 0.8, "ps": "jˈɛs! ˌæt ði ˈɛnd, wi jˈuz ˈA wˈI.", "dur": 1.91}
+{"id": "ls:ai-ay_5", "text": "In the middle? A I. At the end? A Y.", "asr": "In the middle, Ai is at the end, Ay.", "ratio": 0.63, "ps": "ɪn ðə mˈɪdᵊl? ˈA ˈI. ˌæt ði ˈɛnd? ˈA wˈI.", "dur": 2.6}
+{"id": "ls:oa-ow_0", "text": "The long O sound has two favorite spellings too. O A, and O W.", "asr": "The long O sound has two favorite spellings too. OA and OW.", "ratio": 0.77, "ps": "ðə lˈɔŋ ˈO sˈWnd hæz tˈu fˈAvəɹət spˈɛlɪŋz tˈu. ˈO ˈA, ænd ˈO dˈʌbᵊljˌu.", "dur": 4.78}
+{"id": "ls:oa-ow_1", "text": "O A goes in the middle. Like boat, and road.", "asr": "OA goes in the middle, like boat and road.", "ratio": 0.84, "ps": "ˈO ˈA ɡˈOz ɪn ðə mˈɪdᵊl. lˈIk bˈOt, ænd ɹˈOd.", "dur": 2.66}
+{"id": "ls:oa-ow_2", "text": "O W goes at the end. Like snow, and grow.", "asr": "O.W. goes at the end, like snow and grow.", "ratio": 0.84, "ps": "ˈO dˈʌbᵊljˌu ɡˈOz æt ði ˈɛnd. lˈIk snˈO, ænd ɡɹˈO.", "dur": 3.14}
+{"id": "ls:oa-ow_3", "text": "Which one goes in the middle of goat?", "asr": "Which one goes in the middle of goat?", "ratio": 1.0, "ps": "wˌɪʧ wˈʌn ɡˈOz ɪn ðə mˈɪdᵊl ʌv ɡˈOt?", "dur": 1.82}
+{"id": "ls:oa-ow_3a", "text": "Yes! In the middle, we use O A.", "asr": "Yes, in the middle we use OA.", "ratio": 0.8, "ps": "jˈɛs! ɪn ðə mˈɪdᵊl, wi jˈuz ˈO ˈA.", "dur": 1.86}
+{"id": "ls:oa-ow_4", "text": "Which one goes at the end of slow?", "asr": "Which one goes at the end of slow?", "ratio": 1.0, "ps": "wˌɪʧ wˈʌn ɡˈOz æt ði ˈɛnd ʌv slˈO?", "dur": 1.73}
+{"id": "ls:oa-ow_4a", "text": "Yes! At the end, we use O W.", "asr": "Yes, at the end, we use O W.", "ratio": 1.0, "ps": "jˈɛs! ˌæt ði ˈɛnd, wi jˈuz ˈO dˈʌbᵊljˌu.", "dur": 2.33}
+{"id": "ls:oa-ow_5", "text": "In the middle? O A. At the end? O W.", "asr": "In the middle, OA at the end, OW.", "ratio": 0.67, "ps": "ɪn ðə mˈɪdᵊl? ˈO ˈA. ˌæt ði ˈɛnd? ˈO dˈʌbᵊljˌu.", "dur": 2.88}
+{"id": "ls:ar-or_0", "text": "When R comes right after a vowel, it gets bossy. It changes the vowel's sound.", "asr": "When R comes right after a vowel, it gets bossy. It changes the vowel's sound.", "ratio": 1.0, "ps": "wˌɛn ˈɑɹ kˈʌmz ɹˈIt ˈæftəɹ ɐ vˈWᵊl, ɪt ɡɛts bˈɔsi. ˌɪt ʧˈAnʤᵻz ðə vˈWᵊlz sˈWnd.", "dur": 4.75}
+{"id": "ls:ar-or_1", "text": "A R makes the sound in car, and star.", "asr": "AR makes the sound in car and star.", "ratio": 0.82, "ps": "ˈA ˈɑɹ mˌAks ðə sˈWnd ɪn kˈɑɹ, ænd stˈɑɹ.", "dur": 2.37}
+{"id": "ls:ar-or_2", "text": "O R makes the sound in corn, and fork.", "asr": "\"OR\" makes the sound in corn and fork.", "ratio": 0.82, "ps": "ˈO ˈɑɹ mˌAks ðə sˈWnd ɪn kˈɔɹn, ænd fˈɔɹk.", "dur": 2.33}
+{"id": "ls:ar-or_3", "text": "Which one is in the middle of farm?", "asr": "Which one is in the middle of farm?", "ratio": 1.0, "ps": "wˌɪʧ wˈʌn ɪz ɪn ðə mˈɪdᵊl ʌv fˈɑɹm?", "dur": 1.83}
+{"id": "ls:ar-or_3a", "text": "Yes! Farm has A R.", "asr": "Yes, farm has AR.", "ratio": 0.67, "ps": "jˈɛs! fˈɑɹm hˈæz ˈA ˈɑɹ.", "dur": 1.52}
+{"id": "ls:ar-or_4", "text": "Which one is in the middle of horn?", "asr": "Which one is in the middle of horn?", "ratio": 1.0, "ps": "wˌɪʧ wˈʌn ɪz ɪn ðə mˈɪdᵊl ʌv hˈɔɹn?", "dur": 1.79}
+{"id": "ls:ar-or_4a", "text": "Yes! Horn has O R.", "asr": "Yes, Horn has OR.", "ratio": 0.67, "ps": "jˈɛs! hˈɔɹn hˈæz ˈO ˈɑɹ.", "dur": 1.42}
+{"id": "ls:er-ir-ur_0", "text": "Here is something tricky. Three different spellings make the very same sound.", "asr": "Here is something tricky. Three different spellings make the very same sound.", "ratio": 1.0, "ps": "hˈɪɹ ɪz sˈʌmθˌɪŋ tɹˈɪki. θɹˈi dˈɪfəɹənt spˈɛlɪŋz mˌAk ðə vˈɛɹi sˈAm sˈWnd.", "dur": 4.39}
+{"id": "ls:er-ir-ur_1", "text": "E R, like in her. I R, like in bird. U R, like in turn.", "asr": "E R is like in her I R is like in bird you are like in turn", "ratio": 0.81, "ps": "ˈi ˈɑɹ, lˈIk ɪn hˌɜɹ. ˈI ˈɑɹ, lˈIk ɪn bˈɜɹd. jˈu ˈɑɹ, lˈIk ɪn tˈɜɹn.", "dur": 4.08}
+{"id": "ls:er-ir-ur_2", "text": "They sound the same. So we learn each word, one at a time.", "asr": "They sound the same, so we learn each word one at a time.", "ratio": 1.0, "ps": "ðˌA sˈWnd ðə sˈAm. sˌO wi lˈɜɹn ˈiʧ wˈɜɹd, wˈʌn æt ɐ tˈIm.", "dur": 3.42}
+{"id": "ls:er-ir-ur_3", "text": "Bird is spelled with which one?", "asr": "Bird is spelled with which one?", "ratio": 1.0, "ps": "bˈɜɹd ɪz spˈɛld wɪð wˌɪʧ wˈʌn?", "dur": 1.6}
+{"id": "ls:er-ir-ur_3a", "text": "Yes! Bird has I R.", "asr": "Yes, bird has IR.", "ratio": 0.67, "ps": "jˈɛs! bˈɜɹd hˈæz ˈI ˈɑɹ.", "dur": 1.52}
+{"id": "ls:er-ir-ur_4", "text": "Her is spelled with which one?", "asr": "Her is spelled with which one?", "ratio": 1.0, "ps": "hˌɜɹ ɪz spˈɛld wɪð wˌɪʧ wˈʌn?", "dur": 1.56}
+{"id": "ls:er-ir-ur_4a", "text": "Yes! Her has E R.", "asr": "Yes, her has ER.", "ratio": 0.67, "ps": "jˈɛs! hˌɜɹ hˈæz ˈi ˈɑɹ.", "dur": 1.29}
+{"id": "ls:er-ir-ur_5", "text": "Turn is spelled with which one?", "asr": "Turn is spelled with which one?", "ratio": 1.0, "ps": "tˈɜɹn ɪz spˈɛld wɪð wˌɪʧ wˈʌn?", "dur": 1.58}
+{"id": "ls:er-ir-ur_5a", "text": "Yes! Turn has U R.", "asr": "Yes, turn as you are.", "ratio": 0.4, "ps": "jˈɛs! tˈɜɹn hˈæz jˈu ˈɑɹ.", "dur": 1.47}
+{"id": "ls:oo_0", "text": "Double O makes two sounds. One is long, like in moon.", "asr": "Double O makes two sounds. One is long like in moon.", "ratio": 1.0, "ps": "dˈʌbᵊl ˈO mˌAks tˈu sˈWndz. wˈʌn ɪz lˈɔŋ, lˈIk ɪn mˈun.", "dur": 3.31}
+{"id": "ls:oo_1", "text": "The other is short, like in book.", "asr": "The other is short, like in book.", "ratio": 1.0, "ps": "ði ˈʌðəɹ ɪz ʃˈɔɹt, lˈIk ɪn bˈʊk.", "dur": 1.89}
+{"id": "ls:oo_2", "text": "Both are spelled the same way. Two O's, side by side.", "asr": "Both are spelled the same way, two O's side by side.", "ratio": 1.0, "ps": "bˈOθ ɑɹ spˈɛld ðə sˈAm wˈA. tˈu ˈOz, sˈId bI sˈId.", "dur": 3.46}
+{"id": "ls:oo_3", "text": "Which one is in the middle of spoon?", "asr": "Which one is in the middle of spoon?", "ratio": 1.0, "ps": "wˌɪʧ wˈʌn ɪz ɪn ðə mˈɪdᵊl ʌv spˈun?", "dur": 1.79}
+{"id": "ls:oo_3a", "text": "Yes! Spoon has double O.", "asr": "Yes, spoon has double-o.", "ratio": 0.67, "ps": "jˈɛs! spˈun hæz dˈʌbᵊl ˈO.", "dur": 1.7}
+{"id": "ls:oo_4", "text": "Which one is in the middle of foot?", "asr": "Which one is in the middle of foot?", "ratio": 1.0, "ps": "wˌɪʧ wˈʌn ɪz ɪn ðə mˈɪdᵊl ʌv fˈʊt?", "dur": 1.81}
+{"id": "ls:oo_4a", "text": "Yes! Foot has double O.", "asr": "Yes, foot has double-o.", "ratio": 0.67, "ps": "jˈɛs! fˈʊt hæz dˈʌbᵊl ˈO.", "dur": 1.57}
+{"id": "ls:ou-ow_0", "text": "Here is the sound you make when something hurts. Ow! It has two spellings. O U, and O W.", "asr": "Here is the sound you make when something hurts. Ow, it has two spellings. O-U and O-W.", "ratio": 0.83, "ps": "hˈɪɹ ɪz ðə sˈWnd ju mˌAk wˌɛn sˈʌmθˌɪŋ hˈɜɹts. ˈW! ˌɪt hæz tˈu spˈɛlɪŋz. ˈO jˈu, ænd ˈO dˈʌbᵊljˌu.", "dur": 5.92}
+{"id": "ls:ou-ow_1", "text": "O U likes the middle of a word. Like cloud, and house.", "asr": "OU likes the middle of a word, like cloud and house.", "ratio": 0.87, "ps": "ˈO jˈu lˈIks ðə mˈɪdᵊl ʌv ɐ wˈɜɹd. lˈIk klˈWd, ænd hˈWs.", "dur": 3.23}
+{"id": "ls:ou-ow_2", "text": "O W likes the end of a word. Like cow, and now. You will also see it before N and L, like in down, and owl.", "asr": "OW likes the end of a word, like cow and now. You will also see it before N and L, like in down and owl.", "ratio": 0.94, "ps": "ˈO dˈʌbᵊljˌu lˈIks ði ˈɛnd ʌv ɐ wˈɜɹd. lˈIk kˈW, ænd nˈW. jˌu wɪl ˈɔlsO sˈi ɪt bəfˈɔɹ ˈɛn ænd ˈɛl, lˈIk ɪn dˌWn, ænd ˈWl.", "dur": 7.49}
+{"id": "ls:ou-ow_3", "text": "Which one is in the middle of mouse?", "asr": "Which one is in the middle of mouse?", "ratio": 1.0, "ps": "wˌɪʧ wˈʌn ɪz ɪn ðə mˈɪdᵊl ʌv mˈWs?", "dur": 1.76}
+{"id": "ls:ou-ow_3a", "text": "Yes! Mouse has O U.", "asr": "Yes, mouse has OU.", "ratio": 0.67, "ps": "jˈɛs! mˈWs hˈæz ˈO jˈu.", "dur": 1.46}
+{"id": "ls:ou-ow_4", "text": "Which one is at the end of cow?", "asr": "Which one is at the end of cow?", "ratio": 1.0, "ps": "wˌɪʧ wˈʌn ɪz æt ði ˈɛnd ʌv kˈW?", "dur": 1.67}
+{"id": "ls:ou-ow_4a", "text": "Yes! Cow ends with O W.", "asr": "Yes, cow ends with O W.", "ratio": 1.0, "ps": "jˈɛs! kˈW ˈɛndz wɪð ˈO dˈʌbᵊljˌu.", "dur": 2.01}
+{"id": "ls:oi-oy_0", "text": "This sound has two spellings. O I, and O Y.", "asr": "This sound has two spellings, OI and OY.", "ratio": 0.67, "ps": "ðˌɪs sˈWnd hæz tˈu spˈɛlɪŋz. ˈO ˈI, ænd ˈO wˈI.", "dur": 3.08}
+{"id": "ls:oi-oy_1", "text": "O I goes in the middle. Like coin, and boil.", "asr": "OI goes in the middle, like coin and boil.", "ratio": 0.84, "ps": "ˈO ˈI ɡˈOz ɪn ðə mˈɪdᵊl. lˈIk kˈYn, ænd bˈYl.", "dur": 2.75}
+{"id": "ls:oi-oy_2", "text": "O Y goes at the end. Like boy, and toy.", "asr": "OY goes at the end, like boy and toy.", "ratio": 0.84, "ps": "ˈO wˈI ɡˈOz æt ði ˈɛnd. lˈIk bˈY, ænd tˈY.", "dur": 2.71}
+{"id": "ls:oi-oy_3", "text": "Which one is in the middle of coin?", "asr": "Which one is in the middle of coin?", "ratio": 1.0, "ps": "wˌɪʧ wˈʌn ɪz ɪn ðə mˈɪdᵊl ʌv kˈYn?", "dur": 1.8}
+{"id": "ls:oi-oy_3a", "text": "Yes! In the middle, we use O I.", "asr": "Yes, in the middle we use OI.", "ratio": 0.8, "ps": "jˈɛs! ɪn ðə mˈɪdᵊl, wi jˈuz ˈO ˈI.", "dur": 1.88}
+{"id": "ls:oi-oy_4", "text": "Which one is at the end of toy?", "asr": "Which one is at the end of toy?", "ratio": 1.0, "ps": "wˌɪʧ wˈʌn ɪz æt ði ˈɛnd ʌv tˈY?", "dur": 1.61}
+{"id": "ls:oi-oy_4a", "text": "Yes! At the end, we use O Y.", "asr": "Yes, at the end we use OY.", "ratio": 0.8, "ps": "jˈɛs! ˌæt ði ˈɛnd, wi jˈuz ˈO wˈI.", "dur": 1.91}
+{"id": "ls:oi-oy_5", "text": "In the middle? O I. At the end? O Y.", "asr": "In the middle, OI is at the end, OY.", "ratio": 0.63, "ps": "ɪn ðə mˈɪdᵊl? ˈO ˈI. ˌæt ði ˈɛnd? ˈO wˈI.", "dur": 2.6}
+{"id": "ph:a", "dur": 0.38}
+{"id": "ph:e", "dur": 0.4}
+{"id": "ph:i", "dur": 0.39}
+{"id": "ph:o", "dur": 0.38}
+{"id": "ph:u", "dur": 0.39}
+{"id": "ph:ay", "dur": 0.4}
+{"id": "ph:ee", "dur": 0.42}
+{"id": "ph:ie", "dur": 0.39}
+{"id": "ph:oh", "dur": 0.38}
+{"id": "ph:oo", "dur": 0.4}
+{"id": "ph:yoo", "dur": 0.43}
+{"id": "ph:uu", "dur": 0.4}
+{"id": "ph:ow", "dur": 0.37}
+{"id": "ph:oy", "dur": 0.36}
+{"id": "ph:ar", "dur": 0.43}
+{"id": "ph:or", "dur": 0.43}
+{"id": "ph:er", "dur": 0.43}
+{"id": "ph:b", "dur": 0.43}
+{"id": "ph:k", "dur": 0.47}
+{"id": "ph:d", "dur": 0.45}
+{"id": "ph:f", "dur": 0.37}
+{"id": "ph:g", "dur": 0.46}
+{"id": "ph:h", "dur": 0.44}
+{"id": "ph:j", "dur": 0.46}
+{"id": "ph:l", "dur": 0.39}
+{"id": "ph:m", "dur": 0.4}
+{"id": "ph:n", "dur": 0.4}
+{"id": "ph:p", "dur": 0.44}
+{"id": "ph:kw", "dur": 0.49}
+{"id": "ph:r", "dur": 0.41}
+{"id": "ph:s", "dur": 0.38}
+{"id": "ph:t", "dur": 0.48}
+{"id": "ph:v", "dur": 0.39}
+{"id": "ph:w", "dur": 0.42}
+{"id": "ph:ks", "dur": 0.42}
+{"id": "ph:y", "dur": 0.43}
+{"id": "ph:z", "dur": 0.42}
+{"id": "ph:sh", "dur": 0.4}
+{"id": "ph:ch", "dur": 0.44}
+{"id": "ph:th", "dur": 0.37}
+{"id": "ph:ng", "dur": 0.39}
+{"id": "w:cat", "score": 2, "asr": ["cat", "", ""], "ps": "kˈæt.", "gap": 210, "carrier": 0, "dur": 0.55, "slow": 0.87, "tried": 1}
+{"id": "w:hat", "score": 2, "asr": ["hat", "", ""], "ps": "hˈæt.", "gap": 220, "carrier": 0, "dur": 0.52, "slow": 0.81, "tried": 1}
+{"id": "w:bat", "score": 2, "asr": ["bat", "", ""], "ps": "bˈæt.", "gap": 180, "carrier": 0, "dur": 0.45, "slow": 0.72, "tried": 1}
+{"id": "w:rat", "score": 2, "asr": ["rat", "", ""], "ps": "ɹˈæt.", "gap": 220, "carrier": 0, "dur": 0.56, "slow": 0.92, "tried": 1}
+{"id": "w:mat", "score": 2, "asr": ["mat", "", ""], "ps": "mˈæt.", "gap": 270, "carrier": 1, "dur": 0.53, "slow": 0.84, "tried": 2}
+{"id": "w:map", "score": 2, "asr": ["map", "", ""], "ps": "mˈæp.", "gap": 250, "carrier": 0, "dur": 0.53, "slow": 0.81, "tried": 1}
+{"id": "w:cap", "score": 2, "asr": ["cap", "", ""], "ps": "kˈæp.", "gap": 230, "carrier": 0, "dur": 0.48, "slow": 0.78, "tried": 1}
+{"id": "w:nap", "score": 2, "asr": ["nap", "", ""], "ps": "nˈæp.", "gap": 250, "carrier": 0, "dur": 0.52, "slow": 0.81, "tried": 1}
+{"id": "w:bag", "score": 2, "asr": ["bag", "", ""], "ps": "bˈæɡ.", "gap": 200, "carrier": 0, "dur": 0.49, "slow": 0.81, "tried": 1}
+{"id": "w:tag", "score": 2, "asr": ["tag", "", ""], "ps": "tˈæɡ.", "gap": 200, "carrier": 0, "dur": 0.58, "slow": 0.95, "tried": 1}
+{"id": "w:van", "score": 2, "asr": ["Van", "", ""], "ps": "vˈæn.", "gap": 240, "carrier": 0, "dur": 0.57, "slow": 0.94, "tried": 1}
+{"id": "w:pan", "score": 2, "asr": ["pan", "", ""], "ps": "pˈæn.", "gap": 280, "carrier": 0, "dur": 0.57, "slow": 0.89, "tried": 1}
+{"id": "w:can", "score": 2, "asr": ["can", "", ""], "ps": "kˈæn.", "gap": 240, "carrier": 0, "dur": 0.55, "slow": 0.84, "tried": 1}
+{"id": "w:fan", "score": 2, "asr": ["fan", "", ""], "ps": "fˈæn.", "gap": 240, "carrier": 0, "dur": 0.56, "slow": 0.89, "tried": 1}
+{"id": "w:jam", "score": 2, "asr": ["Jam", "", ""], "ps": "ʤˈæm.", "gap": 180, "carrier": 0, "dur": 0.54, "slow": 0.84, "tried": 1}
+{"id": "w:ham", "score": 2, "asr": ["ham", "", ""], "ps": "hˈæm.", "gap": 250, "carrier": 0, "dur": 0.54, "slow": 0.85, "tried": 1}
+{"id": "w:dad", "score": 2, "asr": ["dad", "", ""], "ps": "dˈæd.", "gap": 200, "carrier": 0, "dur": 0.55, "slow": 0.86, "tried": 1}
+{"id": "w:sad", "score": 2, "asr": ["sad", "", ""], "ps": "sˈæd.", "gap": 160, "carrier": 0, "dur": 0.59, "slow": 0.94, "tried": 1}
+{"id": "w:mad", "score": 2, "asr": ["Mad", "", ""], "ps": "mˈæd.", "gap": 240, "carrier": 0, "dur": 0.52, "slow": 0.86, "tried": 1}
+{"id": "w:pig", "score": 2, "asr": ["pig", "", ""], "ps": "pˈɪɡ.", "gap": 230, "carrier": 0, "dur": 0.51, "slow": 0.82, "tried": 1}
+{"id": "w:big", "score": 2, "asr": ["Big", "", ""], "ps": "bˈɪɡ.", "gap": 250, "carrier": 0, "dur": 0.47, "slow": 0.73, "tried": 1}
+{"id": "w:dig", "score": 2, "asr": ["dig", "", ""], "ps": "dˈɪɡ.", "gap": 250, "carrier": 0, "dur": 0.48, "slow": 0.78, "tried": 1}
+{"id": "w:wig", "score": 2, "asr": ["Wig", "", ""], "ps": "wˈɪɡ.", "gap": 240, "carrier": 0, "dur": 0.54, "slow": 0.85, "tried": 1}
+{"id": "w:pin", "score": 2, "asr": ["pin", "", ""], "ps": "pˈɪn.", "gap": 250, "carrier": 0, "dur": 0.46, "slow": 0.75, "tried": 1}
+{"id": "w:bin", "score": 2, "asr": ["Ben", "Bin", ""], "ps": "bˈɪn.", "gap": 190, "carrier": 2, "dur": 0.49, "slow": 0.81, "tried": 3}
+{"id": "w:fin", "score": 2, "asr": ["Finn", "", ""], "ps": "fˈɪn.", "gap": 200, "carrier": 0, "dur": 0.47, "slow": 0.74, "tried": 1}
+{"id": "w:win", "score": 2, "asr": ["win", "", ""], "ps": "wˈɪn.", "gap": 240, "carrier": 0, "dur": 0.51, "slow": 0.8, "tried": 1}
+{"id": "w:lip", "score": 2, "asr": ["Lip", "", ""], "ps": "lˈɪp.", "gap": 240, "carrier": 0, "dur": 0.48, "slow": 0.75, "tried": 1}
+{"id": "w:zip", "score": 2, "asr": ["zip", "", ""], "ps": "zˈɪp.", "gap": 210, "carrier": 0, "dur": 0.52, "slow": 0.81, "tried": 1}
+{"id": "w:tip", "score": 2, "asr": ["tip", "", ""], "ps": "tˈɪp.", "gap": 200, "carrier": 0, "dur": 0.51, "slow": 0.77, "tried": 1}
+{"id": "w:dip", "score": 2, "asr": ["Dip", "", ""], "ps": "dˈɪp.", "gap": 180, "carrier": 0, "dur": 0.51, "slow": 0.81, "tried": 1}
+{"id": "w:hip", "score": 2, "asr": ["hip", "", ""], "ps": "hˈɪp.", "gap": 260, "carrier": 0, "dur": 0.43, "slow": 0.66, "tried": 1}
+{"id": "w:sit", "score": 2, "asr": ["Sit", "", ""], "ps": "sˈɪt.", "gap": 200, "carrier": 0, "dur": 0.53, "slow": 0.82, "tried": 1}
+{"id": "w:hit", "score": 2, "asr": ["hit", "", ""], "ps": "hˈɪt.", "gap": 220, "carrier": 0, "dur": 0.47, "slow": 0.73, "tried": 1}
+{"id": "w:lid", "score": 2, "asr": ["lid", "", ""], "ps": "lˈɪd.", "gap": 240, "carrier": 0, "dur": 0.54, "slow": 0.85, "tried": 1}
+{"id": "w:bib", "score": 2, "asr": ["bib", "", ""], "ps": "bˈɪb.", "gap": 250, "carrier": 1, "dur": 0.52, "slow": 0.81, "tried": 2}
+{"id": "w:rib", "score": 2, "asr": ["rib", "", ""], "ps": "ɹˈɪb.", "gap": 240, "carrier": 0, "dur": 0.51, "slow": 0.81, "tried": 1}
+{"id": "w:six", "score": 2, "asr": ["6.", "Six.", ""], "ps": "sˈɪks.", "gap": 210, "carrier": 0, "dur": 0.6, "slow": 0.95, "tried": 1}
+{"id": "w:mix", "score": 2, "asr": ["Mix", "", ""], "ps": "mˈɪks.", "gap": 240, "carrier": 0, "dur": 0.61, "slow": 0.97, "tried": 1}
+{"id": "w:fix", "score": 2, "asr": ["fix", "", ""], "ps": "fˈɪks.", "gap": 240, "carrier": 0, "dur": 0.54, "slow": 0.84, "tried": 1}
+{"id": "w:him", "score": 2, "asr": ["him", "", ""], "ps": "hˌɪm.", "gap": 230, "carrier": 0, "dur": 0.46, "slow": 0.72, "tried": 1}
+{"id": "w:dog", "score": 2, "asr": ["dog", "", ""], "ps": "dˈɔɡ.", "gap": 210, "carrier": 0, "dur": 0.52, "slow": 0.84, "tried": 1}
+{"id": "w:log", "score": 2, "asr": ["LOG", "", ""], "ps": "lˈɔɡ.", "gap": 250, "carrier": 0, "dur": 0.59, "slow": 0.96, "tried": 1}
+{"id": "w:fog", "score": 2, "asr": ["fog", "", ""], "ps": "fˈɔɡ.", "gap": 230, "carrier": 0, "dur": 0.55, "slow": 0.86, "tried": 1}
+{"id": "w:jog", "score": 2, "asr": ["jog", "", ""], "ps": "ʤˈɑɡ.", "gap": 190, "carrier": 0, "dur": 0.58, "slow": 0.94, "tried": 1}
+{"id": "w:hog", "score": 2, "asr": ["hog", "", ""], "ps": "hˈɔɡ.", "gap": 230, "carrier": 0, "dur": 0.56, "slow": 0.89, "tried": 1}
+{"id": "w:hot", "score": 2, "asr": ["hot", "", ""], "ps": "hˈɑt.", "gap": 230, "carrier": 0, "dur": 0.51, "slow": 0.8, "tried": 1}
+{"id": "w:pot", "score": 2, "asr": ["pot", "", ""], "ps": "pˈɑt.", "gap": 250, "carrier": 0, "dur": 0.45, "slow": 0.71, "tried": 1}
+{"id": "w:dot", "score": 2, "asr": ["dot", "", ""], "ps": "dˈɑt.", "gap": 200, "carrier": 0, "dur": 0.51, "slow": 0.81, "tried": 1}
+{"id": "w:got", "score": 2, "asr": ["got", "", ""], "ps": "ɡˈɑt.", "gap": 190, "carrier": 0, "dur": 0.52, "slow": 0.83, "tried": 1}
+{"id": "w:not", "score": 2, "asr": ["not", "", ""], "ps": "nˌɑt.", "gap": 220, "carrier": 0, "dur": 0.54, "slow": 0.85, "tried": 1}
+{"id": "w:lot", "score": 2, "asr": ["lot", "", ""], "ps": "lˈɑt.", "gap": 250, "carrier": 0, "dur": 0.51, "slow": 0.81, "tried": 1}
+{"id": "w:box", "score": 2, "asr": ["box", "", ""], "ps": "bˈɑks.", "gap": 150, "carrier": 0, "dur": 0.67, "slow": 1.06, "tried": 1}
+{"id": "w:fox", "score": 2, "asr": ["FOX", "", ""], "ps": "fˈɑks.", "gap": 260, "carrier": 0, "dur": 0.57, "slow": 0.93, "tried": 1}
+{"id": "w:mop", "score": 2, "asr": ["mop", "", ""], "ps": "mˈɑp.", "gap": 240, "carrier": 0, "dur": 0.55, "slow": 0.88, "tried": 1}
+{"id": "w:top", "score": 2, "asr": ["top", "", ""], "ps": "tˈɑp.", "gap": 230, "carrier": 0, "dur": 0.55, "slow": 0.88, "tried": 1}
+{"id": "w:hop", "score": 2, "asr": ["hop", "", ""], "ps": "hˈɑp.", "gap": 220, "carrier": 0, "dur": 0.48, "slow": 0.74, "tried": 1}
+{"id": "w:pop", "score": 2, "asr": ["POP", "", ""], "ps": "pˈɑp.", "gap": 250, "carrier": 0, "dur": 0.53, "slow": 0.84, "tried": 1}
+{"id": "w:mom", "score": 2, "asr": ["Mom", "", ""], "ps": "mˈɑm.", "gap": 250, "carrier": 0, "dur": 0.56, "slow": 0.91, "tried": 1}
+{"id": "w:job", "score": 2, "asr": ["job", "", ""], "ps": "ʤˈɑb.", "gap": 210, "carrier": 0, "dur": 0.56, "slow": 0.86, "tried": 1}
+{"id": "w:rod", "score": 2, "asr": ["Rod", "", ""], "ps": "ɹˈɑd.", "gap": 240, "carrier": 0, "dur": 0.56, "slow": 0.91, "tried": 1}
+{"id": "w:nod", "score": 2, "asr": ["nod", "", ""], "ps": "nˈɑd.", "gap": 260, "carrier": 0, "dur": 0.56, "slow": 0.91, "tried": 1}
+{"id": "w:sun", "score": 2, "asr": ["Sun", "", ""], "ps": "sˈʌn.", "gap": 160, "carrier": 0, "dur": 0.55, "slow": 0.9, "tried": 1}
+{"id": "w:run", "score": 2, "asr": ["Run", "", ""], "ps": "ɹˈʌn.", "gap": 240, "carrier": 0, "dur": 0.54, "slow": 0.85, "tried": 1}
+{"id": "w:fun", "score": 2, "asr": ["fun", "", ""], "ps": "fˈʌn.", "gap": 240, "carrier": 0, "dur": 0.51, "slow": 0.8, "tried": 1}
+{"id": "w:bun", "score": 2, "asr": ["bun", "", ""], "ps": "bˈʌn.", "gap": 190, "carrier": 0, "dur": 0.53, "slow": 0.88, "tried": 1}
+{"id": "w:bus", "score": 2, "asr": ["bus", "", ""], "ps": "bˈʌs.", "gap": 170, "carrier": 0, "dur": 0.59, "slow": 0.96, "tried": 1}
+{"id": "w:cup", "score": 2, "asr": ["cup", "", ""], "ps": "kˈʌp.", "gap": 220, "carrier": 0, "dur": 0.42, "slow": 0.67, "tried": 1}
+{"id": "w:pup", "score": 2, "asr": ["pop", "Pup", ""], "ps": "pˈʌp.", "gap": 230, "carrier": 0, "dur": 0.46, "slow": 0.72, "tried": 1}
+{"id": "w:bug", "score": 2, "asr": ["bug", "", ""], "ps": "bˈʌɡ.", "gap": 250, "carrier": 0, "dur": 0.47, "slow": 0.74, "tried": 1}
+{"id": "w:rug", "score": 2, "asr": ["rug", "", ""], "ps": "ɹˈʌɡ.", "gap": 230, "carrier": 0, "dur": 0.54, "slow": 0.86, "tried": 1}
+{"id": "w:mug", "score": 2, "asr": ["mug", "", ""], "ps": "mˈʌɡ.", "gap": 250, "carrier": 0, "dur": 0.56, "slow": 0.88, "tried": 1}
+{"id": "w:hug", "score": 2, "asr": ["hug", "", ""], "ps": "hˈʌɡ.", "gap": 230, "carrier": 0, "dur": 0.53, "slow": 0.84, "tried": 1}
+{"id": "w:jug", "score": 2, "asr": ["JUG", "", ""], "ps": "ʤˈʌɡ.", "gap": 200, "carrier": 0, "dur": 0.58, "slow": 0.93, "tried": 1}
+{"id": "w:dug", "score": 2, "asr": ["DUG", "", ""], "ps": "dˈʌɡ.", "gap": 200, "carrier": 2, "dur": 0.48, "slow": 0.77, "tried": 3}
+{"id": "w:tub", "score": 2, "asr": ["tab", "Tub", ""], "ps": "tˈʌb.", "gap": 230, "carrier": 0, "dur": 0.51, "slow": 0.82, "tried": 1}
+{"id": "w:sub", "score": 2, "asr": ["sub", "", ""], "ps": "sˈʌb.", "gap": 190, "carrier": 0, "dur": 0.52, "slow": 0.82, "tried": 1}
+{"id": "w:rub", "score": 2, "asr": ["rub", "", ""], "ps": "ɹˈʌb.", "gap": 230, "carrier": 0, "dur": 0.52, "slow": 0.82, "tried": 1}
+{"id": "w:nut", "score": 2, "asr": ["nut", "", ""], "ps": "nˈʌt.", "gap": 230, "carrier": 0, "dur": 0.55, "slow": 0.9, "tried": 1}
+{"id": "w:hut", "score": 2, "asr": ["hot", "Hut", ""], "ps": "hˈʌt.", "gap": 240, "carrier": 0, "dur": 0.52, "slow": 0.81, "tried": 1}
+{"id": "w:mud", "score": 2, "asr": ["mud", "", ""], "ps": "mˈʌd.", "gap": 240, "carrier": 0, "dur": 0.55, "slow": 0.85, "tried": 1}
+{"id": "w:bud", "score": 2, "asr": ["bud", "", ""], "ps": "bˈʌd.", "gap": 240, "carrier": 0, "dur": 0.47, "slow": 0.74, "tried": 1}
+{"id": "w:gum", "score": 2, "asr": ["gum", "", ""], "ps": "ɡˈʌm.", "gap": 260, "carrier": 0, "dur": 0.48, "slow": 0.76, "tried": 1}
+{"id": "w:hum", "score": 2, "asr": ["hum", "", ""], "ps": "hˈʌm.", "gap": 210, "carrier": 0, "dur": 0.53, "slow": 0.84, "tried": 1}
+{"id": "w:up", "score": 2, "asr": ["Up", "", ""], "ps": "ˌʌp.", "gap": 270, "carrier": 0, "dur": 0.38, "slow": 0.59, "tried": 1}
+{"id": "w:bed", "score": 2, "asr": ["bed", "", ""], "ps": "bˈɛd.", "gap": 240, "carrier": 0, "dur": 0.48, "slow": 0.76, "tried": 1}
+{"id": "w:red", "score": 2, "asr": ["red", "", ""], "ps": "ɹˈɛd.", "gap": 260, "carrier": 0, "dur": 0.53, "slow": 0.83, "tried": 1}
+{"id": "w:fed", "score": 2, "asr": ["fed", "", ""], "ps": "fˈɛd.", "gap": 260, "carrier": 0, "dur": 0.54, "slow": 0.84, "tried": 1}
+{"id": "w:hen", "score": 2, "asr": ["HEN", "", ""], "ps": "hˈɛn.", "gap": 240, "carrier": 0, "dur": 0.51, "slow": 0.79, "tried": 1}
+{"id": "w:pen", "score": 2, "asr": ["pen", "", ""], "ps": "pˈɛn.", "gap": 220, "carrier": 0, "dur": 0.54, "slow": 0.86, "tried": 1}
+{"id": "w:ten", "score": 2, "asr": ["ten", "", ""], "ps": "tˈɛn.", "gap": 250, "carrier": 0, "dur": 0.56, "slow": 0.87, "tried": 1}
+{"id": "w:men", "score": 2, "asr": ["men", "", ""], "ps": "mˈɛn.", "gap": 260, "carrier": 0, "dur": 0.56, "slow": 0.88, "tried": 1}
+{"id": "w:den", "score": 2, "asr": ["den", "", ""], "ps": "dˈɛn.", "gap": 230, "carrier": 0, "dur": 0.47, "slow": 0.73, "tried": 1}
+{"id": "w:net", "score": 2, "asr": ["gnat", "Net", ""], "ps": "nˈɛt.", "gap": 270, "carrier": 1, "dur": 0.54, "slow": 0.85, "tried": 2}
+{"id": "w:wet", "score": 2, "asr": ["Wet", "", ""], "ps": "wˈɛt.", "gap": 220, "carrier": 0, "dur": 0.55, "slow": 0.85, "tried": 1}
+{"id": "w:jet", "score": 2, "asr": ["jet", "", ""], "ps": "ʤˈɛt.", "gap": 210, "carrier": 0, "dur": 0.52, "slow": 0.81, "tried": 1}
+{"id": "w:pet", "score": 2, "asr": ["pet", "", ""], "ps": "pˈɛt.", "gap": 210, "carrier": 0, "dur": 0.5, "slow": 0.79, "tried": 1}
+{"id": "w:vet", "score": 1, "asr": ["that", "That", "vet"], "ps": "vˈɛt.", "gap": 210, "carrier": 0, "dur": 0.54, "slow": 0.84, "tried": 3}
+{"id": "w:get", "score": 2, "asr": ["get", "", ""], "ps": "ɡˈɛt.", "gap": 200, "carrier": 0, "dur": 0.53, "slow": 0.84, "tried": 1}
+{"id": "w:let", "score": 2, "asr": ["let", "", ""], "ps": "lˈɛt.", "gap": 250, "carrier": 0, "dur": 0.48, "slow": 0.76, "tried": 1}
+{"id": "w:set", "score": 2, "asr": ["set", "", ""], "ps": "sˈɛt.", "gap": 210, "carrier": 0, "dur": 0.52, "slow": 0.82, "tried": 1}
+{"id": "w:met", "score": 2, "asr": ["met", "", ""], "ps": "mˈɛt.", "gap": 200, "carrier": 2, "dur": 0.53, "slow": 0.83, "tried": 3}
+{"id": "w:leg", "score": 2, "asr": ["leg", "", ""], "ps": "lˈɛɡ.", "gap": 250, "carrier": 0, "dur": 0.54, "slow": 0.87, "tried": 1}
+{"id": "w:beg", "score": 2, "asr": ["bag", "Beg", ""], "ps": "bˈɛɡ.", "gap": 240, "carrier": 0, "dur": 0.51, "slow": 0.8, "tried": 1}
+{"id": "w:peg", "score": 2, "asr": ["peg", "", ""], "ps": "pˈɛɡ.", "gap": 250, "carrier": 0, "dur": 0.55, "slow": 0.88, "tried": 1}
+{"id": "w:web", "score": 2, "asr": ["web", "", ""], "ps": "wˈɛb.", "gap": 270, "carrier": 0, "dur": 0.51, "slow": 0.8, "tried": 1}
+{"id": "w:yes", "score": 2, "asr": ["Yes.", "", ""], "ps": "jˈɛs.", "gap": 240, "carrier": 0, "dur": 0.57, "slow": 0.93, "tried": 1}
+{"id": "w:hem", "score": 2, "asr": ["hem", "", ""], "ps": "hˈɛm.", "gap": 210, "carrier": 0, "dur": 0.53, "slow": 0.81, "tried": 1}
+{"id": "w:yet", "score": 2, "asr": ["Yet.", "", ""], "ps": "jˈɛt.", "gap": 250, "carrier": 0, "dur": 0.5, "slow": 0.79, "tried": 1}
+{"id": "w:bit", "score": 2, "asr": ["bit", "", ""], "ps": "bˈɪt.", "gap": 190, "carrier": 0, "dur": 0.56, "slow": 0.9, "tried": 1}
+{"id": "w:but", "score": 2, "asr": ["but", "", ""], "ps": "bˌʌt.", "gap": 200, "carrier": 0, "dur": 0.46, "slow": 0.72, "tried": 1}
+{"id": "w:bet", "score": 2, "asr": ["bet", "", ""], "ps": "bˈɛt.", "gap": 190, "carrier": 2, "dur": 0.42, "slow": 0.69, "tried": 3}
+{"id": "w:bad", "score": 2, "asr": ["bad", "", ""], "ps": "bˈæd.", "gap": 200, "carrier": 0, "dur": 0.48, "slow": 0.8, "tried": 1}
+{"id": "w:bid", "score": 2, "asr": ["Bid", "", ""], "ps": "bˈɪd.", "gap": 230, "carrier": 0, "dur": 0.46, "slow": 0.72, "tried": 1}
+{"id": "w:pat", "score": 2, "asr": ["pat", "", ""], "ps": "pˈæt.", "gap": 250, "carrier": 0, "dur": 0.5, "slow": 0.81, "tried": 1}
+{"id": "w:pit", "score": 2, "asr": ["Pit", "", ""], "ps": "pˈɪt.", "gap": 210, "carrier": 0, "dur": 0.5, "slow": 0.8, "tried": 1}
+{"id": "w:tap", "score": 2, "asr": ["tap", "", ""], "ps": "tˈæp.", "gap": 240, "carrier": 0, "dur": 0.52, "slow": 0.78, "tried": 1}
+{"id": "w:tan", "score": 2, "asr": ["tan", "", ""], "ps": "tˈæn.", "gap": 270, "carrier": 0, "dur": 0.59, "slow": 0.96, "tried": 1}
+{"id": "w:tin", "score": 2, "asr": ["tin", "", ""], "ps": "tˈɪn.", "gap": 180, "carrier": 0, "dur": 0.51, "slow": 0.79, "tried": 1}
+{"id": "w:rag", "score": 2, "asr": ["rag", "", ""], "ps": "ɹˈæɡ.", "gap": 230, "carrier": 0, "dur": 0.58, "slow": 0.94, "tried": 1}
+{"id": "w:rig", "score": 2, "asr": ["rig", "", ""], "ps": "ɹˈɪɡ.", "gap": 230, "carrier": 0, "dur": 0.54, "slow": 0.85, "tried": 1}
+{"id": "w:lap", "score": 2, "asr": ["lap", "", ""], "ps": "lˈæp.", "gap": 250, "carrier": 0, "dur": 0.54, "slow": 0.84, "tried": 1}
+{"id": "w:sip", "score": 2, "asr": ["Sip", "", ""], "ps": "sˈɪp.", "gap": 200, "carrier": 0, "dur": 0.51, "slow": 0.78, "tried": 1}
+{"id": "w:sap", "score": 2, "asr": ["sap", "", ""], "ps": "sˈæp.", "gap": 210, "carrier": 0, "dur": 0.53, "slow": 0.83, "tried": 1}
+{"id": "w:dim", "score": 2, "asr": ["dim", "", ""], "ps": "dˈɪm.", "gap": 240, "carrier": 0, "dur": 0.47, "slow": 0.74, "tried": 1}
+{"id": "w:dam", "score": 2, "asr": ["Damn", "", ""], "ps": "dˈæm.", "gap": 230, "carrier": 0, "dur": 0.54, "slow": 0.85, "tried": 1}
+{"id": "w:hid", "score": 2, "asr": ["hid", "", ""], "ps": "hˈɪd.", "gap": 210, "carrier": 0, "dur": 0.48, "slow": 0.73, "tried": 1}
+{"id": "w:had", "score": 2, "asr": ["had", "", ""], "ps": "hˌæd.", "gap": 210, "carrier": 0, "dur": 0.48, "slow": 0.79, "tried": 1}
+{"id": "w:wag", "score": 2, "asr": ["wag", "", ""], "ps": "wˈæɡ.", "gap": 240, "carrier": 0, "dur": 0.55, "slow": 0.89, "tried": 1}
+{"id": "w:fat", "score": 2, "asr": ["fat", "", ""], "ps": "fˈæt.", "gap": 260, "carrier": 0, "dur": 0.43, "slow": 0.69, "tried": 1}
+{"id": "w:fit", "score": 2, "asr": ["FIT", "", ""], "ps": "fˈɪt.", "gap": 260, "carrier": 0, "dur": 0.45, "slow": 0.69, "tried": 1}
+{"id": "w:sat", "score": 2, "asr": ["sad", "Sat", ""], "ps": "sˈæt.", "gap": 210, "carrier": 0, "dur": 0.51, "slow": 0.83, "tried": 1}
+{"id": "w:gap", "score": 2, "asr": ["gap", "", ""], "ps": "ɡˈæp.", "gap": 210, "carrier": 0, "dur": 0.52, "slow": 0.82, "tried": 1}
+{"id": "w:kid", "score": 2, "asr": ["kid", "", ""], "ps": "kˈɪd.", "gap": 180, "carrier": 0, "dur": 0.51, "slow": 0.8, "tried": 1}
+{"id": "w:kit", "score": 2, "asr": ["kit", "", ""], "ps": "kˈɪt.", "gap": 200, "carrier": 0, "dur": 0.49, "slow": 0.79, "tried": 1}
+{"id": "w:keg", "score": 2, "asr": ["keg", "", ""], "ps": "kˈɛɡ.", "gap": 250, "carrier": 0, "dur": 0.54, "slow": 0.86, "tried": 1}
+{"id": "w:kin", "score": 2, "asr": ["kin", "", ""], "ps": "kˈɪn.", "gap": 180, "carrier": 0, "dur": 0.47, "slow": 0.75, "tried": 1}
+{"id": "w:cub", "score": 2, "asr": ["Cub", "", ""], "ps": "kˈʌb.", "gap": 230, "carrier": 0, "dur": 0.5, "slow": 0.81, "tried": 1}
+{"id": "w:cod", "score": 2, "asr": ["cod cod", "Cod", ""], "ps": "kˈɑd.", "gap": 250, "carrier": 0, "dur": 0.58, "slow": 0.92, "tried": 1}
+{"id": "w:cop", "score": 2, "asr": ["cop", "", ""], "ps": "kˈɑp.", "gap": 230, "carrier": 0, "dur": 0.51, "slow": 0.81, "tried": 1}
+{"id": "w:cot", "score": 2, "asr": ["caught", "Cot", ""], "ps": "kˈɑt.", "gap": 270, "carrier": 1, "dur": 0.55, "slow": 0.88, "tried": 2}
+{"id": "w:cob", "score": 2, "asr": ["cob", "", ""], "ps": "kˈɑb.", "gap": 250, "carrier": 0, "dur": 0.59, "slow": 0.95, "tried": 1}
+{"id": "w:cab", "score": 2, "asr": ["cab", "", ""], "ps": "kˈæb.", "gap": 200, "carrier": 0, "dur": 0.56, "slow": 0.92, "tried": 1}
+{"id": "w:cut", "score": 2, "asr": ["cut", "", ""], "ps": "kˈʌt.", "gap": 240, "carrier": 0, "dur": 0.51, "slow": 0.81, "tried": 1}
+{"id": "w:cog", "score": 2, "asr": ["Kog", "Cog", ""], "ps": "kˈɔɡ.", "gap": 210, "carrier": 0, "dur": 0.56, "slow": 0.89, "tried": 1}
+{"id": "w:duck", "score": 2, "asr": ["Doc", "Duck", ""], "ps": "dˈʌk.", "gap": 190, "carrier": 0, "dur": 0.52, "slow": 0.81, "tried": 1}
+{"id": "w:luck", "score": 2, "asr": ["LUCK", "", ""], "ps": "lˈʌk.", "gap": 240, "carrier": 0, "dur": 0.56, "slow": 0.91, "tried": 1}
+{"id": "w:tuck", "score": 2, "asr": ["tuck", "", ""], "ps": "tˈʌk.", "gap": 190, "carrier": 0, "dur": 0.5, "slow": 0.81, "tried": 1}
+{"id": "w:puck", "score": 2, "asr": ["park", "Puck", ""], "ps": "pˈʌk.", "gap": 230, "carrier": 0, "dur": 0.49, "slow": 0.8, "tried": 1}
+{"id": "w:sock", "score": 2, "asr": ["SOCK", "", ""], "ps": "sˈɑk.", "gap": 210, "carrier": 0, "dur": 0.57, "slow": 0.95, "tried": 1}
+{"id": "w:rock", "score": 2, "asr": ["ROCK", "", ""], "ps": "ɹˈɑk.", "gap": 220, "carrier": 0, "dur": 0.56, "slow": 0.92, "tried": 1}
+{"id": "w:lock", "score": 2, "asr": ["lock", "", ""], "ps": "lˈɑk.", "gap": 240, "carrier": 0, "dur": 0.57, "slow": 0.91, "tried": 1}
+{"id": "w:dock", "score": 2, "asr": ["dock", "", ""], "ps": "dˈɑk.", "gap": 220, "carrier": 0, "dur": 0.51, "slow": 0.81, "tried": 1}
+{"id": "w:back", "score": 2, "asr": ["Back", "", ""], "ps": "bˈæk.", "gap": 190, "carrier": 0, "dur": 0.46, "slow": 0.72, "tried": 1}
+{"id": "w:pack", "score": 2, "asr": ["pack", "", ""], "ps": "pˈæk.", "gap": 260, "carrier": 0, "dur": 0.54, "slow": 0.86, "tried": 1}
+{"id": "w:sack", "score": 2, "asr": ["SAC", "", ""], "ps": "sˈæk.", "gap": 190, "carrier": 0, "dur": 0.55, "slow": 0.86, "tried": 1}
+{"id": "w:tack", "score": 1, "asr": ["TAC", "TAC", "tack"], "ps": "tˈæk.", "gap": 220, "carrier": 0, "dur": 0.52, "slow": 0.84, "tried": 3}
+{"id": "w:rack", "score": 2, "asr": ["rack", "", ""], "ps": "ɹˈæk.", "gap": 220, "carrier": 0, "dur": 0.58, "slow": 0.95, "tried": 1}
+{"id": "w:kick", "score": 2, "asr": ["kick", "", ""], "ps": "kˈɪk.", "gap": 200, "carrier": 0, "dur": 0.48, "slow": 0.77, "tried": 1}
+{"id": "w:sick", "score": 2, "asr": ["sick", "", ""], "ps": "sˈɪk.", "gap": 180, "carrier": 0, "dur": 0.54, "slow": 0.86, "tried": 1}
+{"id": "w:pick", "score": 2, "asr": ["pick", "", ""], "ps": "pˈɪk.", "gap": 250, "carrier": 0, "dur": 0.49, "slow": 0.79, "tried": 1}
+{"id": "w:lick", "score": 2, "asr": ["Lick", "", ""], "ps": "lˈɪk.", "gap": 240, "carrier": 0, "dur": 0.52, "slow": 0.82, "tried": 1}
+{"id": "w:tick", "score": 2, "asr": ["tick", "", ""], "ps": "tˈɪk.", "gap": 200, "carrier": 0, "dur": 0.51, "slow": 0.8, "tried": 1}
+{"id": "w:neck", "score": 2, "asr": ["neck", "", ""], "ps": "nˈɛk.", "gap": 220, "carrier": 2, "dur": 0.55, "slow": 0.88, "tried": 3}
+{"id": "w:deck", "score": 2, "asr": ["Dack", "Deck", ""], "ps": "dˈɛk.", "gap": 180, "carrier": 0, "dur": 0.54, "slow": 0.84, "tried": 1}
+{"id": "w:peck", "score": 1, "asr": ["pack", "Pack", "peck"], "ps": "pˈɛk.", "gap": 220, "carrier": 0, "dur": 0.52, "slow": 0.8, "tried": 3}
+{"id": "w:bell", "score": 2, "asr": ["Bell", "", ""], "ps": "bˈɛl.", "gap": 150, "carrier": 0, "dur": 0.51, "slow": 0.85, "tried": 1}
+{"id": "w:tell", "score": 2, "asr": ["tell", "", ""], "ps": "tˈɛl.", "gap": 180, "carrier": 0, "dur": 0.54, "slow": 0.86, "tried": 1}
+{"id": "w:sell", "score": 2, "asr": ["cell", "", ""], "ps": "sˈɛl.", "gap": 180, "carrier": 0, "dur": 0.53, "slow": 0.83, "tried": 1}
+{"id": "w:yell", "score": 2, "asr": ["yell", "", ""], "ps": "jˈɛl.", "gap": 240, "carrier": 0, "dur": 0.53, "slow": 0.84, "tried": 1}
+{"id": "w:well", "score": 2, "asr": ["Well.", "", ""], "ps": "wˈɛl.", "gap": 240, "carrier": 0, "dur": 0.46, "slow": 0.72, "tried": 1}
+{"id": "w:hill", "score": 2, "asr": ["hill", "", ""], "ps": "hˈɪl.", "gap": 170, "carrier": 0, "dur": 0.47, "slow": 0.74, "tried": 1}
+{"id": "w:fill", "score": 2, "asr": ["fill", "", ""], "ps": "fˈɪl.", "gap": 190, "carrier": 0, "dur": 0.49, "slow": 0.8, "tried": 1}
+{"id": "w:will", "score": 2, "asr": ["will", "", ""], "ps": "wˈɪl.", "gap": 240, "carrier": 0, "dur": 0.52, "slow": 0.81, "tried": 1}
+{"id": "w:pill", "score": 2, "asr": ["pill", "", ""], "ps": "pˈɪl.", "gap": 170, "carrier": 0, "dur": 0.48, "slow": 0.78, "tried": 1}
+{"id": "w:doll", "score": 2, "asr": ["doll", "", ""], "ps": "dˈɑl.", "gap": 210, "carrier": 0, "dur": 0.46, "slow": 0.73, "tried": 1}
+{"id": "w:gull", "score": 2, "asr": ["Gull", "", ""], "ps": "ɡˈʌl.", "gap": 210, "carrier": 0, "dur": 0.52, "slow": 0.83, "tried": 1}
+{"id": "w:off", "score": 2, "asr": ["off", "", ""], "ps": "ˈɔf.", "gap": 240, "carrier": 0, "dur": 0.48, "slow": 0.79, "tried": 1}
+{"id": "w:puff", "score": 2, "asr": ["puff puff", "Puff", ""], "ps": "pˈʌf.", "gap": 230, "carrier": 0, "dur": 0.52, "slow": 0.82, "tried": 1}
+{"id": "w:huff", "score": 2, "asr": ["half", "Huff.", ""], "ps": "hˈʌf.", "gap": 200, "carrier": 0, "dur": 0.51, "slow": 0.8, "tried": 1}
+{"id": "w:cuff", "score": 2, "asr": ["cuff", "", ""], "ps": "kˈʌf.", "gap": 220, "carrier": 0, "dur": 0.49, "slow": 0.79, "tried": 1}
+{"id": "w:miss", "score": 2, "asr": ["Miss", "", ""], "ps": "mˈɪs.", "gap": 250, "carrier": 0, "dur": 0.57, "slow": 0.92, "tried": 1}
+{"id": "w:kiss", "score": 2, "asr": ["Kiss", "", ""], "ps": "kˈɪs.", "gap": 230, "carrier": 0, "dur": 0.53, "slow": 0.85, "tried": 1}
+{"id": "w:hiss", "score": 2, "asr": ["hiss", "", ""], "ps": "hˈɪs.", "gap": 210, "carrier": 0, "dur": 0.51, "slow": 0.81, "tried": 1}
+{"id": "w:mess", "score": 2, "asr": ["mess", "", ""], "ps": "mˈɛs.", "gap": 250, "carrier": 0, "dur": 0.6, "slow": 0.96, "tried": 1}
+{"id": "w:boss", "score": 2, "asr": ["boss", "", ""], "ps": "bˈɔs.", "gap": 200, "carrier": 0, "dur": 0.6, "slow": 0.96, "tried": 1}
+{"id": "w:toss", "score": 2, "asr": ["Toss", "", ""], "ps": "tˈɔs.", "gap": 260, "carrier": 0, "dur": 0.6, "slow": 0.97, "tried": 1}
+{"id": "w:buzz", "score": 2, "asr": ["buzz", "", ""], "ps": "bˈʌz.", "gap": 220, "carrier": 0, "dur": 0.54, "slow": 0.86, "tried": 1}
+{"id": "w:fizz", "score": 2, "asr": ["Fizz", "", ""], "ps": "fˈɪz.", "gap": 230, "carrier": 0, "dur": 0.52, "slow": 0.81, "tried": 1}
+{"id": "w:fuzz", "score": 2, "asr": ["Fuzz", "", ""], "ps": "fˈʌz.", "gap": 240, "carrier": 0, "dur": 0.54, "slow": 0.86, "tried": 1}
+{"id": "w:jazz", "score": 2, "asr": ["jazz", "", ""], "ps": "ʤˈæz.", "gap": 210, "carrier": 0, "dur": 0.59, "slow": 0.96, "tried": 1}
+{"id": "w:ship", "score": 2, "asr": ["ship", "", ""], "ps": "ʃˈɪp.", "gap": 170, "carrier": 0, "dur": 0.52, "slow": 0.81, "tried": 1}
+{"id": "w:shop", "score": 2, "asr": ["shop", "", ""], "ps": "ʃˈɑp.", "gap": 200, "carrier": 0, "dur": 0.56, "slow": 0.92, "tried": 1}
+{"id": "w:shed", "score": 2, "asr": ["shad", "Shed", ""], "ps": "ʃˈɛd.", "gap": 210, "carrier": 0, "dur": 0.56, "slow": 0.9, "tried": 1}
+{"id": "w:shut", "score": 2, "asr": ["shut", "", ""], "ps": "ʃˈʌt.", "gap": 190, "carrier": 0, "dur": 0.56, "slow": 0.9, "tried": 1}
+{"id": "w:shin", "score": 2, "asr": ["Shin", "", ""], "ps": "ʃˈɪn.", "gap": 150, "carrier": 0, "dur": 0.54, "slow": 0.86, "tried": 1}
+{"id": "w:shot", "score": 2, "asr": ["shot", "", ""], "ps": "ʃˈɑt.", "gap": 170, "carrier": 0, "dur": 0.53, "slow": 0.84, "tried": 1}
+{"id": "w:shell", "score": 2, "asr": ["shell", "", ""], "ps": "ʃˈɛl.", "gap": 140, "carrier": 0, "dur": 0.55, "slow": 0.86, "tried": 1}
+{"id": "w:fish", "score": 2, "asr": ["fish", "", ""], "ps": "fˈɪʃ.", "gap": 220, "carrier": 0, "dur": 0.49, "slow": 0.8, "tried": 1}
+{"id": "w:dish", "score": 2, "asr": ["dish", "", ""], "ps": "dˈɪʃ.", "gap": 190, "carrier": 0, "dur": 0.53, "slow": 0.85, "tried": 1}
+{"id": "w:wish", "score": 2, "asr": ["wish", "", ""], "ps": "wˈɪʃ.", "gap": 220, "carrier": 0, "dur": 0.56, "slow": 0.88, "tried": 1}
+{"id": "w:rush", "score": 2, "asr": ["Rush", "", ""], "ps": "ɹˈʌʃ.", "gap": 230, "carrier": 0, "dur": 0.57, "slow": 0.93, "tried": 1}
+{"id": "w:hush", "score": 2, "asr": ["Hush", "", ""], "ps": "hˈʌʃ.", "gap": 200, "carrier": 0, "dur": 0.55, "slow": 0.86, "tried": 1}
+{"id": "w:cash", "score": 2, "asr": ["cash", "", ""], "ps": "kˈæʃ.", "gap": 230, "carrier": 0, "dur": 0.62, "slow": 1.0, "tried": 1}
+{"id": "w:mash", "score": 2, "asr": ["MASH", "", ""], "ps": "mˈæʃ.", "gap": 250, "carrier": 0, "dur": 0.65, "slow": 1.02, "tried": 1}
+{"id": "w:dash", "score": 2, "asr": ["dash", "", ""], "ps": "dˈæʃ.", "gap": 200, "carrier": 0, "dur": 0.61, "slow": 0.97, "tried": 1}
+{"id": "w:rash", "score": 2, "asr": ["rash", "", ""], "ps": "ɹˈæʃ.", "gap": 230, "carrier": 0, "dur": 0.65, "slow": 1.02, "tried": 1}
+{"id": "w:mesh", "score": 1, "asr": ["MASH", "Nash", "mesh"], "ps": "mˈɛʃ.", "gap": 240, "carrier": 0, "dur": 0.58, "slow": 0.93, "tried": 3}
+{"id": "w:chip", "score": 2, "asr": ["chip", "", ""], "ps": "ʧˈɪp.", "gap": 180, "carrier": 0, "dur": 0.47, "slow": 0.75, "tried": 1}
+{"id": "w:chin", "score": 2, "asr": ["Chen", "Chin", ""], "ps": "ʧˈɪn.", "gap": 180, "carrier": 0, "dur": 0.49, "slow": 0.8, "tried": 1}
+{"id": "w:chop", "score": 2, "asr": ["chop", "", ""], "ps": "ʧˈɑp.", "gap": 220, "carrier": 0, "dur": 0.52, "slow": 0.82, "tried": 1}
+{"id": "w:chat", "score": 2, "asr": ["chat", "", ""], "ps": "ʧˈæt.", "gap": 190, "carrier": 0, "dur": 0.47, "slow": 0.78, "tried": 1}
+{"id": "w:chess", "score": 2, "asr": ["chess", "", ""], "ps": "ʧˈɛs.", "gap": 220, "carrier": 0, "dur": 0.55, "slow": 0.91, "tried": 1}
+{"id": "w:chill", "score": 2, "asr": ["chill", "", ""], "ps": "ʧˈɪl.", "gap": 170, "carrier": 0, "dur": 0.52, "slow": 0.84, "tried": 1}
+{"id": "w:check", "score": 2, "asr": ["check", "", ""], "ps": "ʧˈɛk.", "gap": 190, "carrier": 0, "dur": 0.51, "slow": 0.82, "tried": 1}
+{"id": "w:chick", "score": 2, "asr": ["CHICK", "", ""], "ps": "ʧˈɪk.", "gap": 170, "carrier": 0, "dur": 0.5, "slow": 0.81, "tried": 1}
+{"id": "w:chug", "score": 2, "asr": ["chug", "", ""], "ps": "ʧˈʌɡ.", "gap": 210, "carrier": 0, "dur": 0.56, "slow": 0.9, "tried": 1}
+{"id": "w:chum", "score": 2, "asr": ["chum", "", ""], "ps": "ʧˈʌm.", "gap": 190, "carrier": 0, "dur": 0.52, "slow": 0.83, "tried": 1}
+{"id": "w:much", "score": 2, "asr": ["much", "", ""], "ps": "mˈʌʧ.", "gap": 240, "carrier": 0, "dur": 0.58, "slow": 0.93, "tried": 1}
+{"id": "w:rich", "score": 2, "asr": ["rich", "", ""], "ps": "ɹˈɪʧ.", "gap": 240, "carrier": 0, "dur": 0.58, "slow": 0.93, "tried": 1}
+{"id": "w:such", "score": 2, "asr": ["such", "", ""], "ps": "sˈʌʧ.", "gap": 170, "carrier": 0, "dur": 0.58, "slow": 0.94, "tried": 1}
+{"id": "w:thin", "score": 2, "asr": ["thin", "", ""], "ps": "θˈɪn.", "gap": 280, "carrier": 0, "dur": 0.43, "slow": 0.69, "tried": 1}
+{"id": "w:thick", "score": 2, "asr": ["thick", "", ""], "ps": "θˈɪk.", "gap": 290, "carrier": 0, "dur": 0.45, "slow": 0.7, "tried": 1}
+{"id": "w:thud", "score": 2, "asr": ["thud", "", ""], "ps": "θˈʌd.", "gap": 320, "carrier": 1, "dur": 0.47, "slow": 0.73, "tried": 2}
+{"id": "w:this", "score": 2, "asr": ["This.", "", ""], "ps": "ðˈɪs.", "gap": 220, "carrier": 0, "dur": 0.57, "slow": 0.92, "tried": 1}
+{"id": "w:that", "score": 2, "asr": ["that", "", ""], "ps": "ðˈæt.", "gap": 180, "carrier": 0, "dur": 0.47, "slow": 0.76, "tried": 1}
+{"id": "w:then", "score": 2, "asr": ["then", "", ""], "ps": "ðˈɛn.", "gap": 230, "carrier": 0, "dur": 0.49, "slow": 0.78, "tried": 1}
+{"id": "w:them", "score": 2, "asr": ["them", "", ""], "ps": "ðˌɛm.", "gap": 220, "carrier": 0, "dur": 0.53, "slow": 0.82, "tried": 1}
+{"id": "w:bath", "score": 2, "asr": ["bath", "", ""], "ps": "bˈæθ.", "gap": 170, "carrier": 0, "dur": 0.57, "slow": 0.93, "tried": 1}
+{"id": "w:math", "score": 2, "asr": ["Math", "", ""], "ps": "mˈæθ.", "gap": 240, "carrier": 0, "dur": 0.58, "slow": 0.93, "tried": 1}
+{"id": "w:path", "score": 2, "asr": ["path", "", ""], "ps": "pˈæθ.", "gap": 250, "carrier": 0, "dur": 0.57, "slow": 0.88, "tried": 1}
+{"id": "w:moth", "score": 2, "asr": ["moth", "", ""], "ps": "mˈɔθ.", "gap": 240, "carrier": 0, "dur": 0.57, "slow": 0.94, "tried": 1}
+{"id": "w:with", "score": 2, "asr": ["with", "", ""], "ps": "wɪð.", "gap": 240, "carrier": 0, "dur": 0.44, "slow": 0.69, "tried": 1}
+{"id": "w:when", "score": 2, "asr": ["when", "", ""], "ps": "wˌɛn.", "gap": 200, "carrier": 0, "dur": 0.47, "slow": 0.75, "tried": 1}
+{"id": "w:whip", "score": 2, "asr": ["whip", "", ""], "ps": "wˈɪp.", "gap": 260, "carrier": 0, "dur": 0.47, "slow": 0.76, "tried": 1}
+{"id": "w:which", "score": 2, "asr": ["which", "", ""], "ps": "wˌɪʧ.", "gap": 170, "carrier": 0, "dur": 0.54, "slow": 0.85, "tried": 1}
+{"id": "w:stop", "score": 2, "asr": ["Stop", "", ""], "ps": "stˈɑp.", "gap": 190, "carrier": 0, "dur": 0.6, "slow": 0.98, "tried": 1}
+{"id": "w:step", "score": 2, "asr": ["step", "", ""], "ps": "stˈɛp.", "gap": 160, "carrier": 0, "dur": 0.57, "slow": 0.91, "tried": 1}
+{"id": "w:spin", "score": 2, "asr": ["Spin", "", ""], "ps": "spˈɪn.", "gap": 180, "carrier": 0, "dur": 0.67, "slow": 1.1, "tried": 1}
+{"id": "w:spot", "score": 2, "asr": ["Spot", "", ""], "ps": "spˈɑt.", "gap": 180, "carrier": 0, "dur": 0.65, "slow": 1.05, "tried": 1}
+{"id": "w:snap", "score": 2, "asr": ["snap", "", ""], "ps": "snˈæp.", "gap": 190, "carrier": 0, "dur": 0.61, "slow": 1.0, "tried": 1}
+{"id": "w:swim", "score": 2, "asr": ["Swim", "", ""], "ps": "swˈɪm.", "gap": 180, "carrier": 0, "dur": 0.61, "slow": 0.98, "tried": 1}
+{"id": "w:sled", "score": 2, "asr": ["sled", "", ""], "ps": "slˈɛd.", "gap": 160, "carrier": 0, "dur": 0.66, "slow": 1.03, "tried": 1}
+{"id": "w:slip", "score": 2, "asr": ["Slip", "", ""], "ps": "slˈɪp.", "gap": 170, "carrier": 0, "dur": 0.58, "slow": 0.91, "tried": 1}
+{"id": "w:slug", "score": 2, "asr": ["slug", "", ""], "ps": "slˈʌɡ.", "gap": 160, "carrier": 0, "dur": 0.67, "slow": 1.05, "tried": 1}
+{"id": "w:skip", "score": 2, "asr": ["skip", "", ""], "ps": "skˈɪp.", "gap": 170, "carrier": 0, "dur": 0.57, "slow": 0.93, "tried": 1}
+{"id": "w:flag", "score": 2, "asr": ["flag", "", ""], "ps": "flˈæɡ.", "gap": 210, "carrier": 0, "dur": 0.59, "slow": 0.96, "tried": 1}
+{"id": "w:flip", "score": 2, "asr": ["flip", "", ""], "ps": "flˈɪp.", "gap": 200, "carrier": 0, "dur": 0.51, "slow": 0.81, "tried": 1}
+{"id": "w:flat", "score": 2, "asr": ["flat", "", ""], "ps": "flˈæt.", "gap": 210, "carrier": 0, "dur": 0.53, "slow": 0.82, "tried": 1}
+{"id": "w:frog", "score": 2, "asr": ["frog", "", ""], "ps": "fɹˈɔɡ.", "gap": 210, "carrier": 0, "dur": 0.57, "slow": 0.94, "tried": 1}
+{"id": "w:clap", "score": 2, "asr": ["clap", "", ""], "ps": "klˈæp.", "gap": 190, "carrier": 0, "dur": 0.56, "slow": 0.91, "tried": 1}
+{"id": "w:club", "score": 2, "asr": ["club", "", ""], "ps": "klˈʌb.", "gap": 190, "carrier": 0, "dur": 0.56, "slow": 0.88, "tried": 1}
+{"id": "w:clip", "score": 2, "asr": ["clip", "", ""], "ps": "klˈɪp.", "gap": 180, "carrier": 0, "dur": 0.46, "slow": 0.75, "tried": 1}
+{"id": "w:crab", "score": 2, "asr": ["crab", "", ""], "ps": "kɹˈæb.", "gap": 190, "carrier": 0, "dur": 0.58, "slow": 0.92, "tried": 1}
+{"id": "w:crib", "score": 2, "asr": ["crib", "", ""], "ps": "kɹˈɪb.", "gap": 180, "carrier": 0, "dur": 0.57, "slow": 0.91, "tried": 1}
+{"id": "w:drum", "score": 2, "asr": ["drum", "", ""], "ps": "dɹˈʌm.", "gap": 200, "carrier": 0, "dur": 0.55, "slow": 0.9, "tried": 1}
+{"id": "w:drip", "score": 2, "asr": ["drip", "", ""], "ps": "dɹˈɪp.", "gap": 180, "carrier": 0, "dur": 0.56, "slow": 0.84, "tried": 1}
+{"id": "w:drop", "score": 2, "asr": ["drop", "", ""], "ps": "dɹˈɑp.", "gap": 210, "carrier": 0, "dur": 0.6, "slow": 0.98, "tried": 1}
+{"id": "w:trip", "score": 2, "asr": ["trip", "", ""], "ps": "tɹˈɪp.", "gap": 140, "carrier": 0, "dur": 0.52, "slow": 0.83, "tried": 1}
+{"id": "w:trap", "score": 2, "asr": ["trap", "", ""], "ps": "tɹˈæp.", "gap": 170, "carrier": 0, "dur": 0.56, "slow": 0.89, "tried": 1}
+{"id": "w:twin", "score": 2, "asr": ["twin", "", ""], "ps": "twˈɪn.", "gap": 150, "carrier": 0, "dur": 0.55, "slow": 0.88, "tried": 1}
+{"id": "w:grin", "score": 2, "asr": ["Grin", "", ""], "ps": "ɡɹˈɪn.", "gap": 210, "carrier": 0, "dur": 0.56, "slow": 0.9, "tried": 1}
+{"id": "w:grab", "score": 2, "asr": ["grab", "", ""], "ps": "ɡɹˈæb.", "gap": 270, "carrier": 0, "dur": 0.56, "slow": 0.91, "tried": 1}
+{"id": "w:glad", "score": 2, "asr": ["glad", "", ""], "ps": "ɡlˈæd.", "gap": 200, "carrier": 0, "dur": 0.58, "slow": 0.92, "tried": 1}
+{"id": "w:plug", "score": 2, "asr": ["plug", "", ""], "ps": "plˈʌɡ.", "gap": 210, "carrier": 0, "dur": 0.57, "slow": 0.94, "tried": 1}
+{"id": "w:plum", "score": 2, "asr": ["plumb", "", ""], "ps": "plˈʌm.", "gap": 190, "carrier": 0, "dur": 0.58, "slow": 0.94, "tried": 1}
+{"id": "w:plan", "score": 2, "asr": ["plan", "", ""], "ps": "plˈæn.", "gap": 230, "carrier": 0, "dur": 0.59, "slow": 0.97, "tried": 1}
+{"id": "w:plus", "score": 1, "asr": ["+", "", "plus"], "ps": "plˈʌs.", "gap": 190, "carrier": 0, "dur": 0.6, "slow": 0.96, "tried": 3}
+{"id": "w:truck", "score": 2, "asr": ["truck", "", ""], "ps": "tɹˈʌk.", "gap": 170, "carrier": 0, "dur": 0.56, "slow": 0.89, "tried": 1}
+{"id": "w:block", "score": 2, "asr": ["block", "", ""], "ps": "blˈɑk.", "gap": 200, "carrier": 0, "dur": 0.56, "slow": 0.91, "tried": 1}
+{"id": "w:black", "score": 2, "asr": ["black", "", ""], "ps": "blˈæk.", "gap": 220, "carrier": 0, "dur": 0.54, "slow": 0.86, "tried": 1}
+{"id": "w:brick", "score": 2, "asr": ["brick", "", ""], "ps": "bɹˈɪk.", "gap": 210, "carrier": 0, "dur": 0.59, "slow": 0.95, "tried": 1}
+{"id": "w:brush", "score": 2, "asr": ["brush", "", ""], "ps": "bɹˈʌʃ.", "gap": 190, "carrier": 0, "dur": 0.65, "slow": 1.02, "tried": 1}
+{"id": "w:crash", "score": 2, "asr": ["crash", "", ""], "ps": "kɹˈæʃ.", "gap": 180, "carrier": 0, "dur": 0.63, "slow": 1.01, "tried": 1}
+{"id": "w:fresh", "score": 2, "asr": ["fresh", "", ""], "ps": "fɹˈɛʃ.", "gap": 200, "carrier": 0, "dur": 0.56, "slow": 0.91, "tried": 1}
+{"id": "w:smell", "score": 2, "asr": ["Smell", "", ""], "ps": "smˈɛl.", "gap": 180, "carrier": 0, "dur": 0.59, "slow": 0.94, "tried": 1}
+{"id": "w:spill", "score": 2, "asr": ["spill", "", ""], "ps": "spˈɪl.", "gap": 170, "carrier": 0, "dur": 0.65, "slow": 1.05, "tried": 1}
+{"id": "w:still", "score": 2, "asr": ["still", "", ""], "ps": "stˈɪl.", "gap": 170, "carrier": 0, "dur": 0.59, "slow": 0.94, "tried": 1}
+{"id": "w:stick", "score": 2, "asr": ["stick", "", ""], "ps": "stˈɪk.", "gap": 150, "carrier": 0, "dur": 0.59, "slow": 0.96, "tried": 1}
+{"id": "w:snack", "score": 2, "asr": ["snack", "", ""], "ps": "snˈæk.", "gap": 170, "carrier": 0, "dur": 0.65, "slow": 1.03, "tried": 1}
+{"id": "w:clock", "score": 2, "asr": ["clock", "", ""], "ps": "klˈɑk.", "gap": 200, "carrier": 0, "dur": 0.6, "slow": 1.0, "tried": 1}
+{"id": "w:dress", "score": 2, "asr": ["dress", "", ""], "ps": "dɹˈɛs.", "gap": 200, "carrier": 0, "dur": 0.67, "slow": 1.05, "tried": 1}
+{"id": "w:grass", "score": 2, "asr": ["grass", "", ""], "ps": "ɡɹˈæs.", "gap": 220, "carrier": 0, "dur": 0.66, "slow": 1.05, "tried": 1}
+{"id": "w:cross", "score": 2, "asr": ["cross", "", ""], "ps": "kɹˈɔs.", "gap": 210, "carrier": 0, "dur": 0.64, "slow": 1.01, "tried": 1}
+{"id": "w:sniff", "score": 2, "asr": ["SNF", "Sniff", ""], "ps": "snˈɪf.", "gap": 180, "carrier": 0, "dur": 0.65, "slow": 1.02, "tried": 1}
+{"id": "w:cliff", "score": 2, "asr": ["Cliff", "", ""], "ps": "klˈɪf.", "gap": 200, "carrier": 0, "dur": 0.59, "slow": 0.94, "tried": 1}
+{"id": "w:fluff", "score": 2, "asr": ["fluff", "", ""], "ps": "flˈʌf.", "gap": 210, "carrier": 0, "dur": 0.55, "slow": 0.88, "tried": 1}
+{"id": "w:flash", "score": 2, "asr": ["flash", "", ""], "ps": "flˈæʃ.", "gap": 220, "carrier": 0, "dur": 0.62, "slow": 0.99, "tried": 1}
+{"id": "w:trash", "score": 2, "asr": ["trash", "", ""], "ps": "tɹˈæʃ.", "gap": 190, "carrier": 0, "dur": 0.69, "slow": 1.1, "tried": 1}
+{"id": "w:crush", "score": 2, "asr": ["crush", "", ""], "ps": "kɹˈʌʃ.", "gap": 200, "carrier": 0, "dur": 0.59, "slow": 0.94, "tried": 1}
+{"id": "w:glass", "score": 2, "asr": ["glass", "", ""], "ps": "ɡlˈæs.", "gap": 190, "carrier": 0, "dur": 0.62, "slow": 1.01, "tried": 1}
+{"id": "w:press", "score": 2, "asr": ["Press", "", ""], "ps": "pɹˈɛs.", "gap": 200, "carrier": 0, "dur": 0.59, "slow": 0.95, "tried": 1}
+{"id": "w:drill", "score": 2, "asr": ["drill", "", ""], "ps": "dɹˈɪl.", "gap": 170, "carrier": 0, "dur": 0.6, "slow": 0.97, "tried": 1}
+{"id": "w:grill", "score": 2, "asr": ["Grill", "", ""], "ps": "ɡɹˈɪl.", "gap": 220, "carrier": 0, "dur": 0.53, "slow": 0.86, "tried": 1}
+{"id": "w:skull", "score": 2, "asr": ["skull", "", ""], "ps": "skˈʌl.", "gap": 170, "carrier": 0, "dur": 0.64, "slow": 1.03, "tried": 1}
+{"id": "w:spell", "score": 2, "asr": ["Spell", "", ""], "ps": "spˈɛl.", "gap": 170, "carrier": 0, "dur": 0.66, "slow": 1.05, "tried": 1}
+{"id": "w:stuff", "score": 2, "asr": ["stuff", "", ""], "ps": "stˈʌf.", "gap": 180, "carrier": 0, "dur": 0.59, "slow": 0.97, "tried": 1}
+{"id": "w:stiff", "score": 2, "asr": ["stiff", "", ""], "ps": "stˈɪf.", "gap": 180, "carrier": 0, "dur": 0.59, "slow": 0.95, "tried": 1}
+{"id": "w:jump", "score": 2, "asr": ["jump", "", ""], "ps": "ʤˈʌmp.", "gap": 190, "carrier": 0, "dur": 0.48, "slow": 0.76, "tried": 1}
+{"id": "w:bump", "score": 2, "asr": ["Bump", "", ""], "ps": "bˈʌmp.", "gap": 170, "carrier": 0, "dur": 0.52, "slow": 0.84, "tried": 1}
+{"id": "w:pump", "score": 2, "asr": ["pump", "", ""], "ps": "pˈʌmp.", "gap": 210, "carrier": 0, "dur": 0.53, "slow": 0.84, "tried": 1}
+{"id": "w:lamp", "score": 2, "asr": ["lamp", "", ""], "ps": "lˈæmp.", "gap": 250, "carrier": 0, "dur": 0.54, "slow": 0.84, "tried": 1}
+{"id": "w:camp", "score": 2, "asr": ["camp", "", ""], "ps": "kˈæmp.", "gap": 240, "carrier": 0, "dur": 0.54, "slow": 0.82, "tried": 1}
+{"id": "w:ramp", "score": 2, "asr": ["ramp", "", ""], "ps": "ɹˈæmp.", "gap": 230, "carrier": 0, "dur": 0.54, "slow": 0.85, "tried": 1}
+{"id": "w:hand", "score": 2, "asr": ["hand", "", ""], "ps": "hˈænd.", "gap": 230, "carrier": 0, "dur": 0.57, "slow": 0.92, "tried": 1}
+{"id": "w:sand", "score": 2, "asr": ["Sand", "", ""], "ps": "sˈænd.", "gap": 220, "carrier": 0, "dur": 0.62, "slow": 0.99, "tried": 1}
+{"id": "w:land", "score": 2, "asr": ["Land", "", ""], "ps": "lˈænd.", "gap": 260, "carrier": 0, "dur": 0.6, "slow": 0.96, "tried": 1}
+{"id": "w:band", "score": 2, "asr": ["Band", "", ""], "ps": "bˈænd.", "gap": 240, "carrier": 0, "dur": 0.53, "slow": 0.85, "tried": 1}
+{"id": "w:bend", "score": 2, "asr": ["Bend", "", ""], "ps": "bˈɛnd.", "gap": 180, "carrier": 0, "dur": 0.56, "slow": 0.92, "tried": 1}
+{"id": "w:send", "score": 2, "asr": ["sand", "Send", ""], "ps": "sˈɛnd.", "gap": 170, "carrier": 0, "dur": 0.58, "slow": 0.95, "tried": 1}
+{"id": "w:mend", "score": 2, "asr": ["manned", "Mend", ""], "ps": "mˈɛnd.", "gap": 260, "carrier": 0, "dur": 0.57, "slow": 0.94, "tried": 1}
+{"id": "w:pond", "score": 2, "asr": ["pond pond", "Pond", ""], "ps": "pˈɑnd.", "gap": 260, "carrier": 0, "dur": 0.61, "slow": 0.99, "tried": 1}
+{"id": "w:tent", "score": 2, "asr": ["tent", "", ""], "ps": "tˈɛnt.", "gap": 200, "carrier": 0, "dur": 0.56, "slow": 0.89, "tried": 1}
+{"id": "w:went", "score": 2, "asr": ["went", "", ""], "ps": "wˈɛnt.", "gap": 250, "carrier": 0, "dur": 0.54, "slow": 0.85, "tried": 1}
+{"id": "w:hunt", "score": 2, "asr": ["hunt", "", ""], "ps": "hˈʌnt.", "gap": 220, "carrier": 0, "dur": 0.55, "slow": 0.88, "tried": 1}
+{"id": "w:mint", "score": 2, "asr": ["mint", "", ""], "ps": "mˈɪnt.", "gap": 240, "carrier": 0, "dur": 0.56, "slow": 0.91, "tried": 1}
+{"id": "w:lunch", "score": 2, "asr": ["lunch", "", ""], "ps": "lˈʌnʧ.", "gap": 250, "carrier": 0, "dur": 0.6, "slow": 0.98, "tried": 1}
+{"id": "w:bench", "score": 2, "asr": ["bench", "", ""], "ps": "bˈɛnʧ.", "gap": 170, "carrier": 0, "dur": 0.61, "slow": 0.99, "tried": 1}
+{"id": "w:pinch", "score": 2, "asr": ["pinch", "", ""], "ps": "pˈɪnʧ.", "gap": 210, "carrier": 0, "dur": 0.58, "slow": 0.92, "tried": 1}
+{"id": "w:punch", "score": 2, "asr": ["punch", "", ""], "ps": "pˈʌnʧ.", "gap": 210, "carrier": 0, "dur": 0.56, "slow": 0.89, "tried": 1}
+{"id": "w:inch", "score": 2, "asr": ["inch", "", ""], "ps": "ˈɪnʧ.", "gap": 250, "carrier": 0, "dur": 0.55, "slow": 0.88, "tried": 1}
+{"id": "w:nest", "score": 2, "asr": ["Nest", "", ""], "ps": "nˈɛst.", "gap": 220, "carrier": 0, "dur": 0.61, "slow": 0.98, "tried": 1}
+{"id": "w:best", "score": 2, "asr": ["Best", "", ""], "ps": "bˈɛst.", "gap": 200, "carrier": 0, "dur": 0.55, "slow": 0.86, "tried": 1}
+{"id": "w:rest", "score": 2, "asr": ["Rest", "", ""], "ps": "ɹˈɛst.", "gap": 220, "carrier": 0, "dur": 0.58, "slow": 0.94, "tried": 1}
+{"id": "w:west", "score": 2, "asr": ["West", "", ""], "ps": "wˈɛst.", "gap": 220, "carrier": 0, "dur": 0.61, "slow": 0.98, "tried": 1}
+{"id": "w:vest", "score": 2, "asr": ["Vest", "", ""], "ps": "vˈɛst.", "gap": 190, "carrier": 0, "dur": 0.61, "slow": 0.99, "tried": 1}
+{"id": "w:test", "score": 2, "asr": ["test", "", ""], "ps": "tˈɛst.", "gap": 200, "carrier": 0, "dur": 0.58, "slow": 0.94, "tried": 1}
+{"id": "w:fist", "score": 2, "asr": ["Fist", "", ""], "ps": "fˈɪst.", "gap": 260, "carrier": 0, "dur": 0.53, "slow": 0.83, "tried": 1}
+{"id": "w:list", "score": 2, "asr": ["list", "", ""], "ps": "lˈɪst.", "gap": 220, "carrier": 0, "dur": 0.58, "slow": 0.93, "tried": 1}
+{"id": "w:dust", "score": 2, "asr": ["Dust", "", ""], "ps": "dˈʌst.", "gap": 200, "carrier": 0, "dur": 0.55, "slow": 0.86, "tried": 1}
+{"id": "w:must", "score": 2, "asr": ["must", "", ""], "ps": "mˈʌst.", "gap": 160, "carrier": 0, "dur": 0.55, "slow": 0.86, "tried": 1}
+{"id": "w:just", "score": 2, "asr": ["Just", "", ""], "ps": "ʤˈʌst.", "gap": 180, "carrier": 0, "dur": 0.49, "slow": 0.8, "tried": 1}
+{"id": "w:fast", "score": 2, "asr": ["fast", "", ""], "ps": "fˈæst.", "gap": 240, "carrier": 0, "dur": 0.58, "slow": 0.94, "tried": 1}
+{"id": "w:last", "score": 2, "asr": ["last", "", ""], "ps": "lˈæst.", "gap": 220, "carrier": 0, "dur": 0.66, "slow": 1.07, "tried": 1}
+{"id": "w:lost", "score": 2, "asr": ["lost", "", ""], "ps": "lˈɔst.", "gap": 220, "carrier": 0, "dur": 0.64, "slow": 1.02, "tried": 1}
+{"id": "w:milk", "score": 2, "asr": ["milk", "", ""], "ps": "mˈɪlk.", "gap": 210, "carrier": 0, "dur": 0.58, "slow": 0.95, "tried": 1}
+{"id": "w:belt", "score": 2, "asr": ["belt", "", ""], "ps": "bˈɛlt.", "gap": 170, "carrier": 0, "dur": 0.61, "slow": 0.99, "tried": 1}
+{"id": "w:melt", "score": 2, "asr": ["melt", "", ""], "ps": "mˈɛlt.", "gap": 220, "carrier": 0, "dur": 0.64, "slow": 1.01, "tried": 1}
+{"id": "w:felt", "score": 2, "asr": ["felt", "", ""], "ps": "fˈɛlt.", "gap": 260, "carrier": 0, "dur": 0.54, "slow": 0.86, "tried": 1}
+{"id": "w:help", "score": 2, "asr": ["help", "", ""], "ps": "hˈɛlp.", "gap": 190, "carrier": 0, "dur": 0.51, "slow": 0.81, "tried": 1}
+{"id": "w:gift", "score": 2, "asr": ["gift", "", ""], "ps": "ɡˈɪft.", "gap": 190, "carrier": 0, "dur": 0.64, "slow": 0.99, "tried": 1}
+{"id": "w:lift", "score": 2, "asr": ["lift", "", ""], "ps": "lˈɪft.", "gap": 220, "carrier": 0, "dur": 0.61, "slow": 0.99, "tried": 1}
+{"id": "w:left", "score": 2, "asr": ["Left", "", ""], "ps": "lˈɛft.", "gap": 240, "carrier": 0, "dur": 0.57, "slow": 0.93, "tried": 1}
+{"id": "w:soft", "score": 2, "asr": ["soft", "", ""], "ps": "sˈɔft.", "gap": 210, "carrier": 0, "dur": 0.65, "slow": 1.04, "tried": 1}
+{"id": "w:desk", "score": 2, "asr": ["Desk", "", ""], "ps": "dˈɛsk.", "gap": 200, "carrier": 0, "dur": 0.53, "slow": 0.85, "tried": 1}
+{"id": "w:mask", "score": 2, "asr": ["mask", "", ""], "ps": "mˈæsk.", "gap": 220, "carrier": 0, "dur": 0.68, "slow": 1.11, "tried": 1}
+{"id": "w:ask", "score": 2, "asr": ["Ask", "", ""], "ps": "ˈæsk.", "gap": 210, "carrier": 0, "dur": 0.59, "slow": 0.96, "tried": 1}
+{"id": "w:kept", "score": 2, "asr": ["capped", "Kept.", ""], "ps": "kˈɛpt.", "gap": 210, "carrier": 0, "dur": 0.49, "slow": 0.77, "tried": 1}
+{"id": "w:next", "score": 2, "asr": ["Next", "", ""], "ps": "nˈɛkst.", "gap": 210, "carrier": 0, "dur": 0.65, "slow": 1.03, "tried": 1}
+{"id": "w:elf", "score": 2, "asr": ["Elf", "", ""], "ps": "ˈɛlf.", "gap": 230, "carrier": 0, "dur": 0.5, "slow": 0.81, "tried": 1}
+{"id": "w:shelf", "score": 2, "asr": ["Shelf", "", ""], "ps": "ʃˈɛlf.", "gap": 220, "carrier": 0, "dur": 0.6, "slow": 0.99, "tried": 1}
+{"id": "w:ring", "score": 2, "asr": ["ring", "", ""], "ps": "ɹˈɪŋ.", "gap": 240, "carrier": 0, "dur": 0.55, "slow": 0.89, "tried": 1}
+{"id": "w:sing", "score": 2, "asr": ["sing", "", ""], "ps": "sˈɪŋ.", "gap": 160, "carrier": 0, "dur": 0.57, "slow": 0.93, "tried": 1}
+{"id": "w:king", "score": 2, "asr": ["King", "", ""], "ps": "kˈɪŋ.", "gap": 190, "carrier": 0, "dur": 0.49, "slow": 0.81, "tried": 1}
+{"id": "w:wing", "score": 2, "asr": ["wing", "", ""], "ps": "wˈɪŋ.", "gap": 240, "carrier": 0, "dur": 0.56, "slow": 0.89, "tried": 1}
+{"id": "w:thing", "score": 2, "asr": ["thing", "", ""], "ps": "θˈɪŋ.", "gap": 270, "carrier": 0, "dur": 0.43, "slow": 0.7, "tried": 1}
+{"id": "w:bring", "score": 2, "asr": ["bring", "", ""], "ps": "bɹˈɪŋ.", "gap": 180, "carrier": 0, "dur": 0.61, "slow": 0.96, "tried": 1}
+{"id": "w:swing", "score": 2, "asr": ["swing", "", ""], "ps": "swˈɪŋ.", "gap": 150, "carrier": 0, "dur": 0.66, "slow": 1.05, "tried": 1}
+{"id": "w:sting", "score": 2, "asr": ["sting", "", ""], "ps": "stˈɪŋ.", "gap": 160, "carrier": 0, "dur": 0.65, "slow": 1.03, "tried": 1}
+{"id": "w:song", "score": 2, "asr": ["Song", "", ""], "ps": "sˈɔŋ.", "gap": 220, "carrier": 0, "dur": 0.59, "slow": 0.97, "tried": 1}
+{"id": "w:long", "score": 2, "asr": ["long", "", ""], "ps": "lˈɔŋ.", "gap": 260, "carrier": 0, "dur": 0.56, "slow": 0.92, "tried": 1}
+{"id": "w:strong", "score": 2, "asr": ["strong", "", ""], "ps": "stɹˈɔŋ.", "gap": 180, "carrier": 0, "dur": 0.7, "slow": 1.16, "tried": 1}
+{"id": "w:hang", "score": 2, "asr": ["hang", "", ""], "ps": "hˈæŋ.", "gap": 210, "carrier": 0, "dur": 0.51, "slow": 0.84, "tried": 1}
+{"id": "w:bang", "score": 2, "asr": ["BANG!", "", ""], "ps": "bˈæŋ.", "gap": 170, "carrier": 0, "dur": 0.57, "slow": 0.95, "tried": 1}
+{"id": "w:sang", "score": 2, "asr": ["sang", "", ""], "ps": "sˈæŋ.", "gap": 180, "carrier": 0, "dur": 0.58, "slow": 0.96, "tried": 1}
+{"id": "w:rang", "score": 2, "asr": ["rang", "", ""], "ps": "ɹˈæŋ.", "gap": 240, "carrier": 0, "dur": 0.57, "slow": 0.95, "tried": 1}
+{"id": "w:lung", "score": 2, "asr": ["lung", "", ""], "ps": "lˈʌŋ.", "gap": 270, "carrier": 0, "dur": 0.58, "slow": 0.94, "tried": 1}
+{"id": "w:hung", "score": 2, "asr": ["hung", "", ""], "ps": "hˈʌŋ.", "gap": 210, "carrier": 0, "dur": 0.54, "slow": 0.85, "tried": 1}
+{"id": "w:sung", "score": 2, "asr": ["sung", "", ""], "ps": "sˈʌŋ.", "gap": 180, "carrier": 0, "dur": 0.57, "slow": 0.94, "tried": 1}
+{"id": "w:pink", "score": 2, "asr": ["pink", "", ""], "ps": "pˈɪŋk.", "gap": 210, "carrier": 0, "dur": 0.56, "slow": 0.88, "tried": 1}
+{"id": "w:sink", "score": 2, "asr": ["Sink", "", ""], "ps": "sˈɪŋk.", "gap": 170, "carrier": 0, "dur": 0.57, "slow": 0.95, "tried": 1}
+{"id": "w:wink", "score": 2, "asr": ["wink", "", ""], "ps": "wˈɪŋk.", "gap": 210, "carrier": 0, "dur": 0.55, "slow": 0.91, "tried": 1}
+{"id": "w:link", "score": 2, "asr": ["link", "", ""], "ps": "lˈɪŋk.", "gap": 240, "carrier": 0, "dur": 0.59, "slow": 0.94, "tried": 1}
+{"id": "w:think", "score": 2, "asr": ["Think", "", ""], "ps": "θˈɪŋk.", "gap": 270, "carrier": 0, "dur": 0.42, "slow": 0.67, "tried": 1}
+{"id": "w:drink", "score": 2, "asr": ["Drink.", "", ""], "ps": "dɹˈɪŋk.", "gap": 180, "carrier": 0, "dur": 0.6, "slow": 0.96, "tried": 1}
+{"id": "w:bank", "score": 2, "asr": ["bank", "", ""], "ps": "bˈæŋk.", "gap": 170, "carrier": 0, "dur": 0.56, "slow": 0.91, "tried": 1}
+{"id": "w:tank", "score": 2, "asr": ["Tank", "", ""], "ps": "tˈæŋk.", "gap": 230, "carrier": 0, "dur": 0.53, "slow": 0.82, "tried": 1}
+{"id": "w:thank", "score": 2, "asr": ["Thank", "", ""], "ps": "θˈæŋk.", "gap": 250, "carrier": 0, "dur": 0.47, "slow": 0.72, "tried": 1}
+{"id": "w:honk", "score": 2, "asr": ["honk", "", ""], "ps": "hˈɔŋk.", "gap": 250, "carrier": 0, "dur": 0.56, "slow": 0.89, "tried": 1}
+{"id": "w:junk", "score": 2, "asr": ["junk", "", ""], "ps": "ʤˈʌŋk.", "gap": 170, "carrier": 0, "dur": 0.51, "slow": 0.83, "tried": 1}
+{"id": "w:bunk", "score": 2, "asr": ["bunk", "", ""], "ps": "bˈʌŋk.", "gap": 160, "carrier": 0, "dur": 0.59, "slow": 0.99, "tried": 1}
+{"id": "w:skunk", "score": 2, "asr": ["skunk", "", ""], "ps": "skˈʌŋk.", "gap": 170, "carrier": 0, "dur": 0.67, "slow": 1.08, "tried": 1}
+{"id": "w:trunk", "score": 2, "asr": ["Trunk", "", ""], "ps": "tɹˈʌŋk.", "gap": 170, "carrier": 0, "dur": 0.58, "slow": 0.94, "tried": 1}
+{"id": "w:cake", "score": 2, "asr": ["cake", "", ""], "ps": "kˈAk.", "gap": 220, "carrier": 0, "dur": 0.51, "slow": 0.81, "tried": 1}
+{"id": "w:bake", "score": 2, "asr": ["Bake", "", ""], "ps": "bˈAk.", "gap": 170, "carrier": 0, "dur": 0.54, "slow": 0.89, "tried": 1}
+{"id": "w:make", "score": 2, "asr": ["make", "", ""], "ps": "mˌAk.", "gap": 220, "carrier": 0, "dur": 0.56, "slow": 0.87, "tried": 1}
+{"id": "w:take", "score": 2, "asr": ["TAKE", "", ""], "ps": "tˈAk.", "gap": 190, "carrier": 0, "dur": 0.52, "slow": 0.82, "tried": 1}
+{"id": "w:wake", "score": 2, "asr": ["WAKE", "", ""], "ps": "wˈAk.", "gap": 230, "carrier": 0, "dur": 0.53, "slow": 0.83, "tried": 1}
+{"id": "w:rake", "score": 2, "asr": ["rake", "", ""], "ps": "ɹˈAk.", "gap": 220, "carrier": 0, "dur": 0.54, "slow": 0.85, "tried": 1}
+{"id": "w:lake", "score": 2, "asr": ["Lake", "", ""], "ps": "lˈAk.", "gap": 220, "carrier": 0, "dur": 0.47, "slow": 0.74, "tried": 1}
+{"id": "w:snake", "score": 2, "asr": ["snake", "", ""], "ps": "snˈAk.", "gap": 170, "carrier": 0, "dur": 0.66, "slow": 1.04, "tried": 1}
+{"id": "w:shake", "score": 2, "asr": ["Shake", "", ""], "ps": "ʃˈAk.", "gap": 160, "carrier": 0, "dur": 0.56, "slow": 0.92, "tried": 1}
+{"id": "w:game", "score": 2, "asr": ["game", "", ""], "ps": "ɡˈAm.", "gap": 260, "carrier": 0, "dur": 0.53, "slow": 0.86, "tried": 1}
+{"id": "w:name", "score": 2, "asr": ["name", "", ""], "ps": "nˈAm.", "gap": 260, "carrier": 0, "dur": 0.57, "slow": 0.94, "tried": 1}
+{"id": "w:same", "score": 2, "asr": ["Same", "", ""], "ps": "sˈAm.", "gap": 180, "carrier": 0, "dur": 0.59, "slow": 0.94, "tried": 1}
+{"id": "w:came", "score": 2, "asr": ["came", "", ""], "ps": "kˈAm.", "gap": 240, "carrier": 0, "dur": 0.57, "slow": 0.91, "tried": 1}
+{"id": "w:gate", "score": 2, "asr": ["gate", "", ""], "ps": "ɡˈAt.", "gap": 200, "carrier": 0, "dur": 0.51, "slow": 0.8, "tried": 1}
+{"id": "w:late", "score": 2, "asr": ["Late", "", ""], "ps": "lˈAt.", "gap": 240, "carrier": 0, "dur": 0.56, "slow": 0.89, "tried": 1}
+{"id": "w:date", "score": 2, "asr": ["Date", "", ""], "ps": "dˈAt.", "gap": 200, "carrier": 0, "dur": 0.53, "slow": 0.83, "tried": 1}
+{"id": "w:plate", "score": 2, "asr": ["plate", "", ""], "ps": "plˈAt.", "gap": 210, "carrier": 0, "dur": 0.56, "slow": 0.89, "tried": 1}
+{"id": "w:skate", "score": 2, "asr": ["skate", "", ""], "ps": "skˈAt.", "gap": 180, "carrier": 0, "dur": 0.64, "slow": 1.01, "tried": 1}
+{"id": "w:tape", "score": 2, "asr": ["tape", "", ""], "ps": "tˈAp.", "gap": 220, "carrier": 0, "dur": 0.56, "slow": 0.89, "tried": 1}
+{"id": "w:cape", "score": 2, "asr": ["Cape", "", ""], "ps": "kˈAp.", "gap": 240, "carrier": 0, "dur": 0.51, "slow": 0.79, "tried": 1}
+{"id": "w:grape", "score": 2, "asr": ["grape", "", ""], "ps": "ɡɹˈAp.", "gap": 190, "carrier": 0, "dur": 0.58, "slow": 0.93, "tried": 1}
+{"id": "w:shape", "score": 2, "asr": ["shape", "", ""], "ps": "ʃˈAp.", "gap": 200, "carrier": 0, "dur": 0.58, "slow": 0.9, "tried": 1}
+{"id": "w:wave", "score": 2, "asr": ["wave", "", ""], "ps": "wˈAv.", "gap": 240, "carrier": 0, "dur": 0.59, "slow": 0.95, "tried": 1}
+{"id": "w:cave", "score": 2, "asr": ["cave", "", ""], "ps": "kˈAv.", "gap": 200, "carrier": 0, "dur": 0.62, "slow": 1.02, "tried": 1}
+{"id": "w:gave", "score": 2, "asr": ["Gave", "", ""], "ps": "ɡˈAv.", "gap": 230, "carrier": 0, "dur": 0.55, "slow": 0.86, "tried": 1}
+{"id": "w:save", "score": 2, "asr": ["save", "", ""], "ps": "sˈAv.", "gap": 140, "carrier": 0, "dur": 0.63, "slow": 1.0, "tried": 1}
+{"id": "w:brave", "score": 2, "asr": ["Brave", "", ""], "ps": "bɹˈAv.", "gap": 210, "carrier": 0, "dur": 0.61, "slow": 0.99, "tried": 1}
+{"id": "w:made", "score": 2, "asr": ["made", "", ""], "ps": "mˌAd.", "gap": 240, "carrier": 0, "dur": 0.57, "slow": 0.92, "tried": 1}
+{"id": "w:shade", "score": 2, "asr": ["shade", "", ""], "ps": "ʃˈAd.", "gap": 180, "carrier": 0, "dur": 0.61, "slow": 0.96, "tried": 1}
+{"id": "w:safe", "score": 2, "asr": ["safe", "", ""], "ps": "sˈAf.", "gap": 170, "carrier": 0, "dur": 0.6, "slow": 0.96, "tried": 1}
+{"id": "w:whale", "score": 2, "asr": ["whale", "", ""], "ps": "wˈAl.", "gap": 240, "carrier": 0, "dur": 0.58, "slow": 0.92, "tried": 1}
+{"id": "w:plane", "score": 2, "asr": ["plane", "", ""], "ps": "plˈAn.", "gap": 230, "carrier": 0, "dur": 0.61, "slow": 0.98, "tried": 1}
+{"id": "w:cane", "score": 2, "asr": ["Kane", "", ""], "ps": "kˈAn.", "gap": 250, "carrier": 0, "dur": 0.56, "slow": 0.9, "tried": 1}
+{"id": "w:mane", "score": 2, "asr": ["Maine", "", ""], "ps": "mˈAn.", "gap": 260, "carrier": 0, "dur": 0.58, "slow": 0.94, "tried": 1}
+{"id": "w:vase", "score": 2, "asr": ["vase", "", ""], "ps": "vˈAs.", "gap": 230, "carrier": 0, "dur": 0.64, "slow": 1.03, "tried": 1}
+{"id": "w:chase", "score": 2, "asr": ["Chase", "", ""], "ps": "ʧˈAs.", "gap": 190, "carrier": 0, "dur": 0.59, "slow": 0.95, "tried": 1}
+{"id": "w:bike", "score": 2, "asr": ["bike", "", ""], "ps": "bˈIk.", "gap": 170, "carrier": 0, "dur": 0.54, "slow": 0.86, "tried": 1}
+{"id": "w:like", "score": 2, "asr": ["LIKE", "", ""], "ps": "lˈIk.", "gap": 220, "carrier": 0, "dur": 0.49, "slow": 0.78, "tried": 1}
+{"id": "w:hike", "score": 2, "asr": ["hike", "", ""], "ps": "hˈIk.", "gap": 220, "carrier": 0, "dur": 0.51, "slow": 0.81, "tried": 1}
+{"id": "w:kite", "score": 2, "asr": ["kite", "", ""], "ps": "kˈIt.", "gap": 220, "carrier": 0, "dur": 0.51, "slow": 0.81, "tried": 1}
+{"id": "w:bite", "score": 2, "asr": ["bite", "", ""], "ps": "bˈIt.", "gap": 170, "carrier": 0, "dur": 0.54, "slow": 0.85, "tried": 1}
+{"id": "w:white", "score": 2, "asr": ["White", "", ""], "ps": "wˈIt.", "gap": 230, "carrier": 0, "dur": 0.55, "slow": 0.88, "tried": 1}
+{"id": "w:time", "score": 2, "asr": ["time", "", ""], "ps": "tˈIm.", "gap": 230, "carrier": 0, "dur": 0.59, "slow": 0.94, "tried": 1}
+{"id": "w:lime", "score": 2, "asr": ["Lime", "", ""], "ps": "lˈIm.", "gap": 250, "carrier": 0, "dur": 0.57, "slow": 0.92, "tried": 1}
+{"id": "w:dime", "score": 2, "asr": ["dime", "", ""], "ps": "dˈIm.", "gap": 210, "carrier": 0, "dur": 0.51, "slow": 0.81, "tried": 1}
+{"id": "w:five", "score": 2, "asr": ["Five", "", ""], "ps": "fˈIv.", "gap": 230, "carrier": 2, "dur": 0.49, "slow": 0.79, "tried": 3}
+{"id": "w:dive", "score": 2, "asr": ["Dive", "", ""], "ps": "dˈIv.", "gap": 200, "carrier": 0, "dur": 0.58, "slow": 0.94, "tried": 1}
+{"id": "w:drive", "score": 2, "asr": ["drive", "", ""], "ps": "dɹˈIv.", "gap": 220, "carrier": 0, "dur": 0.65, "slow": 1.05, "tried": 1}
+{"id": "w:hive", "score": 2, "asr": ["Hive", "", ""], "ps": "hˈIv.", "gap": 200, "carrier": 0, "dur": 0.6, "slow": 0.95, "tried": 1}
+{"id": "w:nine", "score": 2, "asr": ["9", "Nine", ""], "ps": "nˈIn.", "gap": 290, "carrier": 1, "dur": 0.56, "slow": 0.91, "tried": 2}
+{"id": "w:line", "score": 2, "asr": ["line", "", ""], "ps": "lˈIn.", "gap": 260, "carrier": 0, "dur": 0.58, "slow": 0.93, "tried": 1}
+{"id": "w:fine", "score": 2, "asr": ["Fine.", "", ""], "ps": "fˈIn.", "gap": 250, "carrier": 0, "dur": 0.54, "slow": 0.85, "tried": 1}
+{"id": "w:mine", "score": 2, "asr": ["Mine", "", ""], "ps": "mˈIn.", "gap": 260, "carrier": 0, "dur": 0.58, "slow": 0.93, "tried": 1}
+{"id": "w:pine", "score": 2, "asr": ["Pine", "", ""], "ps": "pˈIn.", "gap": 280, "carrier": 0, "dur": 0.59, "slow": 0.94, "tried": 1}
+{"id": "w:shine", "score": 2, "asr": ["Shine", "", ""], "ps": "ʃˈIn.", "gap": 230, "carrier": 0, "dur": 0.6, "slow": 0.96, "tried": 1}
+{"id": "w:vine", "score": 2, "asr": ["vine", "", ""], "ps": "vˈIn.", "gap": 240, "carrier": 0, "dur": 0.6, "slow": 0.96, "tried": 1}
+{"id": "w:hide", "score": 2, "asr": ["Hide", "", ""], "ps": "hˈId.", "gap": 200, "carrier": 0, "dur": 0.56, "slow": 0.9, "tried": 1}
+{"id": "w:ride", "score": 2, "asr": ["ride", "", ""], "ps": "ɹˈId.", "gap": 240, "carrier": 0, "dur": 0.56, "slow": 0.93, "tried": 1}
+{"id": "w:side", "score": 2, "asr": ["Side", "", ""], "ps": "sˈId.", "gap": 180, "carrier": 0, "dur": 0.62, "slow": 0.99, "tried": 1}
+{"id": "w:wide", "score": 2, "asr": ["WIDE", "", ""], "ps": "wˈId.", "gap": 240, "carrier": 0, "dur": 0.56, "slow": 0.92, "tried": 1}
+{"id": "w:slide", "score": 2, "asr": ["slide", "", ""], "ps": "slˈId.", "gap": 180, "carrier": 0, "dur": 0.69, "slow": 1.1, "tried": 1}
+{"id": "w:pipe", "score": 2, "asr": ["pipe", "", ""], "ps": "pˈIp.", "gap": 230, "carrier": 0, "dur": 0.48, "slow": 0.73, "tried": 1}
+{"id": "w:ripe", "score": 2, "asr": ["Ripe", "", ""], "ps": "ɹˈIp.", "gap": 250, "carrier": 0, "dur": 0.49, "slow": 0.84, "tried": 1}
+{"id": "w:wipe", "score": 2, "asr": ["Wipe", "", ""], "ps": "wˈIp.", "gap": 220, "carrier": 0, "dur": 0.56, "slow": 0.88, "tried": 1}
+{"id": "w:mile", "score": 2, "asr": ["mile", "", ""], "ps": "mˈIl.", "gap": 250, "carrier": 0, "dur": 0.59, "slow": 0.94, "tried": 1}
+{"id": "w:smile", "score": 2, "asr": ["smile", "", ""], "ps": "smˈIl.", "gap": 180, "carrier": 0, "dur": 0.66, "slow": 1.05, "tried": 1}
+{"id": "w:pile", "score": 2, "asr": ["Pile", "", ""], "ps": "pˈIl.", "gap": 210, "carrier": 0, "dur": 0.59, "slow": 0.93, "tried": 1}
+{"id": "w:size", "score": 2, "asr": ["Size", "", ""], "ps": "sˈIz.", "gap": 180, "carrier": 0, "dur": 0.66, "slow": 1.06, "tried": 1}
+{"id": "w:prize", "score": 2, "asr": ["prize", "", ""], "ps": "pɹˈIz.", "gap": 180, "carrier": 0, "dur": 0.66, "slow": 1.06, "tried": 1}
+{"id": "w:life", "score": 2, "asr": ["Life", "", ""], "ps": "lˈIf.", "gap": 240, "carrier": 0, "dur": 0.61, "slow": 0.96, "tried": 1}
+{"id": "w:home", "score": 2, "asr": ["home", "", ""], "ps": "hˈOm.", "gap": 250, "carrier": 0, "dur": 0.53, "slow": 0.85, "tried": 1}
+{"id": "w:bone", "score": 2, "asr": ["bone", "", ""], "ps": "bˈOn.", "gap": 190, "carrier": 0, "dur": 0.55, "slow": 0.92, "tried": 1}
+{"id": "w:cone", "score": 2, "asr": ["cone", "", ""], "ps": "kˈOn.", "gap": 250, "carrier": 0, "dur": 0.57, "slow": 0.91, "tried": 1}
+{"id": "w:stone", "score": 2, "asr": ["stone", "", ""], "ps": "stˈOn.", "gap": 230, "carrier": 0, "dur": 0.66, "slow": 1.05, "tried": 1}
+{"id": "w:rope", "score": 2, "asr": ["rope", "", ""], "ps": "ɹˈOp.", "gap": 240, "carrier": 0, "dur": 0.52, "slow": 0.86, "tried": 1}
+{"id": "w:hope", "score": 2, "asr": ["Hope", "", ""], "ps": "hˈOp.", "gap": 230, "carrier": 0, "dur": 0.49, "slow": 0.76, "tried": 1}
+{"id": "w:nose", "score": 2, "asr": ["nose", "", ""], "ps": "nˈOz.", "gap": 250, "carrier": 0, "dur": 0.69, "slow": 1.09, "tried": 1}
+{"id": "w:rose", "score": 2, "asr": ["rows", "", ""], "ps": "ɹˈOz.", "gap": 230, "carrier": 0, "dur": 0.68, "slow": 1.08, "tried": 1}
+{"id": "w:hose", "score": 2, "asr": ["hose", "", ""], "ps": "hˈOz.", "gap": 240, "carrier": 0, "dur": 0.6, "slow": 0.97, "tried": 1}
+{"id": "w:those", "score": 2, "asr": ["those", "", ""], "ps": "ðˈOz.", "gap": 200, "carrier": 0, "dur": 0.66, "slow": 1.04, "tried": 1}
+{"id": "w:hole", "score": 2, "asr": ["hole", "", ""], "ps": "hˈOl.", "gap": 220, "carrier": 0, "dur": 0.51, "slow": 0.81, "tried": 1}
+{"id": "w:pole", "score": 2, "asr": ["poll", "", ""], "ps": "pˈOl.", "gap": 210, "carrier": 0, "dur": 0.56, "slow": 0.9, "tried": 1}
+{"id": "w:mole", "score": 2, "asr": ["mall", "Mole", ""], "ps": "mˈOl.", "gap": 250, "carrier": 0, "dur": 0.58, "slow": 0.93, "tried": 1}
+{"id": "w:note", "score": 2, "asr": ["note", "", ""], "ps": "nˈOt.", "gap": 240, "carrier": 0, "dur": 0.55, "slow": 0.86, "tried": 1}
+{"id": "w:vote", "score": 2, "asr": ["vote", "", ""], "ps": "vˈOt.", "gap": 210, "carrier": 0, "dur": 0.59, "slow": 0.95, "tried": 1}
+{"id": "w:joke", "score": 2, "asr": ["joke", "", ""], "ps": "ʤˈOk.", "gap": 170, "carrier": 0, "dur": 0.51, "slow": 0.82, "tried": 1}
+{"id": "w:woke", "score": 2, "asr": ["woke", "", ""], "ps": "wˈOk.", "gap": 220, "carrier": 0, "dur": 0.53, "slow": 0.87, "tried": 1}
+{"id": "w:smoke", "score": 2, "asr": ["smoke", "", ""], "ps": "smˈOk.", "gap": 160, "carrier": 0, "dur": 0.66, "slow": 1.06, "tried": 1}
+{"id": "w:broke", "score": 2, "asr": ["broke", "", ""], "ps": "bɹˈOk.", "gap": 170, "carrier": 0, "dur": 0.6, "slow": 0.96, "tried": 1}
+{"id": "w:poke", "score": 2, "asr": ["poke", "", ""], "ps": "pˈOk.", "gap": 230, "carrier": 0, "dur": 0.49, "slow": 0.81, "tried": 1}
+{"id": "w:robe", "score": 2, "asr": ["robe", "", ""], "ps": "ɹˈOb.", "gap": 230, "carrier": 0, "dur": 0.58, "slow": 0.91, "tried": 1}
+{"id": "w:globe", "score": 2, "asr": ["globe", "", ""], "ps": "ɡlˈOb.", "gap": 230, "carrier": 0, "dur": 0.61, "slow": 0.98, "tried": 1}
+{"id": "w:rode", "score": 2, "asr": ["road", "", ""], "ps": "ɹˈOd.", "gap": 230, "carrier": 0, "dur": 0.57, "slow": 0.92, "tried": 1}
+{"id": "w:drove", "score": 2, "asr": ["drove", "", ""], "ps": "dɹˈOv.", "gap": 200, "carrier": 0, "dur": 0.66, "slow": 1.06, "tried": 1}
+{"id": "w:stove", "score": 2, "asr": ["stove stove", "Stove", ""], "ps": "stˈOv.", "gap": 180, "carrier": 0, "dur": 0.68, "slow": 1.1, "tried": 1}
+{"id": "w:froze", "score": 2, "asr": ["froze", "", ""], "ps": "fɹˈOz.", "gap": 200, "carrier": 0, "dur": 0.68, "slow": 1.09, "tried": 1}
+{"id": "w:cube", "score": 2, "asr": ["cube", "", ""], "ps": "kjˈub.", "gap": 210, "carrier": 0, "dur": 0.6, "slow": 0.94, "tried": 1}
+{"id": "w:cute", "score": 2, "asr": ["cute", "", ""], "ps": "kjˈut.", "gap": 170, "carrier": 0, "dur": 0.56, "slow": 0.9, "tried": 1}
+{"id": "w:mule", "score": 2, "asr": ["mule", "", ""], "ps": "mjˈul.", "gap": 220, "carrier": 0, "dur": 0.59, "slow": 0.92, "tried": 1}
+{"id": "w:tube", "score": 2, "asr": ["tuba", "Tube", ""], "ps": "tˈub.", "gap": 180, "carrier": 0, "dur": 0.55, "slow": 0.89, "tried": 1}
+{"id": "w:rule", "score": 2, "asr": ["rule", "", ""], "ps": "ɹˈul.", "gap": 240, "carrier": 0, "dur": 0.58, "slow": 0.93, "tried": 1}
+{"id": "w:tune", "score": 2, "asr": ["Tune", "", ""], "ps": "tˈun.", "gap": 210, "carrier": 0, "dur": 0.56, "slow": 0.88, "tried": 1}
+{"id": "w:flute", "score": 2, "asr": ["flute", "", ""], "ps": "flˈut.", "gap": 210, "carrier": 0, "dur": 0.56, "slow": 0.9, "tried": 1}
+{"id": "w:mute", "score": 2, "asr": ["mute", "", ""], "ps": "mjˈut.", "gap": 200, "carrier": 0, "dur": 0.59, "slow": 0.94, "tried": 1}
+{"id": "w:rude", "score": 2, "asr": ["rude", "", ""], "ps": "ɹˈud.", "gap": 230, "carrier": 0, "dur": 0.56, "slow": 0.91, "tried": 1}
+{"id": "w:bee", "score": 2, "asr": ["B", "", ""], "ps": "bˈi.", "gap": 230, "carrier": 0, "dur": 0.45, "slow": 0.73, "tried": 1}
+{"id": "w:see", "score": 2, "asr": ["C.", "", ""], "ps": "sˈi.", "gap": 160, "carrier": 0, "dur": 0.49, "slow": 0.81, "tried": 1}
+{"id": "w:tree", "score": 2, "asr": ["tree", "", ""], "ps": "tɹˈi.", "gap": 120, "carrier": 0, "dur": 0.55, "slow": 0.85, "tried": 1}
+{"id": "w:free", "score": 2, "asr": ["free", "", ""], "ps": "fɹˈi.", "gap": 190, "carrier": 0, "dur": 0.53, "slow": 0.82, "tried": 1}
+{"id": "w:three", "score": 1, "asr": ["3.", "3.", "three"], "ps": "θɹˈi.", "gap": 260, "carrier": 0, "dur": 0.53, "slow": 0.84, "tried": 3}
+{"id": "w:feet", "score": 2, "asr": ["feet", "", ""], "ps": "fˈit.", "gap": 240, "carrier": 0, "dur": 0.49, "slow": 0.76, "tried": 1}
+{"id": "w:meet", "score": 2, "asr": ["meat", "", ""], "ps": "mˈit.", "gap": 220, "carrier": 0, "dur": 0.52, "slow": 0.82, "tried": 1}
+{"id": "w:sheep", "score": 2, "asr": ["sheep", "", ""], "ps": "ʃˈip.", "gap": 190, "carrier": 0, "dur": 0.56, "slow": 0.88, "tried": 1}
+{"id": "w:sleep", "score": 2, "asr": ["sleep", "", ""], "ps": "slˈip.", "gap": 170, "carrier": 0, "dur": 0.6, "slow": 0.97, "tried": 1}
+{"id": "w:keep", "score": 2, "asr": ["Keep", "", ""], "ps": "kˈip.", "gap": 220, "carrier": 0, "dur": 0.51, "slow": 0.81, "tried": 1}
+{"id": "w:deep", "score": 2, "asr": ["Deep", "", ""], "ps": "dˈip.", "gap": 200, "carrier": 0, "dur": 0.48, "slow": 0.77, "tried": 1}
+{"id": "w:jeep", "score": 2, "asr": ["Jeep", "", ""], "ps": "ʤˈip.", "gap": 170, "carrier": 0, "dur": 0.52, "slow": 0.81, "tried": 1}
+{"id": "w:week", "score": 2, "asr": ["week", "", ""], "ps": "wˈik.", "gap": 220, "carrier": 0, "dur": 0.53, "slow": 0.84, "tried": 1}
+{"id": "w:seed", "score": 2, "asr": ["Seed", "", ""], "ps": "sˈid.", "gap": 160, "carrier": 0, "dur": 0.59, "slow": 0.96, "tried": 1}
+{"id": "w:feed", "score": 2, "asr": ["Feed", "", ""], "ps": "fˈid.", "gap": 220, "carrier": 0, "dur": 0.53, "slow": 0.82, "tried": 1}
+{"id": "w:need", "score": 2, "asr": ["need", "", ""], "ps": "nˈid.", "gap": 270, "carrier": 0, "dur": 0.56, "slow": 0.89, "tried": 1}
+{"id": "w:green", "score": 2, "asr": ["green", "", ""], "ps": "ɡɹˈin.", "gap": 240, "carrier": 0, "dur": 0.6, "slow": 0.97, "tried": 1}
+{"id": "w:queen", "score": 2, "asr": ["Queen", "", ""], "ps": "kwˈin.", "gap": 130, "carrier": 0, "dur": 0.59, "slow": 0.95, "tried": 1}
+{"id": "w:teeth", "score": 2, "asr": ["teeth", "", ""], "ps": "tˈiθ.", "gap": 220, "carrier": 0, "dur": 0.53, "slow": 0.83, "tried": 1}
+{"id": "w:sweet", "score": 2, "asr": ["sweet", "", ""], "ps": "swˈit.", "gap": 130, "carrier": 0, "dur": 0.62, "slow": 0.99, "tried": 1}
+{"id": "w:wheel", "score": 2, "asr": ["wheel", "", ""], "ps": "wˈil.", "gap": 240, "carrier": 0, "dur": 0.57, "slow": 0.91, "tried": 1}
+{"id": "w:feel", "score": 2, "asr": ["Feel", "", ""], "ps": "fˈil.", "gap": 200, "carrier": 0, "dur": 0.55, "slow": 0.91, "tried": 1}
+{"id": "w:peel", "score": 2, "asr": ["peel", "", ""], "ps": "pˈil.", "gap": 170, "carrier": 0, "dur": 0.55, "slow": 0.86, "tried": 1}
+{"id": "w:heel", "score": 2, "asr": ["heal", "", ""], "ps": "hˈil.", "gap": 180, "carrier": 0, "dur": 0.52, "slow": 0.81, "tried": 1}
+{"id": "w:eat", "score": 2, "asr": ["Eat", "", ""], "ps": "ˈit.", "gap": 220, "carrier": 0, "dur": 0.51, "slow": 0.81, "tried": 1}
+{"id": "w:sea", "score": 2, "asr": ["C.", "", ""], "ps": "sˈi.", "gap": 160, "carrier": 0, "dur": 0.49, "slow": 0.81, "tried": 1}
+{"id": "w:tea", "score": 2, "asr": ["𝘵", "T", ""], "ps": "tˈi.", "gap": 160, "carrier": 0, "dur": 0.51, "slow": 0.79, "tried": 1}
+{"id": "w:pea", "score": 2, "asr": ["P.", "", ""], "ps": "pˈi.", "gap": 200, "carrier": 0, "dur": 0.52, "slow": 0.84, "tried": 1}
+{"id": "w:leaf", "score": 2, "asr": ["Leaf", "", ""], "ps": "lˈif.", "gap": 240, "carrier": 0, "dur": 0.58, "slow": 0.93, "tried": 1}
+{"id": "w:bean", "score": 2, "asr": ["Bean", "", ""], "ps": "bˈin.", "gap": 210, "carrier": 0, "dur": 0.47, "slow": 0.79, "tried": 1}
+{"id": "w:team", "score": 2, "asr": ["team", "", ""], "ps": "tˈim.", "gap": 190, "carrier": 0, "dur": 0.53, "slow": 0.84, "tried": 1}
+{"id": "w:seat", "score": 2, "asr": ["Seat", "", ""], "ps": "sˈit.", "gap": 180, "carrier": 0, "dur": 0.53, "slow": 0.83, "tried": 1}
+{"id": "w:meat", "score": 2, "asr": ["meat", "", ""], "ps": "mˈit.", "gap": 220, "carrier": 0, "dur": 0.52, "slow": 0.82, "tried": 1}
+{"id": "w:heat", "score": 2, "asr": ["heat", "", ""], "ps": "hˈit.", "gap": 190, "carrier": 0, "dur": 0.49, "slow": 0.8, "tried": 1}
+{"id": "w:beach", "score": 2, "asr": ["Beach", "", ""], "ps": "bˈiʧ.", "gap": 130, "carrier": 0, "dur": 0.62, "slow": 0.99, "tried": 1}
+{"id": "w:peach", "score": 2, "asr": ["Peach", "", ""], "ps": "pˈiʧ.", "gap": 190, "carrier": 0, "dur": 0.56, "slow": 0.89, "tried": 1}
+{"id": "w:teach", "score": 2, "asr": ["teach", "", ""], "ps": "tˈiʧ.", "gap": 180, "carrier": 0, "dur": 0.59, "slow": 0.95, "tried": 1}
+{"id": "w:reach", "score": 2, "asr": ["Reach", "", ""], "ps": "ɹˈiʧ.", "gap": 220, "carrier": 0, "dur": 0.6, "slow": 0.97, "tried": 1}
+{"id": "w:beak", "score": 2, "asr": ["Beak", "", ""], "ps": "bˈik.", "gap": 150, "carrier": 0, "dur": 0.56, "slow": 0.92, "tried": 1}
+{"id": "w:speak", "score": 2, "asr": ["Speak.", "", ""], "ps": "spˈik.", "gap": 140, "carrier": 0, "dur": 0.68, "slow": 1.08, "tried": 1}
+{"id": "w:clean", "score": 2, "asr": ["clean", "", ""], "ps": "klˈin.", "gap": 170, "carrier": 0, "dur": 0.6, "slow": 0.95, "tried": 1}
+{"id": "w:dream", "score": 2, "asr": ["dream", "", ""], "ps": "dɹˈim.", "gap": 220, "carrier": 0, "dur": 0.6, "slow": 0.97, "tried": 1}
+{"id": "w:cream", "score": 2, "asr": ["cream", "", ""], "ps": "kɹˈim.", "gap": 190, "carrier": 0, "dur": 0.61, "slow": 0.97, "tried": 1}
+{"id": "w:steam", "score": 2, "asr": ["Steam", "", ""], "ps": "stˈim.", "gap": 170, "carrier": 0, "dur": 0.64, "slow": 1.03, "tried": 1}
+{"id": "w:mean", "score": 2, "asr": ["mean", "", ""], "ps": "mˈin.", "gap": 240, "carrier": 0, "dur": 0.56, "slow": 0.89, "tried": 1}
+{"id": "w:seal", "score": 2, "asr": ["SEAL", "", ""], "ps": "sˈiᵊl.", "gap": 160, "carrier": 0, "dur": 0.58, "slow": 0.94, "tried": 1}
+{"id": "w:meal", "score": 2, "asr": ["meal", "", ""], "ps": "mˈil.", "gap": 260, "carrier": 0, "dur": 0.57, "slow": 0.91, "tried": 1}
+{"id": "w:east", "score": 2, "asr": ["East", "", ""], "ps": "ˈist.", "gap": 230, "carrier": 0, "dur": 0.56, "slow": 0.89, "tried": 1}
+{"id": "w:rain", "score": 2, "asr": ["RAIN", "", ""], "ps": "ɹˈAn.", "gap": 240, "carrier": 0, "dur": 0.57, "slow": 0.93, "tried": 1}
+{"id": "w:train", "score": 2, "asr": ["train", "", ""], "ps": "tɹˈAn.", "gap": 190, "carrier": 0, "dur": 0.64, "slow": 1.01, "tried": 1}
+{"id": "w:brain", "score": 2, "asr": ["brain", "", ""], "ps": "bɹˈAn.", "gap": 200, "carrier": 0, "dur": 0.64, "slow": 1.0, "tried": 1}
+{"id": "w:chain", "score": 2, "asr": ["chain", "", ""], "ps": "ʧˈAn.", "gap": 210, "carrier": 0, "dur": 0.57, "slow": 0.91, "tried": 1}
+{"id": "w:pain", "score": 2, "asr": ["pain", "", ""], "ps": "pˈAn.", "gap": 280, "carrier": 0, "dur": 0.6, "slow": 0.94, "tried": 1}
+{"id": "w:paint", "score": 2, "asr": ["paint", "", ""], "ps": "pˈAnt.", "gap": 200, "carrier": 0, "dur": 0.51, "slow": 0.82, "tried": 1}
+{"id": "w:tail", "score": 2, "asr": ["tail", "", ""], "ps": "tˈAl.", "gap": 190, "carrier": 0, "dur": 0.59, "slow": 0.94, "tried": 1}
+{"id": "w:mail", "score": 2, "asr": ["male", "", ""], "ps": "mˈAl.", "gap": 250, "carrier": 0, "dur": 0.59, "slow": 0.94, "tried": 1}
+{"id": "w:nail", "score": 2, "asr": ["Nail", "", ""], "ps": "nˈAl.", "gap": 260, "carrier": 0, "dur": 0.59, "slow": 0.94, "tried": 1}
+{"id": "w:snail", "score": 2, "asr": ["snail", "", ""], "ps": "snˈAl.", "gap": 180, "carrier": 0, "dur": 0.68, "slow": 1.07, "tried": 1}
+{"id": "w:sail", "score": 2, "asr": ["Sail", "", ""], "ps": "sˈAl.", "gap": 180, "carrier": 0, "dur": 0.59, "slow": 0.93, "tried": 1}
+{"id": "w:wait", "score": 2, "asr": ["Wait", "", ""], "ps": "wˈAt.", "gap": 230, "carrier": 0, "dur": 0.55, "slow": 0.86, "tried": 1}
+{"id": "w:paid", "score": 2, "asr": ["paid", "", ""], "ps": "pˈAd.", "gap": 260, "carrier": 0, "dur": 0.57, "slow": 0.92, "tried": 1}
+{"id": "w:braid", "score": 2, "asr": ["braid", "", ""], "ps": "bɹˈAd.", "gap": 220, "carrier": 0, "dur": 0.56, "slow": 0.9, "tried": 1}
+{"id": "w:drain", "score": 2, "asr": ["drain", "", ""], "ps": "dɹˈAn.", "gap": 220, "carrier": 0, "dur": 0.59, "slow": 0.95, "tried": 1}
+{"id": "w:day", "score": 2, "asr": ["day", "", ""], "ps": "dˈA.", "gap": 280, "carrier": 0, "dur": 0.47, "slow": 0.74, "tried": 1}
+{"id": "w:play", "score": 2, "asr": ["play", "", ""], "ps": "plˈA.", "gap": 220, "carrier": 0, "dur": 0.55, "slow": 0.85, "tried": 1}
+{"id": "w:say", "score": 2, "asr": ["Say", "", ""], "ps": "sˈA.", "gap": 160, "carrier": 0, "dur": 0.51, "slow": 0.79, "tried": 1}
+{"id": "w:way", "score": 2, "asr": ["way", "", ""], "ps": "wˈA.", "gap": 260, "carrier": 0, "dur": 0.5, "slow": 0.8, "tried": 1}
+{"id": "w:hay", "score": 2, "asr": ["Hey", "", ""], "ps": "hˈA.", "gap": 260, "carrier": 0, "dur": 0.52, "slow": 0.81, "tried": 1}
+{"id": "w:stay", "score": 2, "asr": ["Stay!", "", ""], "ps": "stˈA.", "gap": 180, "carrier": 0, "dur": 0.58, "slow": 0.94, "tried": 1}
+{"id": "w:tray", "score": 2, "asr": ["tray", "", ""], "ps": "tɹˈA.", "gap": 160, "carrier": 0, "dur": 0.56, "slow": 0.9, "tried": 1}
+{"id": "w:may", "score": 2, "asr": ["May", "", ""], "ps": "mˈA.", "gap": 260, "carrier": 0, "dur": 0.52, "slow": 0.81, "tried": 1}
+{"id": "w:pay", "score": 2, "asr": ["pay", "", ""], "ps": "pˈA.", "gap": 260, "carrier": 0, "dur": 0.52, "slow": 0.82, "tried": 1}
+{"id": "w:clay", "score": 2, "asr": ["clay", "", ""], "ps": "klˈA.", "gap": 210, "carrier": 0, "dur": 0.55, "slow": 0.88, "tried": 1}
+{"id": "w:gray", "score": 2, "asr": ["gray", "", ""], "ps": "ɡɹˈA.", "gap": 270, "carrier": 0, "dur": 0.49, "slow": 0.81, "tried": 1}
+{"id": "w:spray", "score": 2, "asr": ["spray", "", ""], "ps": "spɹˈA.", "gap": 170, "carrier": 0, "dur": 0.67, "slow": 1.08, "tried": 1}
+{"id": "w:boat", "score": 2, "asr": ["boat", "", ""], "ps": "bˈOt.", "gap": 160, "carrier": 0, "dur": 0.56, "slow": 0.91, "tried": 1}
+{"id": "w:coat", "score": 2, "asr": ["code", "Coat", ""], "ps": "kˈOt.", "gap": 220, "carrier": 0, "dur": 0.51, "slow": 0.82, "tried": 1}
+{"id": "w:goat", "score": 2, "asr": ["goat", "", ""], "ps": "ɡˈOt.", "gap": 220, "carrier": 0, "dur": 0.51, "slow": 0.81, "tried": 1}
+{"id": "w:road", "score": 2, "asr": ["road", "", ""], "ps": "ɹˈOd.", "gap": 230, "carrier": 0, "dur": 0.57, "slow": 0.92, "tried": 1}
+{"id": "w:toad", "score": 2, "asr": ["toad", "", ""], "ps": "tˈOd.", "gap": 230, "carrier": 0, "dur": 0.56, "slow": 0.91, "tried": 1}
+{"id": "w:soap", "score": 2, "asr": ["Soap", "", ""], "ps": "sˈOp.", "gap": 200, "carrier": 0, "dur": 0.56, "slow": 0.9, "tried": 1}
+{"id": "w:loaf", "score": 2, "asr": ["loaf", "", ""], "ps": "lˈOf.", "gap": 240, "carrier": 0, "dur": 0.61, "slow": 0.98, "tried": 1}
+{"id": "w:toast", "score": 2, "asr": ["toast", "", ""], "ps": "tˈOst.", "gap": 220, "carrier": 0, "dur": 0.67, "slow": 1.05, "tried": 1}
+{"id": "w:coach", "score": 2, "asr": ["coach", "", ""], "ps": "kˈOʧ.", "gap": 240, "carrier": 0, "dur": 0.58, "slow": 0.92, "tried": 1}
+{"id": "w:roast", "score": 2, "asr": ["roast", "", ""], "ps": "ɹˈOst.", "gap": 200, "carrier": 0, "dur": 0.6, "slow": 0.97, "tried": 1}
+{"id": "w:float", "score": 2, "asr": ["float", "", ""], "ps": "flˈOt.", "gap": 210, "carrier": 0, "dur": 0.56, "slow": 0.91, "tried": 1}
+{"id": "w:foam", "score": 2, "asr": ["foam", "", ""], "ps": "fˈOm.", "gap": 240, "carrier": 0, "dur": 0.55, "slow": 0.86, "tried": 1}
+{"id": "w:soak", "score": 2, "asr": ["soak", "", ""], "ps": "sˈOk.", "gap": 180, "carrier": 0, "dur": 0.58, "slow": 0.94, "tried": 1}
+{"id": "w:load", "score": 2, "asr": ["LOAD", "", ""], "ps": "lˈOd.", "gap": 250, "carrier": 0, "dur": 0.57, "slow": 0.92, "tried": 1}
+{"id": "w:goal", "score": 2, "asr": ["goal", "", ""], "ps": "ɡˈOl.", "gap": 210, "carrier": 0, "dur": 0.54, "slow": 0.89, "tried": 1}
+{"id": "w:snow", "score": 2, "asr": ["snow", "", ""], "ps": "snˈO.", "gap": 210, "carrier": 0, "dur": 0.6, "slow": 0.96, "tried": 1}
+{"id": "w:grow", "score": 2, "asr": ["grow", "", ""], "ps": "ɡɹˈO.", "gap": 270, "carrier": 0, "dur": 0.49, "slow": 0.78, "tried": 1}
+{"id": "w:low", "score": 2, "asr": ["low", "", ""], "ps": "lˈO.", "gap": 290, "carrier": 0, "dur": 0.52, "slow": 0.81, "tried": 1}
+{"id": "w:row", "score": 2, "asr": ["row", "", ""], "ps": "ɹˈO.", "gap": 280, "carrier": 0, "dur": 0.47, "slow": 0.78, "tried": 1}
+{"id": "w:show", "score": 2, "asr": ["show", "", ""], "ps": "ʃˈO.", "gap": 190, "carrier": 0, "dur": 0.54, "slow": 0.84, "tried": 1}
+{"id": "w:slow", "score": 2, "asr": ["slow", "", ""], "ps": "slˈO.", "gap": 180, "carrier": 0, "dur": 0.6, "slow": 0.96, "tried": 1}
+{"id": "w:blow", "score": 2, "asr": ["blow", "", ""], "ps": "blˈO.", "gap": 250, "carrier": 0, "dur": 0.56, "slow": 0.89, "tried": 1}
+{"id": "w:crow", "score": 2, "asr": ["crow", "", ""], "ps": "kɹˈO.", "gap": 210, "carrier": 0, "dur": 0.54, "slow": 0.84, "tried": 1}
+{"id": "w:glow", "score": 2, "asr": ["glow", "", ""], "ps": "ɡlˈO.", "gap": 280, "carrier": 0, "dur": 0.52, "slow": 0.82, "tried": 1}
+{"id": "w:throw", "score": 2, "asr": ["throw", "", ""], "ps": "θɹˈO.", "gap": 230, "carrier": 0, "dur": 0.49, "slow": 0.79, "tried": 1}
+{"id": "w:mow", "score": 1, "asr": ["mao", "Mao.", "mo"], "ps": "mˈO.", "gap": 260, "carrier": 0, "dur": 0.52, "slow": 0.8, "tried": 3}
+{"id": "w:yellow", "score": 2, "asr": ["yellow", "", ""], "ps": "jˈɛlO.", "gap": 240, "carrier": 0, "dur": 0.58, "slow": 0.92, "tried": 1}
+{"id": "w:window", "score": 2, "asr": ["window", "", ""], "ps": "wˈɪndO.", "gap": 240, "carrier": 0, "dur": 0.68, "slow": 1.08, "tried": 1}
+{"id": "w:pillow", "score": 2, "asr": ["pillow", "", ""], "ps": "pˈɪlO.", "gap": 190, "carrier": 0, "dur": 0.6, "slow": 0.97, "tried": 1}
+{"id": "w:car", "score": 2, "asr": ["car", "", ""], "ps": "kˈɑɹ.", "gap": 240, "carrier": 0, "dur": 0.54, "slow": 0.88, "tried": 1}
+{"id": "w:star", "score": 2, "asr": ["star", "", ""], "ps": "stˈɑɹ.", "gap": 180, "carrier": 0, "dur": 0.62, "slow": 1.01, "tried": 1}
+{"id": "w:far", "score": 2, "asr": ["FAR", "", ""], "ps": "fˈɑɹ.", "gap": 250, "carrier": 0, "dur": 0.48, "slow": 0.77, "tried": 1}
+{"id": "w:jar", "score": 2, "asr": ["jar", "", ""], "ps": "ʤˈɑɹ.", "gap": 180, "carrier": 0, "dur": 0.45, "slow": 0.69, "tried": 1}
+{"id": "w:farm", "score": 2, "asr": ["farm", "", ""], "ps": "fˈɑɹm.", "gap": 280, "carrier": 0, "dur": 0.51, "slow": 0.81, "tried": 1}
+{"id": "w:arm", "score": 2, "asr": ["arm", "", ""], "ps": "ˈɑɹm.", "gap": 250, "carrier": 0, "dur": 0.54, "slow": 0.88, "tried": 1}
+{"id": "w:park", "score": 2, "asr": ["park", "", ""], "ps": "pˈɑɹk.", "gap": 220, "carrier": 0, "dur": 0.55, "slow": 0.86, "tried": 1}
+{"id": "w:dark", "score": 2, "asr": ["Dark", "", ""], "ps": "dˈɑɹk.", "gap": 200, "carrier": 0, "dur": 0.53, "slow": 0.84, "tried": 1}
+{"id": "w:bark", "score": 2, "asr": ["Bark", "", ""], "ps": "bˈɑɹk.", "gap": 150, "carrier": 0, "dur": 0.6, "slow": 0.96, "tried": 1}
+{"id": "w:shark", "score": 2, "asr": ["shark", "", ""], "ps": "ʃˈɑɹk.", "gap": 200, "carrier": 0, "dur": 0.59, "slow": 0.96, "tried": 1}
+{"id": "w:barn", "score": 2, "asr": ["barn", "", ""], "ps": "bˈɑɹn.", "gap": 160, "carrier": 0, "dur": 0.57, "slow": 0.94, "tried": 1}
+{"id": "w:yarn", "score": 2, "asr": ["yarn", "", ""], "ps": "jˈɑɹn.", "gap": 240, "carrier": 0, "dur": 0.56, "slow": 0.88, "tried": 1}
+{"id": "w:cart", "score": 2, "asr": ["cart", "", ""], "ps": "kˈɑɹt.", "gap": 170, "carrier": 0, "dur": 0.56, "slow": 0.89, "tried": 1}
+{"id": "w:art", "score": 2, "asr": ["art", "", ""], "ps": "ˈɑɹt.", "gap": 220, "carrier": 0, "dur": 0.51, "slow": 0.81, "tried": 1}
+{"id": "w:start", "score": 2, "asr": ["start", "", ""], "ps": "stˈɑɹt.", "gap": 170, "carrier": 0, "dur": 0.6, "slow": 0.97, "tried": 1}
+{"id": "w:hard", "score": 2, "asr": ["hard", "", ""], "ps": "hˈɑɹd.", "gap": 220, "carrier": 0, "dur": 0.52, "slow": 0.81, "tried": 1}
+{"id": "w:card", "score": 2, "asr": ["card", "", ""], "ps": "kˈɑɹd.", "gap": 190, "carrier": 0, "dur": 0.52, "slow": 0.81, "tried": 1}
+{"id": "w:yard", "score": 2, "asr": ["yard", "", ""], "ps": "jˈɑɹd.", "gap": 240, "carrier": 0, "dur": 0.52, "slow": 0.84, "tried": 1}
+{"id": "w:scarf", "score": 2, "asr": ["scarf", "", ""], "ps": "skˈɑɹf.", "gap": 180, "carrier": 0, "dur": 0.65, "slow": 1.06, "tried": 1}
+{"id": "w:fork", "score": 2, "asr": ["fork", "", ""], "ps": "fˈɔɹk.", "gap": 200, "carrier": 0, "dur": 0.58, "slow": 0.94, "tried": 1}
+{"id": "w:corn", "score": 2, "asr": ["corn", "", ""], "ps": "kˈɔɹn.", "gap": 190, "carrier": 0, "dur": 0.57, "slow": 0.9, "tried": 1}
+{"id": "w:horn", "score": 2, "asr": ["horn", "", ""], "ps": "hˈɔɹn.", "gap": 250, "carrier": 0, "dur": 0.53, "slow": 0.84, "tried": 1}
+{"id": "w:born", "score": 2, "asr": ["born", "", ""], "ps": "bˈɔɹn.", "gap": 170, "carrier": 0, "dur": 0.57, "slow": 0.94, "tried": 1}
+{"id": "w:torn", "score": 2, "asr": ["torn", "", ""], "ps": "tˈɔɹn.", "gap": 220, "carrier": 0, "dur": 0.56, "slow": 0.9, "tried": 1}
+{"id": "w:storm", "score": 2, "asr": ["storm", "", ""], "ps": "stˈɔɹm.", "gap": 140, "carrier": 0, "dur": 0.65, "slow": 1.05, "tried": 1}
+{"id": "w:short", "score": 2, "asr": ["Short", "", ""], "ps": "ʃˈɔɹt.", "gap": 160, "carrier": 0, "dur": 0.61, "slow": 0.98, "tried": 1}
+{"id": "w:sport", "score": 2, "asr": ["Sport", "", ""], "ps": "spˈɔɹt.", "gap": 140, "carrier": 0, "dur": 0.69, "slow": 1.1, "tried": 1}
+{"id": "w:fort", "score": 2, "asr": ["fort", "", ""], "ps": "fˈɔɹt.", "gap": 210, "carrier": 0, "dur": 0.57, "slow": 0.92, "tried": 1}
+{"id": "w:north", "score": 2, "asr": ["North", "", ""], "ps": "nˈɔɹθ.", "gap": 250, "carrier": 0, "dur": 0.6, "slow": 0.98, "tried": 1}
+{"id": "w:porch", "score": 2, "asr": ["porch", "", ""], "ps": "pˈɔɹʧ.", "gap": 180, "carrier": 0, "dur": 0.62, "slow": 0.99, "tried": 1}
+{"id": "w:torch", "score": 2, "asr": ["torch", "", ""], "ps": "tˈɔɹʧ.", "gap": 200, "carrier": 0, "dur": 0.6, "slow": 0.96, "tried": 1}
+{"id": "w:cord", "score": 2, "asr": ["chord", "", ""], "ps": "kˈɔɹd.", "gap": 190, "carrier": 0, "dur": 0.57, "slow": 0.93, "tried": 1}
+{"id": "w:cork", "score": 2, "asr": ["cork", "", ""], "ps": "kˈɔɹk.", "gap": 180, "carrier": 0, "dur": 0.56, "slow": 0.91, "tried": 1}
+{"id": "w:thorn", "score": 2, "asr": ["Thorn", "", ""], "ps": "θˈɔɹn.", "gap": 300, "carrier": 0, "dur": 0.54, "slow": 0.86, "tried": 1}
+{"id": "w:her", "score": 2, "asr": ["her", "", ""], "ps": "hˌɜɹ.", "gap": 160, "carrier": 2, "dur": 0.41, "slow": 0.66, "tried": 3}
+{"id": "w:fern", "score": 2, "asr": ["fern", "", ""], "ps": "fˈɜɹn.", "gap": 230, "carrier": 0, "dur": 0.48, "slow": 0.8, "tried": 1}
+{"id": "w:herd", "score": 2, "asr": ["heard", "", ""], "ps": "hˈɜɹd.", "gap": 210, "carrier": 0, "dur": 0.55, "slow": 0.85, "tried": 1}
+{"id": "w:perch", "score": 2, "asr": ["perch", "", ""], "ps": "pˈɜɹʧ.", "gap": 180, "carrier": 0, "dur": 0.59, "slow": 0.94, "tried": 1}
+{"id": "w:river", "score": 2, "asr": ["river", "", ""], "ps": "ɹˈɪvəɹ.", "gap": 240, "carrier": 0, "dur": 0.57, "slow": 0.94, "tried": 1}
+{"id": "w:never", "score": 2, "asr": ["Never.", "", ""], "ps": "nˈɛvəɹ.", "gap": 260, "carrier": 0, "dur": 0.58, "slow": 0.94, "tried": 1}
+{"id": "w:under", "score": 2, "asr": ["Under", "", ""], "ps": "ˈʌndəɹ.", "gap": 200, "carrier": 0, "dur": 0.52, "slow": 0.81, "tried": 1}
+{"id": "w:winter", "score": 2, "asr": ["Winter", "", ""], "ps": "wˈɪntəɹ.", "gap": 240, "carrier": 0, "dur": 0.6, "slow": 0.96, "tried": 1}
+{"id": "w:sister", "score": 2, "asr": ["sister", "", ""], "ps": "sˈɪstəɹ.", "gap": 190, "carrier": 0, "dur": 0.68, "slow": 1.08, "tried": 1}
+{"id": "w:finger", "score": 2, "asr": ["finger", "", ""], "ps": "fˈɪŋɡəɹ.", "gap": 240, "carrier": 0, "dur": 0.58, "slow": 0.93, "tried": 1}
+{"id": "w:silver", "score": 2, "asr": ["Silver", "", ""], "ps": "sˈɪlvəɹ.", "gap": 180, "carrier": 0, "dur": 0.69, "slow": 1.11, "tried": 1}
+{"id": "w:number", "score": 2, "asr": ["number", "", ""], "ps": "nˈʌmbəɹ.", "gap": 190, "carrier": 0, "dur": 0.62, "slow": 1.01, "tried": 1}
+{"id": "w:bird", "score": 2, "asr": ["bird", "", ""], "ps": "bˈɜɹd.", "gap": 230, "carrier": 0, "dur": 0.52, "slow": 0.82, "tried": 1}
+{"id": "w:girl", "score": 2, "asr": ["girl", "", ""], "ps": "ɡˈɜɹl.", "gap": 200, "carrier": 0, "dur": 0.57, "slow": 0.93, "tried": 1}
+{"id": "w:shirt", "score": 2, "asr": ["shirt", "", ""], "ps": "ʃˈɜɹt.", "gap": 160, "carrier": 0, "dur": 0.58, "slow": 0.94, "tried": 1}
+{"id": "w:dirt", "score": 2, "asr": ["dirt", "", ""], "ps": "dˈɜɹt.", "gap": 200, "carrier": 0, "dur": 0.48, "slow": 0.8, "tried": 1}
+{"id": "w:first", "score": 2, "asr": ["first", "", ""], "ps": "fˈɜɹst.", "gap": 260, "carrier": 0, "dur": 0.55, "slow": 0.89, "tried": 1}
+{"id": "w:third", "score": 2, "asr": ["third", "", ""], "ps": "θˈɜɹd.", "gap": 290, "carrier": 0, "dur": 0.51, "slow": 0.81, "tried": 1}
+{"id": "w:stir", "score": 2, "asr": ["stir", "", ""], "ps": "stˈɜɹ.", "gap": 150, "carrier": 0, "dur": 0.6, "slow": 0.98, "tried": 1}
+{"id": "w:skirt", "score": 2, "asr": ["skirt", "", ""], "ps": "skˈɜɹt.", "gap": 180, "carrier": 0, "dur": 0.68, "slow": 1.07, "tried": 1}
+{"id": "w:chirp", "score": 2, "asr": ["chirp", "", ""], "ps": "ʧˈɜɹp.", "gap": 180, "carrier": 0, "dur": 0.52, "slow": 0.82, "tried": 1}
+{"id": "w:swirl", "score": 2, "asr": ["swirl", "", ""], "ps": "swˈɜɹl.", "gap": 160, "carrier": 0, "dur": 0.68, "slow": 1.07, "tried": 1}
+{"id": "w:twirl", "score": 2, "asr": ["twirl", "", ""], "ps": "twˈɜɹl.", "gap": 190, "carrier": 0, "dur": 0.6, "slow": 0.96, "tried": 1}
+{"id": "w:turn", "score": 2, "asr": ["turn", "", ""], "ps": "tˈɜɹn.", "gap": 170, "carrier": 0, "dur": 0.51, "slow": 0.82, "tried": 1}
+{"id": "w:burn", "score": 2, "asr": ["burn", "", ""], "ps": "bˈɜɹn.", "gap": 150, "carrier": 0, "dur": 0.64, "slow": 1.02, "tried": 1}
+{"id": "w:hurt", "score": 2, "asr": ["hurt", "", ""], "ps": "hˈɜɹt.", "gap": 190, "carrier": 0, "dur": 0.53, "slow": 0.83, "tried": 1}
+{"id": "w:fur", "score": 2, "asr": ["fur", "", ""], "ps": "fˈɜɹ.", "gap": 240, "carrier": 0, "dur": 0.48, "slow": 0.77, "tried": 1}
+{"id": "w:surf", "score": 2, "asr": ["Surf", "", ""], "ps": "sˈɜɹf.", "gap": 170, "carrier": 0, "dur": 0.59, "slow": 0.96, "tried": 1}
+{"id": "w:curl", "score": 2, "asr": ["CURL", "", ""], "ps": "kˈɜɹl.", "gap": 180, "carrier": 0, "dur": 0.55, "slow": 0.88, "tried": 1}
+{"id": "w:church", "score": 2, "asr": ["Church", "", ""], "ps": "ʧˈɜɹʧ.", "gap": 160, "carrier": 0, "dur": 0.59, "slow": 0.94, "tried": 1}
+{"id": "w:nurse", "score": 2, "asr": ["nurse", "", ""], "ps": "nˈɜɹs.", "gap": 220, "carrier": 0, "dur": 0.64, "slow": 1.02, "tried": 1}
+{"id": "w:purse", "score": 2, "asr": ["purse", "", ""], "ps": "pˈɜɹs.", "gap": 170, "carrier": 0, "dur": 0.57, "slow": 0.92, "tried": 1}
+{"id": "w:burst", "score": 2, "asr": ["burst", "", ""], "ps": "bˈɜɹst.", "gap": 150, "carrier": 0, "dur": 0.64, "slow": 1.02, "tried": 1}
+{"id": "w:burger", "score": 2, "asr": ["burger", "", ""], "ps": "bˈɜɹɡəɹ.", "gap": 180, "carrier": 0, "dur": 0.67, "slow": 1.08, "tried": 1}
+{"id": "w:moon", "score": 2, "asr": ["moon", "", ""], "ps": "mˈun.", "gap": 260, "carrier": 0, "dur": 0.55, "slow": 0.88, "tried": 1}
+{"id": "w:food", "score": 2, "asr": ["food", "", ""], "ps": "fˈud.", "gap": 220, "carrier": 0, "dur": 0.53, "slow": 0.81, "tried": 1}
+{"id": "w:zoo", "score": 2, "asr": ["Zoo", "", ""], "ps": "zˈu.", "gap": 220, "carrier": 0, "dur": 0.51, "slow": 0.81, "tried": 1}
+{"id": "w:boot", "score": 2, "asr": ["boot", "", ""], "ps": "bˈut.", "gap": 180, "carrier": 0, "dur": 0.56, "slow": 0.88, "tried": 1}
+{"id": "w:spoon", "score": 2, "asr": ["spoon", "", ""], "ps": "spˈun.", "gap": 180, "carrier": 0, "dur": 0.69, "slow": 1.11, "tried": 1}
+{"id": "w:pool", "score": 2, "asr": ["pool", "", ""], "ps": "pˈul.", "gap": 200, "carrier": 0, "dur": 0.56, "slow": 0.89, "tried": 1}
+{"id": "w:roof", "score": 2, "asr": ["Roof", "", ""], "ps": "ɹˈuf.", "gap": 220, "carrier": 0, "dur": 0.56, "slow": 0.91, "tried": 1}
+{"id": "w:broom", "score": 2, "asr": ["broom", "", ""], "ps": "bɹˈum.", "gap": 180, "carrier": 0, "dur": 0.6, "slow": 0.95, "tried": 1}
+{"id": "w:room", "score": 2, "asr": ["room", "", ""], "ps": "ɹˈum.", "gap": 220, "carrier": 0, "dur": 0.56, "slow": 0.92, "tried": 1}
+{"id": "w:tooth", "score": 2, "asr": ["tooth", "", ""], "ps": "tˈuθ.", "gap": 200, "carrier": 0, "dur": 0.55, "slow": 0.88, "tried": 1}
+{"id": "w:cool", "score": 2, "asr": ["cool", "", ""], "ps": "kˈul.", "gap": 190, "carrier": 0, "dur": 0.56, "slow": 0.89, "tried": 1}
+{"id": "w:tool", "score": 2, "asr": ["tool", "", ""], "ps": "tˈul.", "gap": 190, "carrier": 0, "dur": 0.56, "slow": 0.89, "tried": 1}
+{"id": "w:soon", "score": 2, "asr": ["Soon.", "", ""], "ps": "sˈun.", "gap": 130, "carrier": 0, "dur": 0.59, "slow": 0.94, "tried": 1}
+{"id": "w:zoom", "score": 2, "asr": ["Zoom", "", ""], "ps": "zˈum.", "gap": 230, "carrier": 0, "dur": 0.65, "slow": 1.03, "tried": 1}
+{"id": "w:hoop", "score": 2, "asr": ["hoop", "", ""], "ps": "hˈup.", "gap": 270, "carrier": 0, "dur": 0.45, "slow": 0.69, "tried": 1}
+{"id": "w:scoop", "score": 2, "asr": ["Scoop", "", ""], "ps": "skˈup.", "gap": 170, "carrier": 0, "dur": 0.62, "slow": 0.97, "tried": 1}
+{"id": "w:goose", "score": 2, "asr": ["goose", "", ""], "ps": "ɡˈus.", "gap": 180, "carrier": 0, "dur": 0.62, "slow": 1.0, "tried": 1}
+{"id": "w:moose", "score": 2, "asr": ["moose", "", ""], "ps": "mˈus.", "gap": 240, "carrier": 0, "dur": 0.64, "slow": 1.03, "tried": 1}
+{"id": "w:boo", "score": 2, "asr": ["boo", "", ""], "ps": "bˈu.", "gap": 230, "carrier": 0, "dur": 0.51, "slow": 0.81, "tried": 1}
+{"id": "w:book", "score": 2, "asr": ["buck", "Book", ""], "ps": "bˈʊk.", "gap": 190, "carrier": 0, "dur": 0.56, "slow": 0.91, "tried": 1}
+{"id": "w:look", "score": 2, "asr": ["Look", "", ""], "ps": "lˈʊk.", "gap": 220, "carrier": 0, "dur": 0.48, "slow": 0.78, "tried": 1}
+{"id": "w:cook", "score": 2, "asr": ["cook", "", ""], "ps": "kˈʊk.", "gap": 200, "carrier": 0, "dur": 0.46, "slow": 0.73, "tried": 1}
+{"id": "w:hook", "score": 2, "asr": ["hook", "", ""], "ps": "hˈʊk.", "gap": 190, "carrier": 0, "dur": 0.47, "slow": 0.72, "tried": 1}
+{"id": "w:took", "score": 2, "asr": ["tuck", "Took", ""], "ps": "tˈʊk.", "gap": 190, "carrier": 0, "dur": 0.51, "slow": 0.81, "tried": 1}
+{"id": "w:foot", "score": 2, "asr": ["foot", "", ""], "ps": "fˈʊt.", "gap": 240, "carrier": 0, "dur": 0.52, "slow": 0.81, "tried": 1}
+{"id": "w:good", "score": 2, "asr": ["good", "", ""], "ps": "ɡˈʊd.", "gap": 250, "carrier": 0, "dur": 0.51, "slow": 0.79, "tried": 1}
+{"id": "w:wood", "score": 2, "asr": ["wood", "", ""], "ps": "wˈʊd.", "gap": 240, "carrier": 0, "dur": 0.55, "slow": 0.91, "tried": 1}
+{"id": "w:hood", "score": 2, "asr": ["hood", "", ""], "ps": "hˈʊd.", "gap": 200, "carrier": 0, "dur": 0.47, "slow": 0.74, "tried": 1}
+{"id": "w:stood", "score": 2, "asr": ["stood", "", ""], "ps": "stˈʊd.", "gap": 150, "carrier": 0, "dur": 0.61, "slow": 0.99, "tried": 1}
+{"id": "w:shook", "score": 2, "asr": ["Shuck", "Shook.", ""], "ps": "ʃˈʊk.", "gap": 160, "carrier": 0, "dur": 0.52, "slow": 0.81, "tried": 1}
+{"id": "w:wool", "score": 1, "asr": ["well", "Well", "wool"], "ps": "wˈʊl.", "gap": 210, "carrier": 0, "dur": 0.49, "slow": 0.79, "tried": 3}
+{"id": "w:out", "score": 2, "asr": ["Out", "", ""], "ps": "ˈWt.", "gap": 240, "carrier": 0, "dur": 0.48, "slow": 0.78, "tried": 1}
+{"id": "w:loud", "score": 2, "asr": ["loud", "", ""], "ps": "lˈWd.", "gap": 260, "carrier": 0, "dur": 0.57, "slow": 0.91, "tried": 1}
+{"id": "w:cloud", "score": 2, "asr": ["Cloud", "", ""], "ps": "klˈWd.", "gap": 190, "carrier": 0, "dur": 0.62, "slow": 0.98, "tried": 1}
+{"id": "w:house", "score": 2, "asr": ["house", "", ""], "ps": "hˈWs.", "gap": 200, "carrier": 0, "dur": 0.56, "slow": 0.92, "tried": 1}
+{"id": "w:mouse", "score": 2, "asr": ["mouse", "", ""], "ps": "mˈWs.", "gap": 230, "carrier": 0, "dur": 0.63, "slow": 1.01, "tried": 1}
+{"id": "w:round", "score": 2, "asr": ["round", "", ""], "ps": "ɹˈWnd.", "gap": 240, "carrier": 0, "dur": 0.58, "slow": 0.95, "tried": 1}
+{"id": "w:sound", "score": 2, "asr": ["sound", "", ""], "ps": "sˈWnd.", "gap": 220, "carrier": 0, "dur": 0.64, "slow": 1.02, "tried": 1}
+{"id": "w:found", "score": 2, "asr": ["found", "", ""], "ps": "fˈWnd.", "gap": 240, "carrier": 0, "dur": 0.52, "slow": 0.83, "tried": 1}
+{"id": "w:ground", "score": 2, "asr": ["Ground", "", ""], "ps": "ɡɹˈWnd.", "gap": 240, "carrier": 0, "dur": 0.65, "slow": 1.02, "tried": 1}
+{"id": "w:mouth", "score": 2, "asr": ["Mouth", "", ""], "ps": "mˈWθ.", "gap": 240, "carrier": 0, "dur": 0.58, "slow": 0.94, "tried": 1}
+{"id": "w:south", "score": 2, "asr": ["South", "", ""], "ps": "sˈWθ.", "gap": 180, "carrier": 0, "dur": 0.57, "slow": 0.94, "tried": 1}
+{"id": "w:shout", "score": 2, "asr": ["shout", "", ""], "ps": "ʃˈWt.", "gap": 190, "carrier": 0, "dur": 0.54, "slow": 0.88, "tried": 1}
+{"id": "w:count", "score": 2, "asr": ["count", "", ""], "ps": "kˈWnt.", "gap": 230, "carrier": 0, "dur": 0.55, "slow": 0.88, "tried": 1}
+{"id": "w:couch", "score": 2, "asr": ["couch", "", ""], "ps": "kˈWʧ.", "gap": 240, "carrier": 0, "dur": 0.58, "slow": 0.93, "tried": 1}
+{"id": "w:proud", "score": 2, "asr": ["Proud", "", ""], "ps": "pɹˈWd.", "gap": 190, "carrier": 0, "dur": 0.59, "slow": 0.95, "tried": 1}
+{"id": "w:cow", "score": 2, "asr": ["cow", "", ""], "ps": "kˈW.", "gap": 250, "carrier": 0, "dur": 0.51, "slow": 0.82, "tried": 1}
+{"id": "w:how", "score": 2, "asr": ["how", "", ""], "ps": "hˌW.", "gap": 240, "carrier": 0, "dur": 0.47, "slow": 0.77, "tried": 1}
+{"id": "w:now", "score": 2, "asr": ["now", "", ""], "ps": "nˈW.", "gap": 260, "carrier": 0, "dur": 0.47, "slow": 0.77, "tried": 1}
+{"id": "w:wow", "score": 2, "asr": ["Wow", "", ""], "ps": "wˈW.", "gap": 260, "carrier": 0, "dur": 0.51, "slow": 0.8, "tried": 1}
+{"id": "w:down", "score": 2, "asr": ["down", "", ""], "ps": "dˌWn.", "gap": 230, "carrier": 0, "dur": 0.52, "slow": 0.84, "tried": 1}
+{"id": "w:town", "score": 2, "asr": ["town", "", ""], "ps": "tˈWn.", "gap": 240, "carrier": 0, "dur": 0.59, "slow": 0.95, "tried": 1}
+{"id": "w:brown", "score": 2, "asr": ["brown", "", ""], "ps": "bɹˈWn.", "gap": 200, "carrier": 0, "dur": 0.62, "slow": 0.99, "tried": 1}
+{"id": "w:crown", "score": 2, "asr": ["CROWN", "", ""], "ps": "kɹˈWn.", "gap": 220, "carrier": 0, "dur": 0.62, "slow": 1.0, "tried": 1}
+{"id": "w:clown", "score": 2, "asr": ["clown", "", ""], "ps": "klˈWn.", "gap": 220, "carrier": 0, "dur": 0.62, "slow": 0.99, "tried": 1}
+{"id": "w:owl", "score": 2, "asr": ["owl", "", ""], "ps": "ˈWl.", "gap": 260, "carrier": 0, "dur": 0.5, "slow": 0.79, "tried": 1}
+{"id": "w:howl", "score": 2, "asr": ["howl", "", ""], "ps": "hˈWl.", "gap": 210, "carrier": 0, "dur": 0.54, "slow": 0.84, "tried": 1}
+{"id": "w:growl", "score": 2, "asr": ["growl", "", ""], "ps": "ɡɹˈWl.", "gap": 220, "carrier": 0, "dur": 0.53, "slow": 0.85, "tried": 1}
+{"id": "w:flower", "score": 2, "asr": ["flower", "", ""], "ps": "flˈWəɹ.", "gap": 210, "carrier": 0, "dur": 0.61, "slow": 0.97, "tried": 1}
+{"id": "w:shower", "score": 2, "asr": ["shower", "", ""], "ps": "ʃˈWəɹ.", "gap": 170, "carrier": 0, "dur": 0.62, "slow": 1.0, "tried": 1}
+{"id": "w:coin", "score": 2, "asr": ["coin", "", ""], "ps": "kˈYn.", "gap": 240, "carrier": 0, "dur": 0.56, "slow": 0.9, "tried": 1}
+{"id": "w:oil", "score": 2, "asr": ["oil", "", ""], "ps": "ˈYl.", "gap": 260, "carrier": 0, "dur": 0.51, "slow": 0.81, "tried": 1}
+{"id": "w:boil", "score": 2, "asr": ["boil", "", ""], "ps": "bˈYl.", "gap": 150, "carrier": 0, "dur": 0.57, "slow": 0.92, "tried": 1}
+{"id": "w:soil", "score": 2, "asr": ["Soil", "", ""], "ps": "sˈYl.", "gap": 170, "carrier": 0, "dur": 0.6, "slow": 0.95, "tried": 1}
+{"id": "w:point", "score": 2, "asr": ["point", "", ""], "ps": "pˈYnt.", "gap": 210, "carrier": 0, "dur": 0.54, "slow": 0.84, "tried": 1}
+{"id": "w:join", "score": 2, "asr": ["join", "", ""], "ps": "ʤˈYn.", "gap": 180, "carrier": 0, "dur": 0.54, "slow": 0.86, "tried": 1}
+{"id": "w:foil", "score": 2, "asr": ["FOIL", "", ""], "ps": "fˈYl.", "gap": 210, "carrier": 0, "dur": 0.57, "slow": 0.9, "tried": 1}
+{"id": "w:coil", "score": 2, "asr": ["COIL", "", ""], "ps": "kˈYl.", "gap": 210, "carrier": 0, "dur": 0.55, "slow": 0.88, "tried": 1}
+{"id": "w:spoil", "score": 2, "asr": ["spoil", "", ""], "ps": "spˈYl.", "gap": 180, "carrier": 0, "dur": 0.7, "slow": 1.14, "tried": 1}
+{"id": "w:noise", "score": 2, "asr": ["noise", "", ""], "ps": "nˈYz.", "gap": 260, "carrier": 0, "dur": 0.68, "slow": 1.08, "tried": 1}
+{"id": "w:boy", "score": 2, "asr": ["boy", "", ""], "ps": "bˈY.", "gap": 210, "carrier": 0, "dur": 0.56, "slow": 0.92, "tried": 1}
+{"id": "w:toy", "score": 2, "asr": ["toy", "", ""], "ps": "tˈY.", "gap": 250, "carrier": 0, "dur": 0.54, "slow": 0.84, "tried": 1}
+{"id": "w:joy", "score": 2, "asr": ["Joy", "", ""], "ps": "ʤˈY.", "gap": 210, "carrier": 0, "dur": 0.47, "slow": 0.77, "tried": 1}
+{"id": "w:enjoy", "score": 2, "asr": ["Enjoy!", "", ""], "ps": "ɪnʤˈY.", "gap": 240, "carrier": 0, "dur": 0.7, "slow": 1.12, "tried": 1}
+{"id": "w:cowboy", "score": 2, "asr": ["cowboy", "", ""], "ps": "kˈWbˌY.", "gap": 210, "carrier": 0, "dur": 0.69, "slow": 1.09, "tried": 1}
+{"id": "w:soy", "score": 2, "asr": ["Soy", "", ""], "ps": "sˈY.", "gap": 160, "carrier": 0, "dur": 0.51, "slow": 0.82, "tried": 1}
