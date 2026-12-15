@@ -223,6 +223,44 @@ button:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
 .row { display: flex; flex-wrap: wrap; justify-content: center; gap: calc(var(--tile) * .09); }
 .row.many { --tile: calc(var(--tile-base) * .84); }
 
+/* two-letter sounds: one wide box, filled a letter at a time */
+.cell .lab .sl { display: inline-block; min-width: .56em; text-align: center; border-bottom: .09em solid rgba(255, 255, 255, .5); margin: 0 .05em; line-height: 1.05; min-height: 1.05em; vertical-align: bottom; }
+.cell .lab .sl.on { border-bottom-color: transparent; }
+.cell.part .lab { color: var(--honey); }
+.cell.filled .lab .sl { border-bottom-color: transparent; margin: 0; min-width: 0; }
+.round.sent { background: var(--sky); color: #0F4A70; box-shadow: 0 5px 0 var(--sky-edge); }
+.round.sent:active { box-shadow: 0 2px 0 var(--sky-edge); }
+.pic { cursor: pointer; }
+.pic.spin { animation: spin .6s ease-out; }
+@keyframes spin { 0% { transform: rotate(0) scale(1); } 50% { transform: rotate(200deg) scale(1.15); } 100% { transform: rotate(360deg) scale(1); } }
+.tray.dense { --tile: calc(var(--tile-base) * .9); }
+
+/* ---------- bubble game ---------- */
+.g-sign { flex: 0 0 auto; display: flex; align-items: center; justify-content: center; gap: clamp(10px, 3vw, 28px); padding: 4px 0 8px; --tile: calc(var(--tile-base) * 1.35); }
+.g-queen { width: clamp(64px, min(15vh, 18vw), 130px); animation: bob 2.4s ease-in-out infinite; }
+.g-target { display: flex; filter: drop-shadow(0 0 18px rgba(255, 210, 100, .7)); }
+.g-target.flip { animation: flipin .5s ease-out; }
+@keyframes flipin { from { transform: rotateY(90deg) scale(.6); } to { transform: none; } }
+.g-field { flex: 1 1 auto; min-height: 0; position: relative; overflow: hidden; margin: 0 calc(max(12px, env(safe-area-inset-left)) * -1) calc(max(10px, env(safe-area-inset-bottom)) * -1); touch-action: none; }
+.bubble {
+  position: absolute; left: 0; top: 0; border-radius: 50%; padding: 0; will-change: transform;
+  border: 3px solid rgba(255, 255, 255, .75); color: #fff; font-weight: 700; line-height: 1;
+  background: radial-gradient(circle at 32% 28%, rgba(255, 255, 255, .85) 0 7%, rgba(190, 225, 255, .42) 18%, rgba(120, 150, 255, .28) 60%, rgba(255, 255, 255, .34) 100%);
+  box-shadow: inset 0 0 18px rgba(255, 255, 255, .45); display: grid; place-items: center; text-shadow: 0 2px 0 rgba(27, 23, 69, .7);
+}
+.bubble span { display: block; transform: translateY(-5%); }
+.bubble.wob span { animation: wob .42s; }
+.bubble.pop { animation: bpop .26s ease-out forwards; pointer-events: none; }
+.bubble.fade { animation: bfade .4s ease-out forwards; pointer-events: none; }
+@keyframes bpop { to { scale: 1.6; opacity: 0; } }
+@keyframes bfade { to { opacity: 0; } }
+.game.won .g-target { animation: hop .5s ease-out 3; }
+.gamebtn { background: var(--sky); color: #0F4A70; animation: breathe 1.8s ease-in-out infinite; }
+.badge { position: absolute; top: -6px; right: -6px; min-width: 24px; height: 24px; border-radius: 12px; background: var(--petal); color: #5A0F22; font-weight: 700; font-size: 15px; line-height: 24px; text-align: center; padding: 0 5px; }
+.play-big.gamebig { background: radial-gradient(circle at 35% 30%, #E4F5FF, #A9DEFF 55%, #6FBDF0); color: #0F4A70; box-shadow: 0 8px 0 var(--sky-edge), 0 0 0 8px rgba(255, 255, 255, .14), 0 0 50px rgba(140, 200, 255, .5); }
+.play-big.gamebig .ico { margin-left: 0; width: 56%; height: 56%; }
+.play-big.small { width: var(--btn); height: var(--btn); box-shadow: 0 5px 0 #B36A00; }
+
 /* ---------- lessons ---------- */
 .ls-body { flex: 1 1 auto; min-height: 0; display: flex; align-items: center; justify-content: center; gap: clamp(8px, 3vw, 36px); }
 .queen { width: clamp(84px, min(22vh, 20vw), 190px); flex: 0 0 auto; animation: bob 2.6s ease-in-out infinite; }

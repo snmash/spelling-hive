@@ -62,14 +62,28 @@ with sync_playwright() as p:
     pg.wait_for_selector(".screen.play", timeout=10000); wait_word(pg)
     # session 1
     n = 0
+    tiles = pg.evaluate("() => [...document.querySelectorAll('.tray .tile')].map(x => x.dataset.u)")
+    assert all(len(t) == 1 for t in tiles) and len(tiles) >= 14, tiles          # single letters only, five vowels plus at least nine consonants
+    w0 = cur(pg)["w"]; pg.click(".round.sent", force=True); pg.wait_for_timeout(100); pg.click(".round.sent", force=True); pg.wait_for_timeout(100)
+    said = pg.evaluate("() => window.__said.slice(-2)"); assert said == [[f"x:{w0}:1", f"w:{w0}"], [f"x:{w0}:2", f"w:{w0}"]], said
+    shot(pg, "08b-play-letters")
     while pg.query_selector(".screen.play") and n < 30:
         c = solve(pg, wrong=(2 if n == 1 else 0)); log.append(c["w"] + ":" + c["mode"] + ":" + c["kind"]); n += 1
         if pg.query_selector(".screen.end"): break
     pg.wait_for_selector(".screen.end"); pg.wait_for_timeout(1600); shot(pg, "09-end-session")
     print("session 1:", log)
-    # two days later: reviews come back as spelling-bee rounds
+    # the earned bubble game
+    assert pg.evaluate("() => Hive.App.state().tickets") == 1
+    pg.click(".end .gamebig", force=True); pg.wait_for_selector(".screen.game"); pg.wait_for_timeout(2500); shot(pg, "09b-game")
+    for _ in range(200):
+        if not pg.query_selector(".screen.game"): break
+        pg.evaluate("() => { const g = Hive.Game.current.state(); const bs = [...document.querySelectorAll('.bubble:not(.pop):not(.fade)')]; const wrong = bs.find(b => b.textContent !== g.target); if (wrong && Math.random() < .2) wrong.dispatchEvent(new PointerEvent('pointerdown', {bubbles: true})); const hit = bs.find(b => b.textContent === g.target && b.getBoundingClientRect().top < innerHeight - 40); if (hit) hit.dispatchEvent(new PointerEvent('pointerdown', {bubbles: true})); }")
+        pg.wait_for_timeout(250)
+    pg.wait_for_selector(".screen.home", timeout=15000); assert pg.evaluate("() => Hive.App.state().tickets") == 0
+    pg.wait_for_timeout(300); shot(pg, "09c-home-after-game")
     pg.evaluate("() => { const s = Hive.App.state(); s.dayOffset = 2; Hive.App.save(); }")
-    pg.click(".end .play-big", force=True); pg.wait_for_selector(".screen.play"); wait_word(pg)
+    pg.click(".home .play-big", force=True); pg.wait_for_selector(".screen.play, .screen.lesson"); wait_word(pg)
+    # two days later: reviews come back as spelling-bee rounds
     log2 = []; n = 0; seen_bee = False
     while pg.query_selector(".screen.play") and n < 30:
         c = cur(pg)

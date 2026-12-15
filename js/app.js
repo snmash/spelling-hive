@@ -31,6 +31,7 @@
     node.addEventListener('pointerdown', function (ev) { if (ev.button) return; ev.preventDefault(); fn(ev); });
     node.addEventListener('keydown', function (ev) { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); fn(ev); } });
   }
+  function mount(node) { show(node); }
   function show(node) { A.stop(); clearIdle(); app.innerHTML = ''; app.appendChild(node); window.scrollTo(0, 0); }
   function pick(a) { return a[Math.floor(Math.random() * a.length)]; }
   function isVowel(u) { return u.length === 1 && 'aeiou'.indexOf(u) >= 0; }
@@ -97,6 +98,11 @@
     var friends = el('div', 'friends');
     var nf = Math.min(S.friends || 0, 6), hats = ['#3A2412', '#7A3E9D', '#1F6F8B', '#B4432F', '#2E7D4F', '#8A5A00'];
     for (var i = 0; i < nf; i++) friends.innerHTML += '<span class="friend" style="animation-delay:' + (i * 0.35) + 's">' + Art.bee({ mood: 'happy', stripe: hats[i % hats.length] }) + '</span>';
+    if (S.settings.game !== false && (S.tickets || 0) > 0 && S.placed) {
+      var gb = btn('ibtn big gamebtn', Art.icon('game') + '<span class="badge">' + S.tickets + '</span>', 'Play the bubble game');
+      tap(gb, function () { A.unlock(); A.sfx('pop'); playGame(); });
+      foot.appendChild(gb);
+    }
     foot.appendChild(crown); foot.appendChild(play); foot.appendChild(friends);
     s.appendChild(foot);
     show(s);
@@ -282,7 +288,7 @@
     var items = E.buildSession(D, S, opts);
     sess = { items: items, i: 0, clean: 0, done: 0, requeues: 0, t0: Date.now(), marks: [], placement: false };
     renderPlay();
-    A.preload(clipIds(items)).then(function () { nextWord(); });
+    A.preload(clipIds(items)).then(function () { nextWord(); A.preload(items.map(function (it) { return 'x:' + it.w + ':1'; })); });
   }
 
   function startPlacement() {
@@ -314,7 +320,15 @@
     ui.slow = btn('round slow', Art.icon('turtle'), 'Hear it slowly');
     tap(ui.say, function () { A.unlock(); if (cur) { poke(ui.say); A.say(['w:' + cur.w]); armIdle(); } });
     tap(ui.slow, function () { A.unlock(); if (cur) { poke(ui.slow); A.say(['s:' + cur.w]); armIdle(); } });
-    says.appendChild(ui.say); says.appendChild(ui.slow);
+    ui.sent = btn('round sent', Art.icon('bubble'), 'Hear it in a sentence');
+    tap(ui.sent, function () {
+      A.unlock(); if (!cur) return;
+      cur.sn = cur.sn === 1 ? 2 : 1; poke(ui.sent);
+      A.say(['x:' + cur.w + ':' + cur.sn, 250, 'w:' + cur.w]); armIdle();
+    });
+    says.appendChild(ui.say); says.appendChild(ui.slow); says.appendChild(ui.sent);
+    tap(ui.pic, function () { A.unlock(); A.sfx('pop'); ui.pic.classList.remove('pop', 'spin'); void ui.pic.offsetWidth; ui.pic.classList.add('spin'); });
+    tap(ui.bee, function () { A.unlock(); A.sfx('tap'); ui.bee.classList.remove('cheer'); void ui.bee.offsetWidth; ui.bee.classList.add('cheer'); });
     stage.appendChild(ui.bee); stage.appendChild(ui.pic); stage.appendChild(says);
 
     var ans = el('section', 'answer');
@@ -371,6 +385,7 @@
     ui.pic.classList.remove('pop'); void ui.pic.offsetWidth; ui.pic.classList.add('pop');
     ui.bee.innerHTML = Art.bee({ mood: cur.sleepy ? 'sleepy' : 'happy' });
     ui.bee.className = 'bee-wrap' + (cur.sleepy ? ' asleep' : '');
+    ui.sent.classList.toggle('hidden', !A.has('x:' + cur.w + ':1'));
     drawCells(); drawTray();
   }
 
@@ -388,27 +403,33 @@
       ui.check.classList.toggle('ready', cur.typed.length > 0);
       ui.cells.classList.toggle('long', cur.typed.length > 6);
     } else {
-      var info = D.words[cur.w], lv = info.l >= 0 ? D.levels[info.l] : null;
-      cur.units.forEach(function (u, k) {
-        var silent = info.k && info.k[k] === '' && k === cur.units.length - 1;
-        var c = cellEl(u, silent);
-        if (k < cur.pos) { c.classList.add('filled'); c.querySelector('.lab').textContent = u; }
-        if (k === cur.pos) c.classList.add('now');
-        ui.cells.appendChild(c);
+      var info = D.words[cur.w], k = 0;
+      info.g.forEach(function (u, gi) {
+        var silent = info.k && info.k[gi] === '' && gi === info.g.length - 1;
+        var c = cellEl(u, silent), done = Math.max(0, Math.min(u.length, cur.pos - k)), lab = c.querySelector('.lab');
+        if (u.length === 1) lab.textContent = done ? u : '';
+        else { var h = ''; for (var j = 0; j < u.length; j++) h += '<span class="sl' + (j < done ? ' on' : '') + '">' + (j < done ? u[j] : '') + '</span>'; lab.innerHTML = h; }
+        if (done >= u.length) c.classList.add('filled'); else if (done > 0) c.classList.add('part');
+        if (cur.pos >= k && cur.pos < k + u.length) c.classList.add('now');
+        ui.cells.appendChild(c); k += u.length;
       });
-      ui.cells.classList.toggle('long', cur.units.length > 6);
+      ui.cells.classList.toggle('long', info.g.length > 6);
     }
   }
   function drawTray() {
     var t = E.tray(D, S, cur.w, cur.mode);
     ui.tray.innerHTML = '';
-    var rows = [['vowels', t.vowels], ['teams', t.teams], ['cons', t.cons]];
-    rows.forEach(function (r) {
-      if (!r[1].length) return;
-      var row = el('div', 'row ' + r[0] + (r[1].length > 8 ? ' many' : ''));
-      r[1].forEach(function (u) { var b = tileEl(u); press(b, function () { onTile(u, b); }); row.appendChild(b); });
-      ui.tray.appendChild(row);
-    });
+    ui.tray.classList.toggle('dense', t.cons.length > 10);
+    function addRow(kind, list) {
+      var row = el('div', 'row ' + kind);
+      list.forEach(function (u) { var b = tileEl(u); press(b, function () { onTile(u, b); }); row.appendChild(b); });
+      ui.tray.appendChild(row); return row;
+    }
+    var first = addRow('vowels', t.vowels);
+    var w = first.firstChild.getBoundingClientRect().width || 80;
+    var cap = Math.max(4, Math.floor((ui.tray.clientWidth - 12) / (w * 1.1)));
+    var rows = Math.ceil(t.cons.length / cap), per = Math.ceil(t.cons.length / rows);
+    for (var r = 0; r < rows; r++) addRow('cons', t.cons.slice(r * per, (r + 1) * per));
   }
 
   function clearIdle() { if (idleTimer) { clearTimeout(idleTimer); idleTimer = null; } }
@@ -454,24 +475,26 @@
       cur.typed.push(u); A.sfx('pop'); drawCells();
       return;
     }
-    var want = cur.units[cur.pos];
+    var want = cur.units[cur.pos], mine = cur, loc = E.locate(D, cur.w, cur.pos);
     if (u === want) {
-      var k = cur.pos, target = ui.cells.children[k], info = D.words[cur.w];
+      var info = D.words[cur.w], groupDone = loc.off === loc.g.length - 1;
       cur.pos++; cur.miss = 0; clearHint();
       A.sfx('place');
       var last = cur.pos >= cur.units.length;
-      if (!last) letterSound(info.k && info.k[k]);
+      if (!last && groupDone) letterSound(info.k && info.k[loc.gi]);
       if (last) cur.locked = true;
-      fly(node, target, u, function () {
-        target.classList.remove('now'); target.classList.add('filled', 'drip'); target.querySelector('.lab').textContent = u;
-        var nx = ui.cells.children[k + 1]; if (nx) nx.classList.add('now');
+      fly(node, ui.cells.children[loc.gi], u, function () {
+        if (cur !== mine) return;
+        drawCells();
+        var cell = ui.cells.children[loc.gi];
+        if (cell && groupDone) cell.classList.add('drip');
         if (last) complete();
       });
     } else {
-      cur.clean = false; cur.miss++; cur.conf.push([want, u]);
+      cur.clean = false; cur.miss++; cur.conf.push(E.tapConf(D, cur.w, cur.pos, u));
       A.sfx('nope'); node.classList.remove('wob'); void node.offsetWidth; node.classList.add('wob');
       ui.bee.innerHTML = Art.bee({ mood: 'think' });
-      if (cur.miss === 2) { var c = ui.cells.children[cur.pos]; if (c) { c.classList.remove('ping'); void c.offsetWidth; c.classList.add('ping'); } A.say(['ui:try2', 150, 's:' + cur.w]); }
+      if (cur.miss === 2) { var c = ui.cells.children[loc.gi]; if (c) { c.classList.remove('ping'); void c.offsetWidth; c.classList.add('ping'); } A.say(['ui:try2', 150, 's:' + cur.w]); }
       else if (cur.miss >= 3) { hintTile(want); A.say(['ui:hint']); }
       else if (Math.random() < 0.4) A.say([pick(['ui:try1', 'ui:try3'])]);
     }
@@ -590,14 +613,29 @@
     var home = btn('ibtn big', Art.icon('home'), 'Back to the hive');
     tap(again, function () { A.unlock(); A.sfx('pop'); startPlay(); });
     tap(home, function () { A.unlock(); showHome(); });
-    row.appendChild(home); row.appendChild(again);
+    row.appendChild(home);
+    var earned = !res.placement && S.settings.game !== false && (S.tickets || 0) > 0;
+    if (earned) {
+      var gb = btn('play-big gamebig pulse', Art.icon('game'), 'Play the bubble game');
+      tap(gb, function () { A.unlock(); A.sfx('pop'); playGame(); });
+      row.appendChild(gb); again.classList.add('small');
+    }
+    row.appendChild(again);
     s.appendChild(row);
     sess = null; cur = null;
     show(s);
     A.sfx('big');
     later(500, function () {
-      A.say([res.placement ? 'ui:place_done' : (res.levelUp ? 'ui:levelup' : pick(['ui:end1', 'ui:end2']))]);
+      var lines = [res.placement ? 'ui:place_done' : (res.levelUp ? 'ui:levelup' : pick(['ui:end1', 'ui:end2']))];
+      if (earned && (S.flags.gameSaid || 0) < 3) { lines.push(250, 'ui:game_earned'); S.flags.gameSaid = (S.flags.gameSaid || 0) + 1; save(); }
+      A.say(lines);
     });
+  }
+
+  function playGame() {
+    if ((S.tickets || 0) > 0) { S.tickets--; save(); }
+    sess = null; cur = null;
+    Hive.Game.start(function () { showHome(); });
   }
 
   /* ================= boot ================= */
@@ -618,7 +656,7 @@
   }
 
   Hive.App = {
-    boot: boot, showHome: showHome, showStart: showStart, startPlay: startPlay, beginSession: beginSession, showLesson: showLesson,
+    boot: boot, mount: mount, playGame: playGame, showHome: showHome, showStart: showStart, startPlay: startPlay, beginSession: beginSession, showLesson: showLesson,
     state: function () { return S; }, setState: function (x) { S = normalise(x); E.attachCustom(D, S); save(); }, save: save, reload: load, data: D,
     debug: function () { return { sess: sess, cur: cur, place: place }; }
   };

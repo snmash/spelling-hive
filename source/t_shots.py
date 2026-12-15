@@ -38,7 +38,7 @@ with sync_playwright() as p:
     pg.evaluate("""() => { const S = Hive.App.state(), D = Hive.App.data, E = Hive.Engine; S.levels[11] = {att: [1,1,1,1,1,1,1,1,1,1,1,1], out: 0, passed: 0}; D.levels[11].words.forEach(w => S.words[w] = {b:2,d:99999,n:1,c:1,m:0,ld:0,s:0});
         const orig = E.buildSession; E.buildSession = () => [{w: 'moth', kind: 'review', mode: 'build'}]; Hive.App.beginSession(); E.buildSession = orig; }""")
     pg.wait_for_function("() => Hive.App.debug().cur && !Hive.App.debug().cur.locked")
-    for u in ["m", "o", "th"]: pg.click(f".tray .tile[data-u='{u}']", force=True); pg.wait_for_timeout(280)
+    for u in ["m", "o", "t", "h"]: pg.click(f".tray .tile[data-u='{u}']", force=True); pg.wait_for_timeout(280)
     pg.wait_for_selector(".screen.end", timeout=10000); pg.wait_for_timeout(1500); pg.screenshot(path=f"{shots}/{tag}-end-levelup.png")
     print("errors:", errs); b.close()
 print("SHOTS OK", tag)

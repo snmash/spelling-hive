@@ -8,7 +8,7 @@ import ttslib as T
 content, out = json.load(open(sys.argv[1])), sys.argv[2]
 only = sys.argv[sys.argv.index("--only") + 1] if "--only" in sys.argv else None
 limit = int(sys.argv[sys.argv.index("--limit") + 1]) if "--limit" in sys.argv else None
-for d in ("w", "s", "ui", "ls", "ph"): os.makedirs(f"{out}/{d}", exist_ok=True)
+for d in ("w", "s", "ui", "ls", "ph", "x"): os.makedirs(f"{out}/{d}", exist_ok=True)
 RES = f"{out}/results.jsonl"
 done = {}
 if os.path.exists(RES):
@@ -92,7 +92,7 @@ def want(kind): return only in (None, kind)
 if want("ui"):
     for k, text in content["ui"].items():
         cid = "ui:" + k
-        if cid in done and os.path.exists(f"{out}/ui/{k}.mp3"): continue
+        if cid in done and os.path.exists(f"{out}/ui/{k}.mp3") and done[cid].get("text") == plain(text): continue
         log(render_line(cid, text, f"{out}/ui/{k}.mp3")); n += 1
 if want("lessons"):
     for lid, les in content["lessons"].items():
@@ -116,4 +116,17 @@ if want("words"):
         log(r or dict(id=cid, score=-1)); n += 1
         if n % 25 == 0: print(f"{n} rendered, {time.time()-t0:.0f}s", flush=True)
         if limit and n >= limit: break
+if want("sentences"):
+    for w, pair in content.get("sentences", {}).items():
+        key = T.phkey(w)
+        for i, text in enumerate(pair, 1):
+            cid = f"x:{w}:{i}"; path = f"{out}/x/{w}_{i}.mp3"
+            if cid in done and os.path.exists(path) and done[cid].get("text") == text: continue
+            a = T.finish(T.stretch(T.trim(T.synth(T.g2p(text))), 0.92))
+            heard = T.asr_p(a); ok = key in [T.phkey(x) for x in T.norm(heard).split()]
+            if not ok:
+                heard = T.asr_w(a); ok = key in [T.phkey(x) for x in T.norm(heard).split()]
+            T.mp3(a, path, kbps=32)
+            log(dict(id=cid, text=text, asr=heard, ok=ok, dur=round(len(a) / T.SR, 2))); n += 1
+            if n % 50 == 0: print(f"{n} rendered, {time.time()-t0:.0f}s", flush=True)
 print(f"DONE {n} clips in {time.time()-t0:.0f}s", flush=True)

@@ -52,6 +52,8 @@
     close: '<path d="M12 12 l24 24 M36 12 l-24 24" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/>',
     mic: '<rect x="18" y="6" width="12" height="22" rx="6" fill="currentColor"/><path d="M12 22 q0 12 12 12 q12 0 12 -12 M24 34 v8 M17 42 h14" ' + P + '/>',
     drop: '<path d="M24 5 q13 16 13 25 a13 13 0 0 1 -26 0 q0 -9 13 -25 z" fill="currentColor"/>',
+    bubble: '<path d="M8 10 h32 a4 4 0 0 1 4 4 v16 a4 4 0 0 1 -4 4 h-17 l-9 8 v-8 h-6 a4 4 0 0 1 -4 -4 v-16 a4 4 0 0 1 4 -4 z" fill="currentColor"/><path d="M14 19 h20 M14 26 h13" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="3" stroke-linecap="round"/>',
+    game: '<circle cx="17" cy="29" r="12" ' + P + '/><circle cx="35" cy="15" r="8" ' + P + '/><circle cx="38" cy="36" r="5" ' + P + '/><path d="M11 25 q2 -5 7 -6" ' + P + '/>',
     ear: '<path d="M14 22 q0 -13 12 -13 q11 0 11 11 q0 6 -5 9 q-4 3 -4 7 q0 5 -5 5 q-4 0 -5 -4" ' + P + '/><path d="M21 22 q0 -6 5 -6 q5 0 5 5" ' + P + '/>'
   };
   function icon(name, cls) {

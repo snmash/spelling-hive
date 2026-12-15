@@ -37,10 +37,10 @@
   function newState() {
     return {
       v: 1, created: Date.now(), dayOffset: 0,
-      settings: { len: 8, bee: true, sounds: 'off', kb: 'auto' },
+      settings: { len: 8, bee: true, sounds: 'off', kb: 'auto', game: true },
       placed: false, cur: 0,
       words: {}, levels: {}, conf: {}, lessons: {}, sessions: [],
-      honey: 0, friends: 0, nSessions: 0, custom: [], flags: {}
+      honey: 0, friends: 0, nSessions: 0, tickets: 0, custom: [], flags: {}
     };
   }
 
@@ -235,6 +235,7 @@
 
   function endSession(D, S, summary) {
     S.nSessions = (S.nSessions || 0) + 1;
+    if (summary.n >= 3) S.tickets = Math.min(3, (S.tickets || 0) + 1);   // each finished session earns one bubble game
     S.sessions.push({ d: today(S), n: summary.n, clean: summary.clean, ms: summary.ms || 0 });
     if (S.sessions.length > 90) S.sessions.shift();
     return checkAdvance(D, S);
@@ -281,40 +282,43 @@
   function consTarget(S, li, mode) {
     if (S.settings.kb === 'full') return 21;
     var i = li >= 0 ? li : S.cur;
-    var n = i < 5 ? 5 : i < 9 ? 6 : i < 17 ? 7 : i < 24 ? 8 : 9;
-    return n + (mode === 'bee' ? 2 : 0);
+    var n = i < 5 ? 9 : i < 9 ? 10 : i < 17 ? 11 : i < 24 ? 12 : 13;
+    return Math.min(21, n + (mode === 'bee' ? 2 : 0));
   }
-  function unitsFor(D, w, mode) { return mode === 'bee' ? w.split('') : D.words[w].g.slice(); }
+  // Spelling is always letter by letter. The sound groups (sh, ai, ck) only shape the boxes in build mode.
+  function unitsFor(D, w, mode) { return w.split(''); }
+  function locate(D, w, pos) {
+    var g = D.words[w].g, k = 0;
+    for (var i = 0; i < g.length; i++) { if (pos < k + g[i].length) return { gi: i, off: pos - k, g: g[i] }; k += g[i].length; }
+    return null;
+  }
+  // Name the mix-up behind a wrong tap: inside a two-letter sound, "y for i" in rain is really "ay for ai".
+  function tapConf(D, w, pos, t) {
+    var loc = locate(D, w, pos), want = w[pos];
+    if (!loc || loc.g.length === 1) return [want, t];
+    var g = loc.g, cand = g.slice(0, loc.off) + t + g.slice(loc.off + 1), foils = FOILS[g] || [];
+    if (foils.indexOf(cand) >= 0) return [g, cand];
+    if (foils.indexOf(t) >= 0) return [g, t];
+    if (g.length === 2 && g[0] === g[1] && loc.off === 1) return [g, g[0]];
+    return [want, t];
+  }
 
   function tray(D, S, w, mode) {
-    var info = D.words[w], lv = info.l >= 0 ? D.levels[info.l] : null;
-    var units = unitsFor(D, w, mode), teams = {}, cons = {};
-    function put(u, foil) {
-      if (VOWELS.indexOf(u) >= 0) return;
-      if (u.length > 1) { if (mode !== 'bee') teams[u] = 1; }
-      else cons[u] = 1;
-    }
-    units.forEach(function (u) { put(u); });
-    units.forEach(function (u) { (FOILS[u] || []).forEach(function (f) { put(f, true); }); });
-    if (mode !== 'bee') {
-      info.g.forEach(function (g) { (FOILS[g] || []).forEach(function (f) { put(f, true); }); });
-      if (lv) lv.teams.forEach(function (t) { teams[t] = 1; });
-    }
+    var info = D.words[w], letters = w.split(''), cons = {};
+    function put(u) { if (u.length === 1 && VOWELS.indexOf(u) < 0) cons[u] = 1; }
+    letters.forEach(put);
+    letters.forEach(function (u) { (FOILS[u] || []).forEach(put); });
+    info.g.forEach(function (g) { (FOILS[g] || []).forEach(function (f) { f.split('').forEach(put); }); });
     // letters he has personally mixed up with these before
     Object.keys(S.conf).forEach(function (k) {
       var p = k.split('>');
-      if (p.length === 2 && units.indexOf(p[0]) >= 0 && S.conf[k] > 0) put(p[1], true);
+      if (p.length === 2 && S.conf[k] > 0 && (letters.indexOf(p[0]) >= 0 || info.g.indexOf(p[0]) >= 0)) p[1].split('').forEach(put);
     });
     var target = Math.max(consTarget(S, info.l, mode), Object.keys(cons).length);
     var pool = 'tnsrlmdpbcgfhkwvjyzxq'.split(''), seed = hash(w + ':' + (S.nSessions || 0));
     for (var i = pool.length - 1; i > 0; i--) { seed = (Math.imul(seed, 1103515245) + 12345) >>> 0; var j = seed % (i + 1); var tmp = pool[i]; pool[i] = pool[j]; pool[j] = tmp; }
     for (var p = 0; p < pool.length && Object.keys(cons).length < target; p++) cons[pool[p]] = 1;
-    var teamList = Object.keys(teams).sort();
-    if (teamList.length > 6) {  // keep the needed ones, trim extra foils
-      var needed = units.filter(function (u) { return u.length > 1; });
-      teamList = teamList.filter(function (t) { return needed.indexOf(t) >= 0; }).concat(teamList.filter(function (t) { return needed.indexOf(t) < 0; })).slice(0, 6).sort();
-    }
-    return { vowels: VOWELS.slice(), teams: teamList, cons: Object.keys(cons).sort() };
+    return { vowels: VOWELS.slice(), teams: [], cons: Object.keys(cons).sort() };
   }
 
   /* Compare a whole typed word with the target and name the mix-ups, sound by sound. */
@@ -337,7 +341,7 @@
     INTERVALS: INTERVALS, MASTER_BOX: MASTER_BOX, VOWELS: VOWELS, FOILS: FOILS, TRIGGERS: TRIGGERS,
     newState: newState, today: today, attachCustom: attachCustom, levelStats: levelStats, sleepyWords: sleepyWords, dueWords: dueWords,
     buildSession: buildSession, modeFor: modeFor, record: record, checkAdvance: checkAdvance, endSession: endSession,
-    pendingLesson: pendingLesson, lessonDone: lessonDone, applyPlacement: applyPlacement, tray: tray, unitsFor: unitsFor, diagnose: diagnose
+    pendingLesson: pendingLesson, lessonDone: lessonDone, applyPlacement: applyPlacement, tray: tray, unitsFor: unitsFor, locate: locate, tapConf: tapConf, diagnose: diagnose
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   root.Hive = root.Hive || {};

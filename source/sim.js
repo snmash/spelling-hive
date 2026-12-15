@@ -19,7 +19,7 @@ function run(name, skill, days, seed, startOpts) {
       const conf = ok ? [] : (D.words[it.w].g.includes('c') ? [['c', 'k']] : []);
       E.record(D, S, it.w, { clean: ok, kind: it.kind, conf, wrong: ok ? null : 'xx' }); clean += ok; played++;
       const t = E.tray(D, S, it.w, it.mode); const need = E.unitsFor(D, it.w, it.mode);
-      for (const u of need) if (!t.vowels.includes(u) && !t.teams.includes(u) && !t.cons.includes(u)) throw new Error('tray missing ' + u + ' for ' + it.w + ' ' + it.mode);
+      for (const u of need) if (!t.vowels.includes(u) && !t.cons.includes(u)) throw new Error('tray missing ' + u + ' for ' + it.w + ' ' + it.mode);
       if (!ok && it.kind !== 'retry' && it.kind !== 'stretch' && requeues < 3) { queue.splice(Math.min(queue.length, i + 3), 0, { w: it.w, kind: 'retry', mode: 'build' }); requeues++; }
     }
     const adv = E.endSession(D, S, { n: played, clean }); if (adv.levelUp) ups.push(d + ':' + D.levels[adv.to].id);

@@ -3,7 +3,7 @@
 A spelling game for an early reader. He hears a word, taps honeycomb letters to spell it, and fills the hive with honey. It works offline once installed and keeps his progress on the device.
 
 - 29 levels, from short-vowel words (cat, pig) to vowel teams and r-controlled vowels (rain, bird, cloud)
-- 736 words, each spoken at normal speed and slowly
+- 736 words, each spoken at normal speed, slowly, and in two short sentences
 - 16 short rule lessons from the queen bee (c or k, -ck, twin letters, magic e, ai/ay and so on)
 - No reading needed: every screen has a speaker button that repeats what to do
 
@@ -26,7 +26,9 @@ Why the icon matters: Safari can clear the saved data of ordinary web pages that
 
 - He taps the big yellow button. The first time, a short placement game (3 to 21 words) finds his level. It stops as soon as a group of three words gets hard.
 - After that, each tap on the yellow button is one session of 8 words (you can change this).
-- The speaker says the word again. The turtle says it slowly. The speaker with a question mark repeats the instructions.
+- The speaker says the word again. The turtle says it slowly. The speech bubble uses it in a sentence. The speaker with a question mark repeats the instructions.
+- He spells one letter at a time; letter pairs such as sh or ee appear as pairs only in the lessons.
+- Finishing a session earns one bubble game (pop the bubbles that match the queen bee's letter). It can be switched off in Settings.
 
 ## 4. The grown-ups' area
 
@@ -50,7 +52,7 @@ Progress lives only on the device. In **Settings**, tap **Show backup code**, th
 
 Each word clip was checked by a speech recogniser, but nobody has listened to all of them. Two easy ways to audit:
 
-- The files `audio/L01.mp3` to `audio/L29.mp3` are ordinary MP3s. Each plays every word of one level back to back (normal, then slow).
+- The files `audio/L01.mp3` to `audio/L29.mp3` are ordinary MP3s. Each plays every word of one level back to back (normal, then slow). `audio/X01.mp3` to `audio/X29.mp3` do the same for the sentences.
 - In the grown-ups' area, **Words** lists the few clips the automatic check was unsure about, with buttons to hear and re-record them.
 
 ## 6. Updating the game later

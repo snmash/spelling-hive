@@ -248,9 +248,9 @@ UI = {
  "place_done": "Great spelling! Now I know just where to start.",
  "tut_listen": "Listen to the word.",
  "tut_tap": "Now tap the letters to spell it. Start with the first sound.",
- "build_help": "Tap the letters to spell the word. Tap the speaker to hear it again. Tap the turtle to hear it slowly.",
+ "build_help": "Tap the letters to spell the word. Tap the speaker to hear it again. Tap the turtle to hear it slowly. Tap the speech bubble to hear it in a sentence.",
  "bee_intro": "Time to spell like a spelling bee! Spell the whole word, all by yourself. Then tap the green check.",
- "bee_help": "Spell the whole word. Then tap the green check. Tap the arrow to erase a letter.",
+ "bee_help": "Spell the whole word. Then tap the green check. Tap the arrow to erase a letter. Tap the speech bubble to hear the word in a sentence.",
  "sleepy": "A sleepy bee! Spell its word to wake it up.",
  "woke": "You woke up the bee!",
  "almost": "Almost! Let's build it together.",
@@ -270,6 +270,10 @@ UI = {
  "lesson_done": "Now you know the queen's secret!",
  "lesson_wrong": "Not quite. Try another one.",
  "tap_next": "Tap the arrow to keep going.",
+ "game_earned": "You earned a bubble game! Tap the bubbles to play.",
+ "game_intro": "Pop every bubble that matches the queen's letter!",
+ "game_next": "Here comes a new letter!",
+ "game_done": "You popped them all! What a bubble buster!",
 }
 
 # sound keys: phoneme string for the experimental computer-made letter sounds + example for the recording screen
@@ -309,7 +313,16 @@ def build():
     for st, probes in PLACEMENT:
         assert st in order
         for p in probes: assert p in words, p
-    return dict(levels=levels, words=words, lessons=LESSONS, ui=UI, sounds=[dict(k=k, ph=ph, ex=ex) for k, ph, ex in SOUNDS],
+    sentences = {}
+    for ln in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "sentences.txt"), encoding="utf-8"):
+        ln = ln.rstrip("\n")
+        if not ln: continue
+        w, a, b = ln.split("|")
+        assert w in words, w
+        for t in (a, b): assert re.search(r"(?<![a-z])" + w + r"(?![a-z])", t.lower()), (w, t)
+        sentences[w] = [a, b]
+    assert set(sentences) == set(words), set(words) ^ set(sentences)
+    return dict(levels=levels, words=words, lessons=LESSONS, ui=UI, sentences=sentences, sounds=[dict(k=k, ph=ph, ex=ex) for k, ph, ex in SOUNDS],
                 placement=[dict(level=order[st], words=p) for st, p in PLACEMENT])
 
 if __name__ == "__main__":

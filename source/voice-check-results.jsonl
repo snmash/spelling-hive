@@ -945,3 +945,1486 @@
 {"id": "w:enjoy", "score": 2, "asr": ["Enjoy!", "", ""], "ps": "ɪnʤˈY.", "gap": 240, "carrier": 0, "dur": 0.7, "slow": 1.12, "tried": 1}
 {"id": "w:cowboy", "score": 2, "asr": ["cowboy", "", ""], "ps": "kˈWbˌY.", "gap": 210, "carrier": 0, "dur": 0.69, "slow": 1.09, "tried": 1}
 {"id": "w:soy", "score": 2, "asr": ["Soy", "", ""], "ps": "sˈY.", "gap": 160, "carrier": 0, "dur": 0.51, "slow": 0.82, "tried": 1}
+{"id": "ui:build_help", "text": "Tap the letters to spell the word. Tap the speaker to hear it again. Tap the turtle to hear it slowly. Tap the speech bubble to hear it in a sentence.", "asr": "Tap the letters to spell the word. Tap the speaker to hear it again. Tap the turtle to hear it slowly. Tap the speech bubble to hear it in a sentence.", "ratio": 1.0, "ps": "tˈæp ðə lˈɛTəɹz tə spˈɛl ðə wˈɜɹd. tˈæp ðə spˈikəɹ tə hˈɪɹ ɪt əɡˈɛn. tˈæp ðə tˈɜɹTᵊl tə hˈɪɹ ɪt slˈOli. tˈæp ðə spˈiʧ bˈʌbᵊl tə hˈɪɹ ɪt ɪn ɐ sˈɛntᵊns.", "dur": 9.11}
+{"id": "ui:bee_help", "text": "Spell the whole word. Then tap the green check. Tap the arrow to erase a letter. Tap the speech bubble to hear the word in a sentence.", "asr": "Spell the whole word, then tap the green check. Tap the arrow to erase a letter. Tap the speech bubble to hear the word in a sentence.", "ratio": 1.0, "ps": "spˈɛl ðə hˈOl wˈɜɹd. ðˈɛn tˈæp ðə ɡɹˈin ʧˈɛk. tˈæp ði ˈɛɹO tʊ əɹˈAs ɐ lˈɛTəɹ. tˈæp ðə spˈiʧ bˈʌbᵊl tə hˈɪɹ ðə wˈɜɹd ɪn ɐ sˈɛntᵊns.", "dur": 8.39}
+{"id": "ui:game_earned", "text": "You earned a bubble game! Tap the bubbles to play.", "asr": "You earned a bubble game. Tap the bubbles to play.", "ratio": 1.0, "ps": "jˌu ˈɜɹnd ɐ bˈʌbᵊl ɡˈAm! tˈæp ðə bˈʌbᵊlz tə plˈA.", "dur": 2.9}
+{"id": "ui:game_intro", "text": "Pop every bubble that matches the queen's letter!", "asr": "Pop every bubble that matches the Queen's letter.", "ratio": 1.0, "ps": "pˈɑp ˈɛvəɹi bˈʌbᵊl ðæt mˈæʧᵻz ðə kwˈinz lˈɛTəɹ!", "dur": 2.69}
+{"id": "ui:game_next", "text": "Here comes a new letter!", "asr": "Here comes a new letter.", "ratio": 1.0, "ps": "hˈɪɹ kˈʌmz ɐ nˈu lˈɛTəɹ!", "dur": 1.25}
+{"id": "ui:game_done", "text": "You popped them all! What a bubble buster!", "asr": "You popped them all, what a bubble buster.", "ratio": 1.0, "ps": "jˌu pˈɑpt ðˌɛm ˈɔl! wˌʌt ɐ bˈʌbᵊl bˈʌstəɹ!", "dur": 2.24}
+{"id": "x:cat:1", "text": "The cat sat on my lap.", "asr": "The cat sat on my lap.", "ok": true, "dur": 1.33}
+{"id": "x:cat:2", "text": "My cat likes to nap.", "asr": "My cat likes to nap.", "ok": true, "dur": 1.27}
+{"id": "x:hat:1", "text": "Put a hat on your head.", "asr": "Put a hat on your head.", "ok": true, "dur": 1.22}
+{"id": "x:hat:2", "text": "My hat is big and red.", "asr": "My hat is big and red.", "ok": true, "dur": 1.47}
+{"id": "x:bat:1", "text": "A bat flies at night.", "asr": "A bat flies at night.", "ok": true, "dur": 1.32}
+{"id": "x:bat:2", "text": "Hit the ball with the bat.", "asr": "Hit the ball with the bat.", "ok": true, "dur": 1.3}
+{"id": "x:rat:1", "text": "A rat has a long tail.", "asr": "A rat has a long tail.", "ok": true, "dur": 1.34}
+{"id": "x:rat:2", "text": "The rat ran into a hole.", "asr": "The rat ran into a hole.", "ok": true, "dur": 1.41}
+{"id": "x:mat:1", "text": "Wipe your feet on the mat.", "asr": "Wipe your feet on the mat.", "ok": true, "dur": 1.36}
+{"id": "x:mat:2", "text": "The dog sleeps on a mat.", "asr": "The dog sleeps on a mat.", "ok": true, "dur": 1.42}
+{"id": "x:map:1", "text": "The map shows us the way.", "asr": "The map shows us the way.", "ok": true, "dur": 1.35}
+{"id": "x:map:2", "text": "We found the park on the map.", "asr": "We found the park on the map.", "ok": true, "dur": 1.46}
+{"id": "x:cap:1", "text": "He wore a red cap.", "asr": "He wore a red cap.", "ok": true, "dur": 1.18}
+{"id": "x:cap:2", "text": "Put the cap back on the pen.", "asr": "Put the cap back on the pen.", "ok": true, "dur": 1.45}
+{"id": "x:nap:1", "text": "The baby took a nap.", "asr": "The baby took a nap.", "ok": true, "dur": 1.16}
+{"id": "x:nap:2", "text": "I am sleepy and need a nap.", "asr": "I am sleepy and need a nap.", "ok": true, "dur": 1.43}
+{"id": "x:bag:1", "text": "Put the apples in the bag.", "asr": "Put the apples in the bag.", "ok": true, "dur": 1.34}
+{"id": "x:bag:2", "text": "My bag is full of books.", "asr": "My bag is full of books.", "ok": true, "dur": 1.45}
+{"id": "x:tag:1", "text": "We played tag at the park.", "asr": "We played tag at the park.", "ok": true, "dur": 1.44}
+{"id": "x:tag:2", "text": "The tag shows the price.", "asr": "The tag shows the price.", "ok": true, "dur": 1.41}
+{"id": "x:van:1", "text": "We rode in a big van.", "asr": "We rode in a big van.", "ok": true, "dur": 1.3}
+{"id": "x:van:2", "text": "The van is full of boxes.", "asr": "The van is full of boxes.", "ok": true, "dur": 1.52}
+{"id": "x:pan:1", "text": "Cook the egg in a pan.", "asr": "Cook the egg in a pan.", "ok": true, "dur": 1.3}
+{"id": "x:pan:2", "text": "The pan is very hot.", "asr": "The pan is very hot.", "ok": true, "dur": 1.35}
+{"id": "x:can:1", "text": "I can jump very high.", "asr": "I can jump very high.", "ok": true, "dur": 1.39}
+{"id": "x:can:2", "text": "Open the can of beans.", "asr": "Open the can of beans.", "ok": true, "dur": 1.32}
+{"id": "x:fan:1", "text": "The fan keeps us cool.", "asr": "The fan keeps us cool.", "ok": true, "dur": 1.35}
+{"id": "x:fan:2", "text": "Turn on the fan, please.", "asr": "Turn on the fan please.", "ok": true, "dur": 1.36}
+{"id": "x:jam:1", "text": "I like jam on my toast.", "asr": "I like jam on my toast.", "ok": true, "dur": 1.45}
+{"id": "x:jam:2", "text": "She put jam on the bread.", "asr": "She put jam on the bread.", "ok": true, "dur": 1.34}
+{"id": "x:ham:1", "text": "I ate ham for lunch.", "asr": "I ate ham for lunch.", "ok": true, "dur": 1.27}
+{"id": "x:ham:2", "text": "He likes ham and cheese.", "asr": "He likes ham and cheese.", "ok": true, "dur": 1.33}
+{"id": "x:dad:1", "text": "My dad gives me a ride.", "asr": "My dad gives me a ride.", "ok": true, "dur": 1.36}
+{"id": "x:dad:2", "text": "I hug my dad every day.", "asr": "I hug my dad every day.", "ok": true, "dur": 1.58}
+{"id": "x:sad:1", "text": "She was sad when it rained.", "asr": "She was sad when it rained.", "ok": true, "dur": 1.34}
+{"id": "x:sad:2", "text": "A hug helps when you feel sad.", "asr": "A hug helps when you feel sad.", "ok": true, "dur": 1.73}
+{"id": "x:mad:1", "text": "He got mad and stomped his feet.", "asr": "He got mad and stomped his feet.", "ok": true, "dur": 1.7}
+{"id": "x:mad:2", "text": "Please do not be mad at me.", "asr": "Please do not be mad at me.", "ok": true, "dur": 1.5}
+{"id": "x:pig:1", "text": "The pig rolls in the mud.", "asr": "The pig rolls in the mud.", "ok": true, "dur": 1.43}
+{"id": "x:pig:2", "text": "A pig says oink.", "asr": "A pig says oink.", "ok": true, "dur": 1.03}
+{"id": "x:big:1", "text": "An elephant is very big.", "asr": "An elephant is very big.", "ok": true, "dur": 1.57}
+{"id": "x:big:2", "text": "I have a big red ball.", "asr": "I have a big red ball.", "ok": true, "dur": 1.31}
+{"id": "x:dig:1", "text": "Dogs dig holes in the yard.", "asr": "Dogs dig holes in the yard.", "ok": true, "dur": 1.56}
+{"id": "x:dig:2", "text": "Let's dig in the sand.", "asr": "Let's dig in the sand.", "ok": true, "dur": 1.22}
+{"id": "x:wig:1", "text": "The clown wore a funny wig.", "asr": "The clown wore a funny wig.", "ok": true, "dur": 1.6}
+{"id": "x:wig:2", "text": "She put on a pink wig.", "asr": "She put on a pink wig.", "ok": true, "dur": 1.36}
+{"id": "x:pin:1", "text": "A pin is very sharp.", "asr": "A pin is very sharp.", "ok": true, "dur": 1.24}
+{"id": "x:pin:2", "text": "Hold the paper up with a pin.", "asr": "Hold the paper up with a pin.", "ok": true, "dur": 1.58}
+{"id": "x:bin:1", "text": "Put the toys in the bin.", "asr": "Put the toys in the bin.", "ok": true, "dur": 1.31}
+{"id": "x:bin:2", "text": "The trash goes in the bin.", "asr": "The trash goes in the bin.", "ok": true, "dur": 1.41}
+{"id": "x:fin:1", "text": "A shark has a fin.", "asr": "A shark has a fin.", "ok": true, "dur": 1.14}
+{"id": "x:fin:2", "text": "The fish moved its fin.", "asr": "The fish moved its fin.", "ok": true, "dur": 1.35}
+{"id": "x:win:1", "text": "I hope we win the game.", "asr": "I hope we win the game.", "ok": true, "dur": 1.23}
+{"id": "x:win:2", "text": "Did you win the race?", "asr": "Did you win the race?", "ok": true, "dur": 1.14}
+{"id": "x:lip:1", "text": "I bit my lip.", "asr": "I bit my lip.", "ok": true, "dur": 0.92}
+{"id": "x:lip:2", "text": "He has jam on his lip.", "asr": "He has jam on his lip.", "ok": true, "dur": 1.25}
+{"id": "x:zip:1", "text": "Zip up your coat.", "asr": "Zip up your coat.", "ok": true, "dur": 1.03}
+{"id": "x:zip:2", "text": "Can you zip my bag?", "asr": "Can you zip my bag?", "ok": true, "dur": 1.23}
+{"id": "x:tip:1", "text": "The tip of the pencil broke.", "asr": "The tip of the pencil broke.", "ok": true, "dur": 1.54}
+{"id": "x:tip:2", "text": "Stand on the tip of your toes.", "asr": "Stand on the tip of your toes.", "ok": true, "dur": 1.62}
+{"id": "x:dip:1", "text": "Dip the chip in the sauce.", "asr": "Dip the chip in the sauce.", "ok": true, "dur": 1.44}
+{"id": "x:dip:2", "text": "I dip my toes in the water.", "asr": "I dip my toes in the water.", "ok": true, "dur": 1.62}
+{"id": "x:hip:1", "text": "Put your hand on your hip.", "asr": "Put your hand on your hip.", "ok": true, "dur": 1.18}
+{"id": "x:hip:2", "text": "She bumped her hip on the table.", "asr": "She bumped her hip on the table.", "ok": true, "dur": 1.62}
+{"id": "x:sit:1", "text": "Please sit on the chair.", "asr": "Please sit on the chair.", "ok": true, "dur": 1.2}
+{"id": "x:sit:2", "text": "Let's sit on the rug.", "asr": "Let's sit on the rug.", "ok": true, "dur": 1.11}
+{"id": "x:hit:1", "text": "He hit the ball hard.", "asr": "He hit the ball hard.", "ok": true, "dur": 1.23}
+{"id": "x:hit:2", "text": "I hit the drum with a stick.", "asr": "I hit the drum with a stick.", "ok": true, "dur": 1.41}
+{"id": "x:lid:1", "text": "Put the lid on the pot.", "asr": "Put the lid on the pot.", "ok": true, "dur": 1.27}
+{"id": "x:lid:2", "text": "The jar has a tight lid.", "asr": "The jar has a tight lid.", "ok": true, "dur": 1.39}
+{"id": "x:bib:1", "text": "The baby wears a bib.", "asr": "The baby wears a bib.", "ok": true, "dur": 1.33}
+{"id": "x:bib:2", "text": "Her bib has food on it.", "asr": "Her bib has food on it.", "ok": true, "dur": 1.35}
+{"id": "x:rib:1", "text": "He poked me in the rib.", "asr": "He poked me in the ribs", "ok": false, "dur": 1.18}
+{"id": "x:rib:2", "text": "I ate a rib for dinner.", "asr": "I ate a rib for dinner.", "ok": true, "dur": 1.27}
+{"id": "x:six:1", "text": "I have six crayons.", "asr": "I have six crayons.", "ok": true, "dur": 1.3}
+{"id": "x:six:2", "text": "My sister is six years old.", "asr": "My sister is six years old.", "ok": true, "dur": 1.71}
+{"id": "x:mix:1", "text": "Mix the eggs and the milk.", "asr": "Mix the eggs and the milk.", "ok": true, "dur": 1.48}
+{"id": "x:mix:2", "text": "We mix red and blue paint.", "asr": "We mix red and blue paint.", "ok": true, "dur": 1.55}
+{"id": "x:fix:1", "text": "Dad can fix my bike.", "asr": "Dad can fix my bike.", "ok": true, "dur": 1.38}
+{"id": "x:fix:2", "text": "Let's fix the broken toy.", "asr": "Let's fix the broken toy.", "ok": true, "dur": 1.52}
+{"id": "x:him:1", "text": "I gave him a cookie.", "asr": "I gave him a cookie.", "ok": true, "dur": 1.2}
+{"id": "x:him:2", "text": "We waved at him.", "asr": "We waved at him.", "ok": true, "dur": 1.02}
+{"id": "x:dog:1", "text": "The dog wags its tail.", "asr": "The dog wags its tail.", "ok": true, "dur": 1.37}
+{"id": "x:dog:2", "text": "My dog loves to play fetch.", "asr": "My dog loves to play fetch.", "ok": true, "dur": 1.67}
+{"id": "x:log:1", "text": "The frog sat on a log.", "asr": "The frog sat on a log.", "ok": true, "dur": 1.4}
+{"id": "x:log:2", "text": "We put a log on the fire.", "asr": "We put a log on the fire.", "ok": true, "dur": 1.39}
+{"id": "x:fog:1", "text": "I can not see in the fog.", "asr": "I cannot see in the fog.", "ok": true, "dur": 1.44}
+{"id": "x:fog:2", "text": "The fog hid the hills.", "asr": "The fog hid the hills.", "ok": true, "dur": 1.23}
+{"id": "x:jog:1", "text": "We jog around the park.", "asr": "We jog around the park.", "ok": true, "dur": 1.43}
+{"id": "x:jog:2", "text": "Mom likes to jog in the morning.", "asr": "Mom likes to jog in the morning.", "ok": true, "dur": 1.72}
+{"id": "x:hog:1", "text": "A hog is a big pig.", "asr": "A hog is a big pig.", "ok": true, "dur": 1.36}
+{"id": "x:hog:2", "text": "The hog ate all the corn.", "asr": "The hog ate all the corn.", "ok": true, "dur": 1.4}
+{"id": "x:hot:1", "text": "The soup is too hot.", "asr": "The soup is too hot.", "ok": true, "dur": 1.22}
+{"id": "x:hot:2", "text": "It is hot in the sun.", "asr": "It is hot in the sun.", "ok": true, "dur": 1.19}
+{"id": "x:pot:1", "text": "The soup is in the pot.", "asr": "The soup is in the pot.", "ok": true, "dur": 1.25}
+{"id": "x:pot:2", "text": "Put the plant in a pot.", "asr": "Put the plant in a pot.", "ok": true, "dur": 1.33}
+{"id": "x:dot:1", "text": "Draw a dot on the paper.", "asr": "Draw a dot on the paper.", "ok": true, "dur": 1.41}
+{"id": "x:dot:2", "text": "The ladybug has a black dot.", "asr": "The ladybug has a black dot.", "ok": true, "dur": 1.81}
+{"id": "x:got:1", "text": "I got a new book.", "asr": "I got a new book.", "ok": true, "dur": 1.06}
+{"id": "x:got:2", "text": "She got wet in the rain.", "asr": "She got wet in the rain.", "ok": true, "dur": 1.3}
+{"id": "x:not:1", "text": "I am not tired yet.", "asr": "I am not tired yet.", "ok": true, "dur": 1.28}
+{"id": "x:not:2", "text": "Do not touch the stove.", "asr": "Do not touch the stove.", "ok": true, "dur": 1.29}
+{"id": "x:lot:1", "text": "I have a lot of toys.", "asr": "I have a lot of toys.", "ok": true, "dur": 1.25}
+{"id": "x:lot:2", "text": "We ate a lot of grapes.", "asr": "We ate a lot of grapes.", "ok": true, "dur": 1.27}
+{"id": "x:box:1", "text": "The toy came in a box.", "asr": "The toy came in a box.", "ok": true, "dur": 1.42}
+{"id": "x:box:2", "text": "Put the blocks in the box.", "asr": "Put the blocks in the box.", "ok": true, "dur": 1.38}
+{"id": "x:fox:1", "text": "The fox has a bushy tail.", "asr": "The fox has a bushy tail.", "ok": true, "dur": 1.53}
+{"id": "x:fox:2", "text": "A red fox ran by.", "asr": "A red fox ran by.", "ok": true, "dur": 1.38}
+{"id": "x:mop:1", "text": "Clean the floor with a mop.", "asr": "Clean the floor with a mop.", "ok": true, "dur": 1.34}
+{"id": "x:mop:2", "text": "The mop is wet.", "asr": "The mop is wet.", "ok": true, "dur": 1.0}
+{"id": "x:top:1", "text": "The bird sat on top of the tree.", "asr": "The birds sat on top of the tree.", "ok": true, "dur": 1.71}
+{"id": "x:top:2", "text": "Put the lid on top.", "asr": "Put the lid on top.", "ok": true, "dur": 1.15}
+{"id": "x:hop:1", "text": "A bunny can hop.", "asr": "A bunny can hop.", "ok": true, "dur": 1.11}
+{"id": "x:hop:2", "text": "Can you hop on one foot?", "asr": "Can you hop on one foot?", "ok": true, "dur": 1.41}
+{"id": "x:pop:1", "text": "The balloon went pop.", "asr": "The balloon went pop.", "ok": true, "dur": 1.14}
+{"id": "x:pop:2", "text": "Pop the bubbles with your finger.", "asr": "Pop the bubbles with your finger.", "ok": true, "dur": 1.64}
+{"id": "x:mom:1", "text": "My mom gives the best hugs.", "asr": "My mom gives the best hugs.", "ok": true, "dur": 1.66}
+{"id": "x:mom:2", "text": "I helped my mom cook.", "asr": "I helped my mom cook.", "ok": true, "dur": 1.28}
+{"id": "x:job:1", "text": "You did a good job.", "asr": "You did a good job.", "ok": true, "dur": 1.15}
+{"id": "x:job:2", "text": "Her job is to help animals.", "asr": "Her job is to help animals.", "ok": true, "dur": 1.84}
+{"id": "x:rod:1", "text": "He fishes with a rod.", "asr": "He fishes with a rod.", "ok": true, "dur": 1.31}
+{"id": "x:rod:2", "text": "The curtain hangs on a rod.", "asr": "The curtain hangs on a rod.", "ok": true, "dur": 1.47}
+{"id": "x:nod:1", "text": "Nod your head for yes.", "asr": "Nod your head for yes.", "ok": true, "dur": 1.27}
+{"id": "x:nod:2", "text": "I saw him nod at me.", "asr": "I saw him nod at me.", "ok": true, "dur": 1.2}
+{"id": "x:sun:1", "text": "The sun is bright today.", "asr": "The sun is bright today.", "ok": true, "dur": 1.25}
+{"id": "x:sun:2", "text": "The sun comes up in the morning.", "asr": "The sun comes up in the morning.", "ok": true, "dur": 1.58}
+{"id": "x:run:1", "text": "I can run very fast.", "asr": "I can run very fast.", "ok": true, "dur": 1.5}
+{"id": "x:run:2", "text": "Let's run to the swings.", "asr": "Let's run to the swings.", "ok": true, "dur": 1.3}
+{"id": "x:fun:1", "text": "The party was so much fun.", "asr": "The party was so much fun.", "ok": true, "dur": 1.49}
+{"id": "x:fun:2", "text": "It is fun to play outside.", "asr": "It is fun to play outside.", "ok": true, "dur": 1.52}
+{"id": "x:bun:1", "text": "I ate a burger on a bun.", "asr": "I ate a burger on a bun.", "ok": true, "dur": 1.38}
+{"id": "x:bun:2", "text": "The bun is soft and warm.", "asr": "The bun is soft and warm.", "ok": true, "dur": 1.5}
+{"id": "x:bus:1", "text": "We ride the bus to school.", "asr": "We ride the bus to school.", "ok": true, "dur": 1.34}
+{"id": "x:bus:2", "text": "The yellow bus is here.", "asr": "The yellow bus is here.", "ok": true, "dur": 1.31}
+{"id": "x:cup:1", "text": "I drink milk from a cup.", "asr": "I drink milk from a cup.", "ok": true, "dur": 1.39}
+{"id": "x:cup:2", "text": "My cup is empty.", "asr": "My cup is empty.", "ok": true, "dur": 1.2}
+{"id": "x:pup:1", "text": "The pup wagged its tail.", "asr": "The pup wagged its tail.", "ok": true, "dur": 1.27}
+{"id": "x:pup:2", "text": "A pup is a baby dog.", "asr": "A pup is a baby dog.", "ok": true, "dur": 1.42}
+{"id": "x:bug:1", "text": "A bug crawled on the leaf.", "asr": "A bug crawled on the leaf.", "ok": true, "dur": 1.44}
+{"id": "x:bug:2", "text": "I found a green bug.", "asr": "I found a green bug.", "ok": true, "dur": 1.23}
+{"id": "x:rug:1", "text": "The cat sleeps on the rug.", "asr": "The cat sleeps on the rug.", "ok": true, "dur": 1.34}
+{"id": "x:rug:2", "text": "We sat on the soft rug.", "asr": "We sat on the soft rug.", "ok": true, "dur": 1.43}
+{"id": "x:mug:1", "text": "Dad drinks coffee from a mug.", "asr": "Dad drinks coffee from a mug.", "ok": true, "dur": 1.59}
+{"id": "x:mug:2", "text": "My mug has a bear on it.", "asr": "My mug has a bear on it.", "ok": true, "dur": 1.46}
+{"id": "x:hug:1", "text": "Give me a big hug.", "asr": "Give me a big hug.", "ok": true, "dur": 1.08}
+{"id": "x:hug:2", "text": "I hug my teddy bear.", "asr": "I hug my teddy bear.", "ok": true, "dur": 1.25}
+{"id": "x:jug:1", "text": "Pour water from the jug.", "asr": "Pour water from the jug.", "ok": true, "dur": 1.3}
+{"id": "x:jug:2", "text": "The jug is full of juice.", "asr": "The jug is full of juice.", "ok": true, "dur": 1.41}
+{"id": "x:dug:1", "text": "The dog dug a hole.", "asr": "The dog dug a hole.", "ok": true, "dur": 1.11}
+{"id": "x:dug:2", "text": "We dug in the sand.", "asr": "We dug in the sand.", "ok": true, "dur": 1.2}
+{"id": "x:tub:1", "text": "I take a bath in the tub.", "asr": "I take a bath in the tub.", "ok": true, "dur": 1.36}
+{"id": "x:tub:2", "text": "The tub is full of bubbles.", "asr": "The tub is full of bubbles.", "ok": true, "dur": 1.48}
+{"id": "x:sub:1", "text": "A sub goes under the sea.", "asr": "A sub goes under the sea.", "ok": true, "dur": 1.43}
+{"id": "x:sub:2", "text": "The sub went deep down.", "asr": "The sub went deep down.", "ok": true, "dur": 1.29}
+{"id": "x:rub:1", "text": "Rub your hands to get warm.", "asr": "Rub your hands to get warm.", "ok": true, "dur": 1.52}
+{"id": "x:rub:2", "text": "I rub the dog's belly.", "asr": "I rub the dog's belly.", "ok": true, "dur": 1.39}
+{"id": "x:nut:1", "text": "The squirrel ate a nut.", "asr": "The squirrel ate a nut.", "ok": true, "dur": 1.2}
+{"id": "x:nut:2", "text": "A nut has a hard shell.", "asr": "A nut has a hard shell.", "ok": true, "dur": 1.37}
+{"id": "x:hut:1", "text": "They sleep in a little hut.", "asr": "They sleep in a little hut.", "ok": true, "dur": 1.43}
+{"id": "x:hut:2", "text": "The hut is made of sticks.", "asr": "The hut is made of sticks.", "ok": true, "dur": 1.52}
+{"id": "x:mud:1", "text": "The pig sat in the mud.", "asr": "The pig sat in the mud.", "ok": true, "dur": 1.25}
+{"id": "x:mud:2", "text": "My boots are full of mud.", "asr": "My boots are full of mud.", "ok": true, "dur": 1.4}
+{"id": "x:bud:1", "text": "The flower bud will open soon.", "asr": "The flower bud will open soon.", "ok": true, "dur": 1.67}
+{"id": "x:bud:2", "text": "I see a bud on the plant.", "asr": "I see a bud on the plant.", "ok": true, "dur": 1.42}
+{"id": "x:gum:1", "text": "Do not swallow your gum.", "asr": "Do not swallow your gum.", "ok": true, "dur": 1.25}
+{"id": "x:gum:2", "text": "I blew a bubble with my gum.", "asr": "I blew a bubble with my gum.", "ok": true, "dur": 1.52}
+{"id": "x:hum:1", "text": "I hum a happy song.", "asr": "I hum a happy song.", "ok": true, "dur": 1.24}
+{"id": "x:hum:2", "text": "Bees hum as they fly.", "asr": "Bees hum as they fly.", "ok": true, "dur": 1.26}
+{"id": "x:up:1", "text": "The balloon went up in the sky.", "asr": "The balloon went up in the sky.", "ok": true, "dur": 1.51}
+{"id": "x:up:2", "text": "Stand up, please.", "asr": "Stand up, please.", "ok": true, "dur": 1.12}
+{"id": "x:bed:1", "text": "I sleep in my bed.", "asr": "I sleep in my bed.", "ok": true, "dur": 1.14}
+{"id": "x:bed:2", "text": "Time to go to bed.", "asr": "Time to go to bed.", "ok": true, "dur": 1.16}
+{"id": "x:red:1", "text": "The apple is red.", "asr": "The apple is red.", "ok": true, "dur": 1.06}
+{"id": "x:red:2", "text": "I have a red truck.", "asr": "I have a red truck.", "ok": true, "dur": 1.18}
+{"id": "x:fed:1", "text": "I fed the fish.", "asr": "I fed the fish.", "ok": true, "dur": 1.01}
+{"id": "x:fed:2", "text": "She fed the baby.", "asr": "She fed the baby.", "ok": true, "dur": 1.11}
+{"id": "x:hen:1", "text": "The hen laid an egg.", "asr": "The hen laid an egg.", "ok": true, "dur": 1.13}
+{"id": "x:hen:2", "text": "A hen says cluck.", "asr": "A hen says cluck.", "ok": true, "dur": 1.07}
+{"id": "x:pen:1", "text": "I write with a pen.", "asr": "I write with a pen.", "ok": true, "dur": 1.07}
+{"id": "x:pen:2", "text": "The pen has blue ink.", "asr": "The pen has blue ink.", "ok": true, "dur": 1.27}
+{"id": "x:ten:1", "text": "I have ten fingers.", "asr": "I have ten fingers.", "ok": true, "dur": 1.23}
+{"id": "x:ten:2", "text": "Count to ten with me.", "asr": "count to 10 with me", "ok": false, "dur": 1.19}
+{"id": "x:men:1", "text": "Two men fixed the road.", "asr": "Two men fix the road.", "ok": true, "dur": 1.34}
+{"id": "x:men:2", "text": "The men carried a big box.", "asr": "The men carried a big box.", "ok": true, "dur": 1.55}
+{"id": "x:den:1", "text": "The fox sleeps in its den.", "asr": "The fox sleeps in its den.", "ok": true, "dur": 1.46}
+{"id": "x:den:2", "text": "A bear sleeps in a den.", "asr": "A bear sleeps in a den.", "ok": true, "dur": 1.34}
+{"id": "x:net:1", "text": "I caught a fish in the net.", "asr": "I caught a fish in the net.", "ok": true, "dur": 1.31}
+{"id": "x:net:2", "text": "The ball went into the net.", "asr": "The ball went into the net.", "ok": true, "dur": 1.38}
+{"id": "x:wet:1", "text": "My socks got wet.", "asr": "My socks got wet.", "ok": true, "dur": 1.25}
+{"id": "x:wet:2", "text": "The dog is wet from the rain.", "asr": "The dog is wet from the rain.", "ok": true, "dur": 1.63}
+{"id": "x:jet:1", "text": "The jet flew very fast.", "asr": "The jet flew very fast.", "ok": true, "dur": 1.49}
+{"id": "x:jet:2", "text": "A jet is a fast plane.", "asr": "A jet is a fast plane.", "ok": true, "dur": 1.48}
+{"id": "x:pet:1", "text": "My pet is a hamster.", "asr": "My pet is a hamster.", "ok": true, "dur": 1.28}
+{"id": "x:pet:2", "text": "Can I pet your dog?", "asr": "Can I pet your dog?", "ok": true, "dur": 1.11}
+{"id": "x:vet:1", "text": "The vet helps sick animals.", "asr": "The vet helps sick animals.", "ok": true, "dur": 1.52}
+{"id": "x:vet:2", "text": "We took the cat to the vet.", "asr": "We took the cat to the vet.", "ok": true, "dur": 1.48}
+{"id": "x:get:1", "text": "I will get my shoes.", "asr": "I will get my shoes.", "ok": true, "dur": 1.11}
+{"id": "x:get:2", "text": "Can you get the ball?", "asr": "Can you get the ball?", "ok": true, "dur": 1.01}
+{"id": "x:let:1", "text": "Please let me help.", "asr": "Please let me help.", "ok": true, "dur": 1.08}
+{"id": "x:let:2", "text": "Mom let me stay up late.", "asr": "Mom let me stay up late.", "ok": true, "dur": 1.42}
+{"id": "x:set:1", "text": "Please set the table.", "asr": "Please set the table.", "ok": true, "dur": 1.16}
+{"id": "x:set:2", "text": "I have a set of blocks.", "asr": "I have a set of blocks.", "ok": true, "dur": 1.32}
+{"id": "x:met:1", "text": "I met a new friend today.", "asr": "I met a new friend today.", "ok": true, "dur": 1.32}
+{"id": "x:met:2", "text": "We met at the park.", "asr": "We met at the park.", "ok": true, "dur": 1.16}
+{"id": "x:leg:1", "text": "I hurt my leg.", "asr": "I hurt my leg.", "ok": true, "dur": 0.99}
+{"id": "x:leg:2", "text": "The table has a broken leg.", "asr": "The table has a broken leg.", "ok": true, "dur": 1.69}
+{"id": "x:beg:1", "text": "Dogs beg for treats.", "asr": "Dogs beg for treats.", "ok": true, "dur": 1.35}
+{"id": "x:beg:2", "text": "I beg you to stay.", "asr": "I beg you to stay.", "ok": true, "dur": 1.1}
+{"id": "x:peg:1", "text": "Hang your coat on the peg.", "asr": "Hang your coat on the peg.", "ok": true, "dur": 1.28}
+{"id": "x:peg:2", "text": "The peg fits in the hole.", "asr": "The peg fits in the hole.", "ok": true, "dur": 1.31}
+{"id": "x:web:1", "text": "The spider made a web.", "asr": "The spider made a web.", "ok": true, "dur": 1.24}
+{"id": "x:web:2", "text": "A fly got stuck in the web.", "asr": "A fly got stuck in the web.", "ok": true, "dur": 1.54}
+{"id": "x:yes:1", "text": "I said yes to the cake.", "asr": "I said yes to the cake.", "ok": true, "dur": 1.29}
+{"id": "x:yes:2", "text": "Yes, I can help you.", "asr": "Yes, I can help you.", "ok": true, "dur": 1.24}
+{"id": "x:hem:1", "text": "The hem of my dress ripped.", "asr": "The hem of my dress ripped.", "ok": true, "dur": 1.49}
+{"id": "x:hem:2", "text": "Mom fixed the hem of my pants.", "asr": "Mom fixed the hem of my pants.", "ok": true, "dur": 1.79}
+{"id": "x:yet:1", "text": "I am not done yet.", "asr": "I am not done yet.", "ok": true, "dur": 1.17}
+{"id": "x:yet:2", "text": "Is it time yet?", "asr": "Is it time yet?", "ok": true, "dur": 0.97}
+{"id": "x:bit:1", "text": "I bit into the apple.", "asr": "I bit into the apple.", "ok": true, "dur": 1.33}
+{"id": "x:bit:2", "text": "I am a little bit tired.", "asr": "I am a little bit tired.", "ok": true, "dur": 1.41}
+{"id": "x:but:1", "text": "I am small but strong.", "asr": "I am small but strong.", "ok": true, "dur": 1.31}
+{"id": "x:but:2", "text": "I like peas but not beans.", "asr": "I like peas but not beans.", "ok": true, "dur": 1.58}
+{"id": "x:bet:1", "text": "I bet you can do it.", "asr": "I bet you can do it.", "ok": true, "dur": 1.32}
+{"id": "x:bet:2", "text": "I bet it will rain today.", "asr": "I bet it will rain today.", "ok": true, "dur": 1.35}
+{"id": "x:bad:1", "text": "The milk went bad.", "asr": "The milk went bad.", "ok": true, "dur": 1.08}
+{"id": "x:bad:2", "text": "I had a bad dream.", "asr": "I had a bad dream.", "ok": true, "dur": 1.14}
+{"id": "x:bid:1", "text": "We bid them goodbye at the door.", "asr": "We bid them goodbye at the door.", "ok": true, "dur": 1.67}
+{"id": "x:bid:2", "text": "I bid you good night.", "asr": "I bid you good night.", "ok": true, "dur": 1.27}
+{"id": "x:pat:1", "text": "Pat the dog gently.", "asr": "Pat the dog gently.", "ok": true, "dur": 1.19}
+{"id": "x:pat:2", "text": "Give yourself a pat on the back.", "asr": "Give yourself a pat on the back.", "ok": true, "dur": 1.61}
+{"id": "x:pit:1", "text": "A peach has a pit inside.", "asr": "A peach has a pit inside.", "ok": true, "dur": 1.52}
+{"id": "x:pit:2", "text": "The ball fell in the pit.", "asr": "The ball fell in the pit.", "ok": true, "dur": 1.3}
+{"id": "x:tap:1", "text": "Tap the drum with your hand.", "asr": "Tap the drum with your hand.", "ok": true, "dur": 1.46}
+{"id": "x:tap:2", "text": "Water comes out of the tap.", "asr": "Water comes out of the tap.", "ok": true, "dur": 1.49}
+{"id": "x:tan:1", "text": "The puppy is tan and white.", "asr": "The puppy is tan and white.", "ok": true, "dur": 1.5}
+{"id": "x:tan:2", "text": "He wore tan pants.", "asr": "He wore tan pants.", "ok": true, "dur": 1.25}
+{"id": "x:tin:1", "text": "The cookies are in a tin.", "asr": "The cookies are in a tin.", "ok": true, "dur": 1.36}
+{"id": "x:tin:2", "text": "The can is made of tin.", "asr": "The can is made of tin.", "ok": true, "dur": 1.4}
+{"id": "x:rag:1", "text": "Wipe the table with a rag.", "asr": "Wipe the table with a rag.", "ok": true, "dur": 1.47}
+{"id": "x:rag:2", "text": "The rag is wet and dirty.", "asr": "The rag is wet and dirty.", "ok": true, "dur": 1.63}
+{"id": "x:rig:1", "text": "The big rig drove down the road.", "asr": "The big rig drove down the road.", "ok": true, "dur": 1.77}
+{"id": "x:rig:2", "text": "A rig is a very big truck.", "asr": "A rig is a very big truck.", "ok": true, "dur": 1.7}
+{"id": "x:lap:1", "text": "The kitten sat on my lap.", "asr": "The kitten sat on my lap.", "ok": true, "dur": 1.41}
+{"id": "x:lap:2", "text": "I ran one lap around the track.", "asr": "I ran one lap around the track.", "ok": true, "dur": 1.89}
+{"id": "x:sip:1", "text": "Take a sip of water.", "asr": "Take a sip of water.", "ok": true, "dur": 1.17}
+{"id": "x:sip:2", "text": "I sip my juice slowly.", "asr": "I sip my juice slowly.", "ok": true, "dur": 1.29}
+{"id": "x:sap:1", "text": "Sap is sticky and comes from trees.", "asr": "Sap is sticky and comes from trees.", "ok": true, "dur": 2.13}
+{"id": "x:sap:2", "text": "The tree sap got on my hands.", "asr": "The tree sap got on my hands.", "ok": true, "dur": 1.65}
+{"id": "x:dim:1", "text": "The light is dim at night.", "asr": "The light is dim at night.", "ok": true, "dur": 1.43}
+{"id": "x:dim:2", "text": "It is too dim to see the page.", "asr": "It is too dim to see the page.", "ok": true, "dur": 1.77}
+{"id": "x:dam:1", "text": "Beavers build a dam.", "asr": "Beavers build a dam.", "ok": true, "dur": 1.28}
+{"id": "x:dam:2", "text": "The dam holds back the water.", "asr": "The dam holds back the water.", "ok": true, "dur": 1.66}
+{"id": "x:hid:1", "text": "I hid under the bed.", "asr": "I hid under the bed.", "ok": true, "dur": 1.2}
+{"id": "x:hid:2", "text": "The cat hid in a box.", "asr": "The cat hid in a box.", "ok": true, "dur": 1.32}
+{"id": "x:had:1", "text": "I had eggs for breakfast.", "asr": "I had eggs for breakfast.", "ok": true, "dur": 1.44}
+{"id": "x:had:2", "text": "We had fun at the zoo.", "asr": "We had fun at the zoo.", "ok": true, "dur": 1.15}
+{"id": "x:wag:1", "text": "Dogs wag their tails.", "asr": "Dogs wag their tails.", "ok": true, "dur": 1.43}
+{"id": "x:wag:2", "text": "Watch the puppy wag its tail.", "asr": "Watch the puppy wag its tail.", "ok": true, "dur": 1.63}
+{"id": "x:fat:1", "text": "The cat is fat and fluffy.", "asr": "The cat is fat and fluffy.", "ok": true, "dur": 1.55}
+{"id": "x:fat:2", "text": "That is a big fat pumpkin.", "asr": "That is a big fat pumpkin.", "ok": true, "dur": 1.49}
+{"id": "x:fit:1", "text": "These shoes do not fit.", "asr": "These shoes do not fit.", "ok": true, "dur": 1.42}
+{"id": "x:fit:2", "text": "The toy can fit in my hand.", "asr": "The toy can fit in my hand.", "ok": true, "dur": 1.59}
+{"id": "x:sat:1", "text": "I sat on the chair.", "asr": "I sat on the chair.", "ok": true, "dur": 1.1}
+{"id": "x:sat:2", "text": "The bird sat on the fence.", "asr": "The bird sat on the fence.", "ok": true, "dur": 1.4}
+{"id": "x:gap:1", "text": "I have a gap in my teeth.", "asr": "I have a gap in my teeth.", "ok": true, "dur": 1.42}
+{"id": "x:gap:2", "text": "The dog ran through a gap in the fence.", "asr": "The dog ran through a gap in the fence.", "ok": true, "dur": 2.01}
+{"id": "x:kid:1", "text": "The kid rode a bike.", "asr": "The kid rode a bike.", "ok": true, "dur": 1.21}
+{"id": "x:kid:2", "text": "A baby goat is called a kid.", "asr": "A baby goat is called a kid.", "ok": true, "dur": 1.66}
+{"id": "x:kit:1", "text": "We built a robot from a kit.", "asr": "We built a robot from a kit.", "ok": true, "dur": 1.58}
+{"id": "x:kit:2", "text": "The first aid kit has bandages.", "asr": "The first aid kit has bandages.", "ok": true, "dur": 1.93}
+{"id": "x:keg:1", "text": "A keg is a small barrel.", "asr": "A keg is a small barrel.", "ok": true, "dur": 1.45}
+{"id": "x:keg:2", "text": "The keg was full of juice.", "asr": "The keg was full of juice.", "ok": true, "dur": 1.35}
+{"id": "x:kin:1", "text": "Your family is your kin.", "asr": "Your family is your kin.", "ok": true, "dur": 1.44}
+{"id": "x:kin:2", "text": "All my kin came to the party.", "asr": "All my kin came to the party.", "ok": true, "dur": 1.62}
+{"id": "x:cub:1", "text": "The bear cub followed its mom.", "asr": "The bear cub followed its mom.", "ok": true, "dur": 1.62}
+{"id": "x:cub:2", "text": "A baby lion is a cub.", "asr": "A baby lion is a cub.", "ok": true, "dur": 1.42}
+{"id": "x:cod:1", "text": "A cod is a kind of fish.", "asr": "A cod is a kind of fish.", "ok": true, "dur": 1.53}
+{"id": "x:cod:2", "text": "We ate cod for dinner.", "asr": "We ate cod for dinner.", "ok": true, "dur": 1.25}
+{"id": "x:cop:1", "text": "The cop helped us cross the street.", "asr": "The cop helped us cross the street.", "ok": true, "dur": 1.74}
+{"id": "x:cop:2", "text": "A cop drives a police car.", "asr": "A cop drives a police car.", "ok": true, "dur": 1.64}
+{"id": "x:cot:1", "text": "I slept on a cot at camp.", "asr": "I slept on a cot at camp.", "ok": true, "dur": 1.46}
+{"id": "x:cot:2", "text": "The cot is a small bed.", "asr": "The cot is a small bed.", "ok": true, "dur": 1.44}
+{"id": "x:cob:1", "text": "I ate corn on the cob.", "asr": "I ate corn on the cob.", "ok": true, "dur": 1.32}
+{"id": "x:cob:2", "text": "The corn cob was yellow.", "asr": "The corn cob was yellow.", "ok": true, "dur": 1.41}
+{"id": "x:cab:1", "text": "We took a cab to the airport.", "asr": "We took a cab to the airport.", "ok": true, "dur": 1.58}
+{"id": "x:cab:2", "text": "The yellow cab stopped for us.", "asr": "The yellow cab stopped for us.", "ok": true, "dur": 1.63}
+{"id": "x:cut:1", "text": "Cut the paper with scissors.", "asr": "Cut the paper with scissors.", "ok": true, "dur": 1.5}
+{"id": "x:cut:2", "text": "I got a cut on my knee.", "asr": "I got a cut on my knee.", "ok": true, "dur": 1.29}
+{"id": "x:cog:1", "text": "A cog is a wheel with teeth.", "asr": "A cog is a wheel with teeth.", "ok": true, "dur": 1.54}
+{"id": "x:cog:2", "text": "The clock has a cog inside.", "asr": "The clock has a cog inside.", "ok": true, "dur": 1.54}
+{"id": "x:duck:1", "text": "The duck swims in the pond.", "asr": "The duck swims in the pond.", "ok": true, "dur": 1.44}
+{"id": "x:duck:2", "text": "A duck says quack.", "asr": "A duck says quack.", "ok": true, "dur": 1.14}
+{"id": "x:luck:1", "text": "Good luck in your game!", "asr": "Good luck in your game.", "ok": true, "dur": 1.16}
+{"id": "x:luck:2", "text": "I had good luck today.", "asr": "I had good luck today.", "ok": true, "dur": 1.27}
+{"id": "x:tuck:1", "text": "Tuck in your shirt.", "asr": "Tuck in your shirt.", "ok": true, "dur": 0.96}
+{"id": "x:tuck:2", "text": "Mom will tuck me into bed.", "asr": "Mom will tuck me into bed.", "ok": true, "dur": 1.55}
+{"id": "x:puck:1", "text": "He hit the puck with his stick.", "asr": "He hit the puck with his stick.", "ok": true, "dur": 1.31}
+{"id": "x:puck:2", "text": "The hockey puck slid on the ice.", "asr": "The hockey puck slid on the ice.", "ok": true, "dur": 1.72}
+{"id": "x:sock:1", "text": "I lost one sock.", "asr": "I lost one sock.", "ok": true, "dur": 1.14}
+{"id": "x:sock:2", "text": "My sock has a hole.", "asr": "My sock has a hole.", "ok": true, "dur": 1.15}
+{"id": "x:rock:1", "text": "I found a smooth rock.", "asr": "I found a smooth rock.", "ok": true, "dur": 1.32}
+{"id": "x:rock:2", "text": "The lizard sat on a rock.", "asr": "The lizard sat on a rock.", "ok": true, "dur": 1.39}
+{"id": "x:lock:1", "text": "Lock the door, please.", "asr": "Lock the door please.", "ok": true, "dur": 1.23}
+{"id": "x:lock:2", "text": "The key opens the lock.", "asr": "The key opens the lock.", "ok": true, "dur": 1.35}
+{"id": "x:dock:1", "text": "The boat is at the dock.", "asr": "The boat is at the dock.", "ok": true, "dur": 1.25}
+{"id": "x:dock:2", "text": "We fished from the dock.", "asr": "We fished from the dock.", "ok": true, "dur": 1.22}
+{"id": "x:back:1", "text": "I carry a bag on my back.", "asr": "I carry a bag on my back.", "ok": true, "dur": 1.51}
+{"id": "x:back:2", "text": "Come back soon!", "asr": "Come back soon.", "ok": true, "dur": 0.96}
+{"id": "x:pack:1", "text": "Pack your bag for the trip.", "asr": "Pack your bag for the trip.", "ok": true, "dur": 1.4}
+{"id": "x:pack:2", "text": "I got a pack of stickers.", "asr": "I got a pack of stickers.", "ok": true, "dur": 1.4}
+{"id": "x:sack:1", "text": "The sack is full of potatoes.", "asr": "The sack is full of potatoes.", "ok": true, "dur": 1.67}
+{"id": "x:sack:2", "text": "He carried a big sack.", "asr": "He carried a big sack.", "ok": true, "dur": 1.31}
+{"id": "x:tack:1", "text": "Hang the picture with a tack.", "asr": "Hang the picture with a tack.", "ok": true, "dur": 1.52}
+{"id": "x:tack:2", "text": "A tack is small and sharp.", "asr": "Attack a small and sharp.", "ok": false, "dur": 1.34}
+{"id": "x:rack:1", "text": "Hang your coat on the rack.", "asr": "Hang your coat on the rack.", "ok": true, "dur": 1.29}
+{"id": "x:rack:2", "text": "The bikes are on the rack.", "asr": "The bikes are on the rack.", "ok": true, "dur": 1.22}
+{"id": "x:kick:1", "text": "Kick the ball to me.", "asr": "Kick the ball to me.", "ok": true, "dur": 1.08}
+{"id": "x:kick:2", "text": "I can kick very far.", "asr": "I can kick very far.", "ok": true, "dur": 1.31}
+{"id": "x:sick:1", "text": "I stayed home sick today.", "asr": "I stayed home sick today.", "ok": true, "dur": 1.46}
+{"id": "x:sick:2", "text": "She feels sick and needs rest.", "asr": "She feels sick and needs rest.", "ok": true, "dur": 1.72}
+{"id": "x:pick:1", "text": "Pick a card from the pile.", "asr": "Pick a card from the pile.", "ok": true, "dur": 1.35}
+{"id": "x:pick:2", "text": "We pick apples from the tree.", "asr": "We pick apples from the tree.", "ok": true, "dur": 1.53}
+{"id": "x:lick:1", "text": "I lick my ice cream.", "asr": "I lick my ice cream.", "ok": true, "dur": 1.26}
+{"id": "x:lick:2", "text": "The dog gave me a lick.", "asr": "The dog gave me a lick.", "ok": true, "dur": 1.31}
+{"id": "x:tick:1", "text": "The clock goes tick tock.", "asr": "The clock goes tick.", "ok": true, "dur": 1.21}
+{"id": "x:tick:2", "text": "I hear the tick of the clock.", "asr": "I hear the tick of the clock.", "ok": true, "dur": 1.45}
+{"id": "x:neck:1", "text": "A giraffe has a long neck.", "asr": "A giraffe has a long neck.", "ok": true, "dur": 1.54}
+{"id": "x:neck:2", "text": "I wear a scarf on my neck.", "asr": "I wear a scarf on my neck.", "ok": true, "dur": 1.46}
+{"id": "x:deck:1", "text": "We ate lunch on the deck.", "asr": "We ate lunch on the deck.", "ok": true, "dur": 1.3}
+{"id": "x:deck:2", "text": "Shuffle the deck of cards.", "asr": "Shuffle the deck of cards.", "ok": true, "dur": 1.42}
+{"id": "x:peck:1", "text": "Hens peck at the seeds.", "asr": "Hands pack at the seeds.", "ok": false, "dur": 1.31}
+{"id": "x:peck:2", "text": "The bird gave a peck at the bread.", "asr": "The bird gave a peck at the bread.", "ok": true, "dur": 1.62}
+{"id": "x:bell:1", "text": "Ring the bell.", "asr": "Ring the bell.", "ok": true, "dur": 0.79}
+{"id": "x:bell:2", "text": "The bell rings at school.", "asr": "The bell rings at school.", "ok": true, "dur": 1.21}
+{"id": "x:tell:1", "text": "Tell me a story.", "asr": "Tell me a story.", "ok": true, "dur": 0.9}
+{"id": "x:tell:2", "text": "Can you tell me your name?", "asr": "Can you tell me your name?", "ok": true, "dur": 1.22}
+{"id": "x:sell:1", "text": "They sell apples at the store.", "asr": "They sell apples at the store.", "ok": true, "dur": 1.47}
+{"id": "x:sell:2", "text": "I will sell lemonade.", "asr": "I will sell lemonade.", "ok": true, "dur": 1.25}
+{"id": "x:yell:1", "text": "Do not yell inside.", "asr": "Do not yell inside.", "ok": true, "dur": 1.19}
+{"id": "x:yell:2", "text": "We yell and cheer at the game.", "asr": "We yell and cheer at the game.", "ok": true, "dur": 1.47}
+{"id": "x:well:1", "text": "You did very well.", "asr": "You did very well.", "ok": true, "dur": 1.02}
+{"id": "x:well:2", "text": "They got water from the well.", "asr": "They got water from the well.", "ok": true, "dur": 1.43}
+{"id": "x:hill:1", "text": "We ran up the hill.", "asr": "We ran up the hills.", "ok": false, "dur": 1.06}
+{"id": "x:hill:2", "text": "I rode my sled down the hill.", "asr": "I rode my sled down the hill.", "ok": true, "dur": 1.47}
+{"id": "x:fill:1", "text": "Fill the cup with water.", "asr": "Fill the cup with water.", "ok": true, "dur": 1.33}
+{"id": "x:fill:2", "text": "Let's fill the bucket with sand.", "asr": "Let's fill the bucket with sand.", "ok": true, "dur": 1.62}
+{"id": "x:will:1", "text": "I will help you.", "asr": "I will help you.", "ok": true, "dur": 0.88}
+{"id": "x:will:2", "text": "It will be sunny today.", "asr": "It will be sunny today.", "ok": true, "dur": 1.22}
+{"id": "x:pill:1", "text": "The doctor gave me a pill.", "asr": "The doctor gave me a pill.", "ok": true, "dur": 1.37}
+{"id": "x:pill:2", "text": "Take the pill with water.", "asr": "Take the pill with water.", "ok": true, "dur": 1.33}
+{"id": "x:doll:1", "text": "She plays with her doll.", "asr": "She plays with her doll.", "ok": true, "dur": 1.25}
+{"id": "x:doll:2", "text": "The doll has a blue dress.", "asr": "The doll has a blue dress.", "ok": true, "dur": 1.46}
+{"id": "x:gull:1", "text": "A gull flew over the sea.", "asr": "A gull flew over the sea.", "ok": true, "dur": 1.42}
+{"id": "x:gull:2", "text": "The gull ate my sandwich.", "asr": "The gull ate my sandwich.", "ok": true, "dur": 1.36}
+{"id": "x:off:1", "text": "Turn off the light.", "asr": "Turn off the light.", "ok": true, "dur": 1.03}
+{"id": "x:off:2", "text": "Take off your shoes.", "asr": "Take off your shoes.", "ok": true, "dur": 1.12}
+{"id": "x:puff:1", "text": "A puff of smoke went up.", "asr": "A puff of smoke went up.", "ok": true, "dur": 1.32}
+{"id": "x:puff:2", "text": "I blew a puff of air.", "asr": "I blew a puff of air.", "ok": true, "dur": 1.26}
+{"id": "x:huff:1", "text": "I huff and puff up the hill.", "asr": "I huff and puff up the hill.", "ok": true, "dur": 1.51}
+{"id": "x:huff:2", "text": "He left in a huff.", "asr": "He left in a huff.", "ok": true, "dur": 1.09}
+{"id": "x:cuff:1", "text": "The cuff of my sleeve is wet.", "asr": "The cuff of my sleeve is wet.", "ok": true, "dur": 1.54}
+{"id": "x:cuff:2", "text": "Roll up the cuff of your pants.", "asr": "Roll up the cuff of your pants.", "ok": true, "dur": 1.62}
+{"id": "x:miss:1", "text": "I miss my grandma.", "asr": "I miss my grandma.", "ok": true, "dur": 1.21}
+{"id": "x:miss:2", "text": "Do not miss the bus.", "asr": "Do not miss the bus.", "ok": true, "dur": 1.13}
+{"id": "x:kiss:1", "text": "Give your mom a kiss.", "asr": "Give your mom a kiss.", "ok": true, "dur": 1.22}
+{"id": "x:kiss:2", "text": "I blew a kiss goodbye.", "asr": "I blew a kiss goodbye.", "ok": true, "dur": 1.36}
+{"id": "x:hiss:1", "text": "Snakes hiss when they are scared.", "asr": "Snakes hiss when they are scared.", "ok": true, "dur": 1.57}
+{"id": "x:hiss:2", "text": "I heard the cat hiss.", "asr": "I heard the cat hiss.", "ok": true, "dur": 1.22}
+{"id": "x:mess:1", "text": "My room is a mess.", "asr": "My room is a mess.", "ok": true, "dur": 1.13}
+{"id": "x:mess:2", "text": "Clean up the mess, please.", "asr": "Clean up the mess please.", "ok": true, "dur": 1.37}
+{"id": "x:boss:1", "text": "The boss tells us what to do.", "asr": "The boss tells us what to do.", "ok": true, "dur": 1.55}
+{"id": "x:boss:2", "text": "She is the boss of the shop.", "asr": "She is the boss of the shop.", "ok": true, "dur": 1.43}
+{"id": "x:toss:1", "text": "Toss the ball to me.", "asr": "Toss the ball to me.", "ok": true, "dur": 1.16}
+{"id": "x:toss:2", "text": "I toss the coin in the air.", "asr": "I toss the coin in the air.", "ok": true, "dur": 1.35}
+{"id": "x:buzz:1", "text": "Bees buzz around the flowers.", "asr": "Bees buzz around the flowers.", "ok": true, "dur": 1.68}
+{"id": "x:buzz:2", "text": "I hear a buzz in my ear.", "asr": "I hear a buzz in my ear.", "ok": true, "dur": 1.36}
+{"id": "x:fizz:1", "text": "The soda has a lot of fizz.", "asr": "The soda has a lot of fizz.", "ok": true, "dur": 1.6}
+{"id": "x:fizz:2", "text": "Hear the bubbles fizz.", "asr": "Here the bubbles fizz.", "ok": true, "dur": 1.27}
+{"id": "x:fuzz:1", "text": "The peach has soft fuzz.", "asr": "The peach has soft fuzz.", "ok": true, "dur": 1.4}
+{"id": "x:fuzz:2", "text": "There is fuzz on my sweater.", "asr": "There is fuzz on my sweater.", "ok": true, "dur": 1.45}
+{"id": "x:jazz:1", "text": "We danced to jazz music.", "asr": "We dance to jazz music.", "ok": true, "dur": 1.52}
+{"id": "x:jazz:2", "text": "Grandpa loves to play jazz.", "asr": "Grandpa loves to play jazz.", "ok": true, "dur": 1.69}
+{"id": "x:ship:1", "text": "The ship sails on the sea.", "asr": "The ship sails on the sea.", "ok": true, "dur": 1.38}
+{"id": "x:ship:2", "text": "A big ship came to the dock.", "asr": "A big ship came to the dock.", "ok": true, "dur": 1.55}
+{"id": "x:shop:1", "text": "We shop for food.", "asr": "We shop for food.", "ok": true, "dur": 1.09}
+{"id": "x:shop:2", "text": "The toy shop is open.", "asr": "The toy shop is open.", "ok": true, "dur": 1.29}
+{"id": "x:shed:1", "text": "The tools are in the shed.", "asr": "The tools are in the shed.", "ok": true, "dur": 1.28}
+{"id": "x:shed:2", "text": "Dad built a shed in the yard.", "asr": "Dad built a shed in the yard.", "ok": true, "dur": 1.52}
+{"id": "x:shut:1", "text": "Shut the door, please.", "asr": "Shut the door please.", "ok": true, "dur": 1.18}
+{"id": "x:shut:2", "text": "My eyes are shut.", "asr": "My eyes are shut.", "ok": true, "dur": 1.02}
+{"id": "x:shin:1", "text": "I bumped my shin on the table.", "asr": "I bumped my shin on the table.", "ok": true, "dur": 1.6}
+{"id": "x:shin:2", "text": "The ball hit my shin.", "asr": "The ball hit my shin.", "ok": true, "dur": 1.16}
+{"id": "x:shot:1", "text": "The nurse gave me a shot.", "asr": "The nurse gave me a shot.", "ok": true, "dur": 1.33}
+{"id": "x:shot:2", "text": "He took a shot at the goal.", "asr": "He took a shot at the goal.", "ok": true, "dur": 1.35}
+{"id": "x:shell:1", "text": "I found a shell on the beach.", "asr": "I found a shell on the beach.", "ok": true, "dur": 1.45}
+{"id": "x:shell:2", "text": "A turtle has a hard shell.", "asr": "A turtle has a hard shell.", "ok": true, "dur": 1.48}
+{"id": "x:fish:1", "text": "The fish swims in the tank.", "asr": "The fish swims in the tank.", "ok": true, "dur": 1.38}
+{"id": "x:fish:2", "text": "I caught a big fish.", "asr": "I caught a big fish.", "ok": true, "dur": 1.2}
+{"id": "x:dish:1", "text": "Wash your dish in the sink.", "asr": "Wash your dish in the sink.", "ok": true, "dur": 1.34}
+{"id": "x:dish:2", "text": "The dish is full of fruit.", "asr": "The dish is full of fruit.", "ok": true, "dur": 1.34}
+{"id": "x:wish:1", "text": "Make a wish and blow.", "asr": "Make a wish and blow.", "ok": true, "dur": 1.12}
+{"id": "x:wish:2", "text": "I wish I could fly.", "asr": "I wish I could fly.", "ok": true, "dur": 1.15}
+{"id": "x:rush:1", "text": "We had to rush to the bus.", "asr": "We had to rush to the bus.", "ok": true, "dur": 1.41}
+{"id": "x:rush:2", "text": "Do not rush your work.", "asr": "Do not rush your work.", "ok": true, "dur": 1.17}
+{"id": "x:hush:1", "text": "Hush, the baby is asleep.", "asr": "Hush, the baby is asleep.", "ok": true, "dur": 1.58}
+{"id": "x:hush:2", "text": "Hush now and listen.", "asr": "Hush now and listen.", "ok": true, "dur": 1.17}
+{"id": "x:cash:1", "text": "She paid with cash.", "asr": "She paid with cash.", "ok": true, "dur": 1.15}
+{"id": "x:cash:2", "text": "I keep my cash in a jar.", "asr": "I keep my cash in a jar.", "ok": true, "dur": 1.45}
+{"id": "x:mash:1", "text": "Mash the potatoes with a fork.", "asr": "Mash the potatoes with a fork.", "ok": true, "dur": 1.73}
+{"id": "x:mash:2", "text": "I mash the banana for the baby.", "asr": "I mashed the banana for the baby.", "ok": false, "dur": 1.78}
+{"id": "x:dash:1", "text": "I dash to the door.", "asr": "I dash to the door.", "ok": true, "dur": 1.12}
+{"id": "x:dash:2", "text": "We made a dash for the bus.", "asr": "We made a dash for the bus.", "ok": true, "dur": 1.42}
+{"id": "x:rash:1", "text": "I have an itchy rash.", "asr": "I have an itchy rash.", "ok": true, "dur": 1.23}
+{"id": "x:rash:2", "text": "The rash on my arm is red.", "asr": "The rash on my arm is red.", "ok": true, "dur": 1.54}
+{"id": "x:mesh:1", "text": "The net is made of mesh.", "asr": "The net is made of mesh.", "ok": true, "dur": 1.49}
+{"id": "x:mesh:2", "text": "The bag has a mesh pocket.", "asr": "The bag has a mesh pocket.", "ok": true, "dur": 1.53}
+{"id": "x:chip:1", "text": "I ate one chip.", "asr": "I ate one chip.", "ok": true, "dur": 1.01}
+{"id": "x:chip:2", "text": "The cup has a chip in it.", "asr": "The cup has a chip in it.", "ok": true, "dur": 1.33}
+{"id": "x:chin:1", "text": "I have food on my chin.", "asr": "I have food on my chin.", "ok": true, "dur": 1.26}
+{"id": "x:chin:2", "text": "He rubbed his chin.", "asr": "He rubbed his chin.", "ok": true, "dur": 1.03}
+{"id": "x:chop:1", "text": "Chop the carrots for the soup.", "asr": "Chop the carrots for the soup.", "ok": true, "dur": 1.52}
+{"id": "x:chop:2", "text": "We chop wood for the fire.", "asr": "We chop wood for the fire.", "ok": true, "dur": 1.45}
+{"id": "x:chat:1", "text": "I chat with my friend.", "asr": "I chat with my friend.", "ok": true, "dur": 1.18}
+{"id": "x:chat:2", "text": "Let's have a little chat.", "asr": "Let's have a little chat.", "ok": true, "dur": 1.32}
+{"id": "x:chess:1", "text": "Grandpa taught me to play chess.", "asr": "Grandpa taught me to play chess.", "ok": true, "dur": 1.74}
+{"id": "x:chess:2", "text": "We play chess on a board.", "asr": "We play chess on a board.", "ok": true, "dur": 1.34}
+{"id": "x:chill:1", "text": "There is a chill in the air.", "asr": "There is a chill in the air.", "ok": true, "dur": 1.29}
+{"id": "x:chill:2", "text": "Chill the juice in the fridge.", "asr": "Chill the juice in the fridge.", "ok": true, "dur": 1.43}
+{"id": "x:check:1", "text": "Check your work.", "asr": "Check your work.", "ok": true, "dur": 0.81}
+{"id": "x:check:2", "text": "Let me check the time.", "asr": "Let me check the time.", "ok": true, "dur": 1.21}
+{"id": "x:chick:1", "text": "The chick came out of the egg.", "asr": "The chick came out of the egg.", "ok": true, "dur": 1.41}
+{"id": "x:chick:2", "text": "A baby hen is a chick.", "asr": "A baby hen is a chick.", "ok": true, "dur": 1.25}
+{"id": "x:chug:1", "text": "The train goes chug chug.", "asr": "The train goes chug-chug.", "ok": false, "dur": 1.5}
+{"id": "x:chug:2", "text": "I hear the engine chug along.", "asr": "I hear the engine chug along.", "ok": true, "dur": 1.59}
+{"id": "x:chum:1", "text": "He is my best chum.", "asr": "He is my best chum.", "ok": true, "dur": 1.23}
+{"id": "x:chum:2", "text": "I play with my chum at school.", "asr": "I play with my chum at school.", "ok": true, "dur": 1.44}
+{"id": "x:much:1", "text": "Thank you so much.", "asr": "Thank you so much.", "ok": true, "dur": 1.04}
+{"id": "x:much:2", "text": "How much milk is left?", "asr": "How much milk is left?", "ok": true, "dur": 1.36}
+{"id": "x:rich:1", "text": "The king is very rich.", "asr": "The king is very rich.", "ok": true, "dur": 1.3}
+{"id": "x:rich:2", "text": "The cake is rich and sweet.", "asr": "The cake is rich and sweet.", "ok": true, "dur": 1.5}
+{"id": "x:such:1", "text": "It is such a nice day.", "asr": "It is such a nice day.", "ok": true, "dur": 1.32}
+{"id": "x:such:2", "text": "You are such a good friend.", "asr": "You are such a good friend.", "ok": true, "dur": 1.44}
+{"id": "x:thin:1", "text": "The paper is thin.", "asr": "The paper is thin.", "ok": true, "dur": 1.14}
+{"id": "x:thin:2", "text": "A thin slice of cheese, please.", "asr": "A thin slice of cheese, please.", "ok": true, "dur": 1.8}
+{"id": "x:thick:1", "text": "The book is thick.", "asr": "The book is thick.", "ok": true, "dur": 0.99}
+{"id": "x:thick:2", "text": "I like thick slices of bread.", "asr": "I like thick slices of bread.", "ok": true, "dur": 1.67}
+{"id": "x:thud:1", "text": "The book fell with a thud.", "asr": "The book fell with a thud.", "ok": true, "dur": 1.33}
+{"id": "x:thud:2", "text": "I heard a loud thud.", "asr": "I heard a loud thud.", "ok": true, "dur": 1.24}
+{"id": "x:this:1", "text": "I like this book.", "asr": "I like this book.", "ok": true, "dur": 1.04}
+{"id": "x:this:2", "text": "This is my friend.", "asr": "This is my friend.", "ok": true, "dur": 1.12}
+{"id": "x:that:1", "text": "Look at that bird.", "asr": "Look at that bird.", "ok": true, "dur": 1.04}
+{"id": "x:that:2", "text": "I want that one.", "asr": "I want that one.", "ok": true, "dur": 1.04}
+{"id": "x:then:1", "text": "We ate, and then we played.", "asr": "We ate and then we played.", "ok": true, "dur": 1.45}
+{"id": "x:then:2", "text": "First wash, then dry.", "asr": "First wash then dry.", "ok": true, "dur": 1.53}
+{"id": "x:them:1", "text": "I gave them a gift.", "asr": "I gave them a gift.", "ok": true, "dur": 1.17}
+{"id": "x:them:2", "text": "Tell them to come in.", "asr": "Tell them to come in.", "ok": true, "dur": 1.16}
+{"id": "x:bath:1", "text": "I take a bath at night.", "asr": "I take a bath at night.", "ok": true, "dur": 1.32}
+{"id": "x:bath:2", "text": "The bath is nice and warm.", "asr": "The bath is nice and warm.", "ok": true, "dur": 1.54}
+{"id": "x:math:1", "text": "I like to do math.", "asr": "I like to do math.", "ok": true, "dur": 1.2}
+{"id": "x:math:2", "text": "We count in math class.", "asr": "We count in math class.", "ok": true, "dur": 1.31}
+{"id": "x:path:1", "text": "Follow the path in the woods.", "asr": "Follow the path in the woods.", "ok": true, "dur": 1.42}
+{"id": "x:path:2", "text": "The path goes to the lake.", "asr": "The path goes to the lake.", "ok": true, "dur": 1.4}
+{"id": "x:moth:1", "text": "A moth flew to the light.", "asr": "A moth flew to the light.", "ok": true, "dur": 1.33}
+{"id": "x:moth:2", "text": "The moth has soft wings.", "asr": "The moth has soft wings.", "ok": true, "dur": 1.49}
+{"id": "x:with:1", "text": "Come play with me.", "asr": "Come play with me.", "ok": true, "dur": 0.96}
+{"id": "x:with:2", "text": "I eat soup with a spoon.", "asr": "I eat soup with a spoon.", "ok": true, "dur": 1.31}
+{"id": "x:when:1", "text": "Tell me when you are ready.", "asr": "Tell me when you are ready.", "ok": true, "dur": 1.3}
+{"id": "x:when:2", "text": "When is your birthday?", "asr": "When is your birthday?", "ok": true, "dur": 1.25}
+{"id": "x:whip:1", "text": "Whip the cream until it is fluffy.", "asr": "Whip the cream until it is fluffy.", "ok": true, "dur": 1.81}
+{"id": "x:whip:2", "text": "The rider cracked a whip.", "asr": "The rider cracked a whip.", "ok": true, "dur": 1.35}
+{"id": "x:which:1", "text": "Which one do you want?", "asr": "Which one do you want?", "ok": true, "dur": 1.17}
+{"id": "x:which:2", "text": "Tell me which way to go.", "asr": "Tell me which way to go.", "ok": true, "dur": 1.23}
+{"id": "x:stop:1", "text": "Stop at the red light.", "asr": "Stop at the red light.", "ok": true, "dur": 1.25}
+{"id": "x:stop:2", "text": "The bus will stop here.", "asr": "The bus will stop here.", "ok": true, "dur": 1.23}
+{"id": "x:step:1", "text": "Take one step forward.", "asr": "Take one step forward.", "ok": true, "dur": 1.36}
+{"id": "x:step:2", "text": "Watch your step.", "asr": "Watch your step.", "ok": true, "dur": 0.95}
+{"id": "x:spin:1", "text": "I spin around and around.", "asr": "I spin around and around.", "ok": true, "dur": 1.48}
+{"id": "x:spin:2", "text": "Watch the top spin.", "asr": "Watch the top spin.", "ok": true, "dur": 1.18}
+{"id": "x:spot:1", "text": "The dog has a black spot.", "asr": "The dog has a black spot.", "ok": true, "dur": 1.55}
+{"id": "x:spot:2", "text": "This is my favorite spot.", "asr": "This is my favorite spot.", "ok": true, "dur": 1.51}
+{"id": "x:snap:1", "text": "I can snap my fingers.", "asr": "I can snap my fingers.", "ok": true, "dur": 1.47}
+{"id": "x:snap:2", "text": "The twig broke with a snap.", "asr": "The twig broke with a snap.", "ok": true, "dur": 1.42}
+{"id": "x:swim:1", "text": "Fish swim in the sea.", "asr": "Fish swim in the sea.", "ok": true, "dur": 1.1}
+{"id": "x:swim:2", "text": "I like to swim in the pool.", "asr": "I like to swim in the pool.", "ok": true, "dur": 1.43}
+{"id": "x:sled:1", "text": "We ride a sled in the snow.", "asr": "We ride a sled in the snow.", "ok": true, "dur": 1.38}
+{"id": "x:sled:2", "text": "The sled went down the hill.", "asr": "The sled went down the hill.", "ok": true, "dur": 1.44}
+{"id": "x:slip:1", "text": "Do not slip on the ice.", "asr": "Do not slip on the ice.", "ok": true, "dur": 1.27}
+{"id": "x:slip:2", "text": "I slip my shoes on.", "asr": "I slip my shoes on.", "ok": true, "dur": 1.21}
+{"id": "x:slug:1", "text": "A slug is slow and slimy.", "asr": "A slug is slow and slimy.", "ok": true, "dur": 1.62}
+{"id": "x:slug:2", "text": "The slug left a shiny trail.", "asr": "The slug left a shiny trail.", "ok": true, "dur": 1.68}
+{"id": "x:skip:1", "text": "I skip down the street.", "asr": "I skip down the street.", "ok": true, "dur": 1.29}
+{"id": "x:skip:2", "text": "Let's skip rope.", "asr": "Let's skip rope.", "ok": true, "dur": 1.08}
+{"id": "x:flag:1", "text": "The flag waves on the pole.", "asr": "The flag waves on the pole.", "ok": true, "dur": 1.54}
+{"id": "x:flag:2", "text": "Our flag is red, white, and blue.", "asr": "Our flag is red, white and blue.", "ok": true, "dur": 1.81}
+{"id": "x:flip:1", "text": "Flip the pancake over.", "asr": "Flip the pancake over.", "ok": true, "dur": 1.31}
+{"id": "x:flip:2", "text": "I can do a flip.", "asr": "I can do a flip.", "ok": true, "dur": 1.09}
+{"id": "x:flat:1", "text": "The tire is flat.", "asr": "The tire is flat.", "ok": true, "dur": 1.06}
+{"id": "x:flat:2", "text": "The paper is flat on the desk.", "asr": "The paper is flat on the desk.", "ok": true, "dur": 1.7}
+{"id": "x:frog:1", "text": "The frog jumped in the pond.", "asr": "The frog jumped in the pond.", "ok": true, "dur": 1.6}
+{"id": "x:frog:2", "text": "A frog says ribbit.", "asr": "A frog says ribbit.", "ok": true, "dur": 1.27}
+{"id": "x:clap:1", "text": "Clap your hands.", "asr": "Clap your hands.", "ok": true, "dur": 0.97}
+{"id": "x:clap:2", "text": "We clap after the show.", "asr": "We clap after the show.", "ok": true, "dur": 1.34}
+{"id": "x:club:1", "text": "I joined the art club.", "asr": "I joined the art club.", "ok": true, "dur": 1.28}
+{"id": "x:club:2", "text": "Our club meets on Monday.", "asr": "Our club meets on Monday.", "ok": true, "dur": 1.36}
+{"id": "x:clip:1", "text": "Clip the papers together.", "asr": "Clip the papers together.", "ok": true, "dur": 1.3}
+{"id": "x:clip:2", "text": "I wear a clip in my hair.", "asr": "I wear a clip in my hair.", "ok": true, "dur": 1.33}
+{"id": "x:crab:1", "text": "A crab walks sideways.", "asr": "A crab walks sideways.", "ok": true, "dur": 1.47}
+{"id": "x:crab:2", "text": "The crab has big claws.", "asr": "The crab has big claws.", "ok": true, "dur": 1.46}
+{"id": "x:crib:1", "text": "The baby sleeps in a crib.", "asr": "The baby sleeps in a crib.", "ok": true, "dur": 1.42}
+{"id": "x:crib:2", "text": "Her crib has soft blankets.", "asr": "Her crib has soft blankets.", "ok": true, "dur": 1.65}
+{"id": "x:drum:1", "text": "I bang on my drum.", "asr": "I bang on my drum.", "ok": true, "dur": 1.12}
+{"id": "x:drum:2", "text": "The drum is very loud.", "asr": "The drum is very loud.", "ok": true, "dur": 1.33}
+{"id": "x:drip:1", "text": "Water will drip from the tap.", "asr": "Water will drip from the tap.", "ok": true, "dur": 1.57}
+{"id": "x:drip:2", "text": "I hear the rain drip.", "asr": "I hear the rain drip.", "ok": true, "dur": 1.21}
+{"id": "x:drop:1", "text": "Do not drop the glass.", "asr": "Do not drop the glass.", "ok": true, "dur": 1.31}
+{"id": "x:drop:2", "text": "A drop of rain fell on me.", "asr": "A drop of rain fell on me.", "ok": true, "dur": 1.46}
+{"id": "x:trip:1", "text": "We took a trip to the beach.", "asr": "We took a trip to the beach.", "ok": true, "dur": 1.3}
+{"id": "x:trip:2", "text": "Do not trip on the rug.", "asr": "Do not trip on the rug.", "ok": true, "dur": 1.25}
+{"id": "x:trap:1", "text": "The mouse got out of the trap.", "asr": "The mouse got out of the trap.", "ok": true, "dur": 1.47}
+{"id": "x:trap:2", "text": "We set a trap for the bug.", "asr": "We set a trap for the bug.", "ok": true, "dur": 1.44}
+{"id": "x:twin:1", "text": "My twin looks just like me.", "asr": "My twin looks just like me.", "ok": true, "dur": 1.58}
+{"id": "x:twin:2", "text": "She has a twin sister.", "asr": "She has a twin sister.", "ok": true, "dur": 1.29}
+{"id": "x:grin:1", "text": "He has a big grin.", "asr": "He has a big grin.", "ok": true, "dur": 1.16}
+{"id": "x:grin:2", "text": "I grin when I am happy.", "asr": "I grin when I am happy.", "ok": true, "dur": 1.4}
+{"id": "x:grab:1", "text": "Grab my hand.", "asr": "Grab my hand.", "ok": true, "dur": 1.02}
+{"id": "x:grab:2", "text": "I grab my coat and go.", "asr": "I grab my coat and go.", "ok": true, "dur": 1.41}
+{"id": "x:glad:1", "text": "I am glad you came.", "asr": "I am glad you came.", "ok": true, "dur": 1.21}
+{"id": "x:glad:2", "text": "She was glad to see me.", "asr": "She was glad to see me.", "ok": true, "dur": 1.29}
+{"id": "x:plug:1", "text": "Pull the plug in the tub.", "asr": "Pull the plug in the tab.", "ok": true, "dur": 1.24}
+{"id": "x:plug:2", "text": "Plug in the lamp.", "asr": "Plug in the lamp.", "ok": true, "dur": 0.96}
+{"id": "x:plum:1", "text": "I ate a sweet plum.", "asr": "I ate a sweet plum.", "ok": true, "dur": 1.12}
+{"id": "x:plum:2", "text": "The plum is purple.", "asr": "The plum is purple.", "ok": true, "dur": 1.14}
+{"id": "x:plan:1", "text": "We have a plan for today.", "asr": "We have a plan for today.", "ok": true, "dur": 1.3}
+{"id": "x:plan:2", "text": "I plan to build a fort.", "asr": "I plan to build a fort.", "ok": true, "dur": 1.31}
+{"id": "x:plus:1", "text": "Two plus two is four.", "asr": "2 plus 2 is 4.", "ok": true, "dur": 1.28}
+{"id": "x:plus:2", "text": "One plus one is two.", "asr": "1 plus 1 is 2.", "ok": true, "dur": 1.32}
+{"id": "x:truck:1", "text": "The truck is big and loud.", "asr": "The truck is big and loud.", "ok": true, "dur": 1.5}
+{"id": "x:truck:2", "text": "A fire truck raced by.", "asr": "A fire truck raced by.", "ok": true, "dur": 1.48}
+{"id": "x:block:1", "text": "I put one block on top.", "asr": "I put one block on top.", "ok": true, "dur": 1.46}
+{"id": "x:block:2", "text": "We walked around the block.", "asr": "We walked around the block.", "ok": true, "dur": 1.34}
+{"id": "x:black:1", "text": "The cat is black.", "asr": "The cat is black.", "ok": true, "dur": 0.99}
+{"id": "x:black:2", "text": "The night sky is black.", "asr": "The night sky is black.", "ok": true, "dur": 1.25}
+{"id": "x:brick:1", "text": "The house is made of brick.", "asr": "The house is made of brick.", "ok": true, "dur": 1.59}
+{"id": "x:brick:2", "text": "He set a brick on the wall.", "asr": "He set a brick on the wall.", "ok": true, "dur": 1.28}
+{"id": "x:brush:1", "text": "Brush your teeth.", "asr": "Brush your teeth.", "ok": true, "dur": 0.95}
+{"id": "x:brush:2", "text": "I brush my hair.", "asr": "I brush my hair.", "ok": true, "dur": 1.07}
+{"id": "x:crash:1", "text": "The blocks fell with a crash.", "asr": "The blocks fell with a crash.", "ok": true, "dur": 1.47}
+{"id": "x:crash:2", "text": "I heard a loud crash.", "asr": "I heard a loud crash.", "ok": true, "dur": 1.28}
+{"id": "x:fresh:1", "text": "The bread is fresh and warm.", "asr": "The bread is fresh and warm.", "ok": true, "dur": 1.48}
+{"id": "x:fresh:2", "text": "I like fresh fruit.", "asr": "I like fresh fruit.", "ok": true, "dur": 1.15}
+{"id": "x:smell:1", "text": "I smell cookies baking.", "asr": "I smell cookies baking.", "ok": true, "dur": 1.49}
+{"id": "x:smell:2", "text": "Flowers smell sweet.", "asr": "Flowers smell sweet.", "ok": true, "dur": 1.24}
+{"id": "x:spill:1", "text": "Do not spill your milk.", "asr": "Do not spill your milk.", "ok": true, "dur": 1.28}
+{"id": "x:spill:2", "text": "I will wipe up the spill.", "asr": "I will wipe up the spill.", "ok": true, "dur": 1.21}
+{"id": "x:still:1", "text": "Sit still, please.", "asr": "Sit still please.", "ok": true, "dur": 1.12}
+{"id": "x:still:2", "text": "It is still raining.", "asr": "It is still raining.", "ok": true, "dur": 1.05}
+{"id": "x:stick:1", "text": "The dog found a stick.", "asr": "The dog found a stick.", "ok": true, "dur": 1.28}
+{"id": "x:stick:2", "text": "Glue will stick the paper.", "asr": "Glue will stick the paper.", "ok": true, "dur": 1.34}
+{"id": "x:snack:1", "text": "I want a snack.", "asr": "I want a snack.", "ok": true, "dur": 0.99}
+{"id": "x:snack:2", "text": "An apple is a good snack.", "asr": "An apple is a good snack.", "ok": true, "dur": 1.46}
+{"id": "x:clock:1", "text": "The clock says it is noon.", "asr": "The clock says it is noon.", "ok": true, "dur": 1.32}
+{"id": "x:clock:2", "text": "Look at the clock on the wall.", "asr": "Look at the clock on the wall.", "ok": true, "dur": 1.29}
+{"id": "x:dress:1", "text": "She wore a blue dress.", "asr": "She wore a blue dress.", "ok": true, "dur": 1.27}
+{"id": "x:dress:2", "text": "I dress myself in the morning.", "asr": "I dress myself in the morning.", "ok": true, "dur": 1.56}
+{"id": "x:grass:1", "text": "The grass is green.", "asr": "The grass is green.", "ok": true, "dur": 1.12}
+{"id": "x:grass:2", "text": "We sat on the grass.", "asr": "We sat on the grass.", "ok": true, "dur": 1.18}
+{"id": "x:cross:1", "text": "Cross the street with me.", "asr": "Cross the street with me.", "ok": true, "dur": 1.27}
+{"id": "x:cross:2", "text": "Draw a cross on the map.", "asr": "Draw a cross on the map.", "ok": true, "dur": 1.35}
+{"id": "x:sniff:1", "text": "Dogs sniff the ground.", "asr": "Dogs sniff the ground.", "ok": true, "dur": 1.25}
+{"id": "x:sniff:2", "text": "I sniff the flower.", "asr": "I sniff the flower.", "ok": true, "dur": 1.06}
+{"id": "x:cliff:1", "text": "The goat stood on a cliff.", "asr": "The goat stood on a cliff.", "ok": true, "dur": 1.33}
+{"id": "x:cliff:2", "text": "Stay away from the cliff.", "asr": "Stay away from the cliff.", "ok": true, "dur": 1.35}
+{"id": "x:fluff:1", "text": "The pillow is full of fluff.", "asr": "The pillow is full of fluff.", "ok": true, "dur": 1.42}
+{"id": "x:fluff:2", "text": "The chick is a ball of fluff.", "asr": "The chick is a ball of fluff.", "ok": true, "dur": 1.52}
+{"id": "x:flash:1", "text": "I saw a flash of light.", "asr": "I saw a flash of light.", "ok": true, "dur": 1.36}
+{"id": "x:flash:2", "text": "The camera has a flash.", "asr": "The camera has a flash.", "ok": true, "dur": 1.39}
+{"id": "x:trash:1", "text": "Put the trash in the can.", "asr": "Put the trash in the can.", "ok": true, "dur": 1.29}
+{"id": "x:trash:2", "text": "We take out the trash.", "asr": "We take out the trash.", "ok": true, "dur": 1.23}
+{"id": "x:crush:1", "text": "Crush the can with your foot.", "asr": "Crush the can with your foot.", "ok": true, "dur": 1.45}
+{"id": "x:crush:2", "text": "I crush the crackers for soup.", "asr": "I crush the crackers for soup.", "ok": true, "dur": 1.61}
+{"id": "x:glass:1", "text": "I drink from a glass.", "asr": "I drink from a glass.", "ok": true, "dur": 1.26}
+{"id": "x:glass:2", "text": "The window is made of glass.", "asr": "The window is made of glass.", "ok": true, "dur": 1.7}
+{"id": "x:press:1", "text": "Press the button.", "asr": "Press the button.", "ok": true, "dur": 0.96}
+{"id": "x:press:2", "text": "I press the paper flat.", "asr": "I press the paper flat.", "ok": true, "dur": 1.41}
+{"id": "x:drill:1", "text": "Dad made a hole with the drill.", "asr": "Dad made a hole with the drill.", "ok": true, "dur": 1.43}
+{"id": "x:drill:2", "text": "We had a fire drill at school.", "asr": "We had a fire drill at school.", "ok": true, "dur": 1.54}
+{"id": "x:grill:1", "text": "We cook burgers on the grill.", "asr": "We cook burgers on the grill.", "ok": true, "dur": 1.46}
+{"id": "x:grill:2", "text": "The grill is hot.", "asr": "The grill is hot.", "ok": true, "dur": 1.06}
+{"id": "x:skull:1", "text": "The skull protects your brain.", "asr": "The skull protects your brain.", "ok": true, "dur": 1.57}
+{"id": "x:skull:2", "text": "A pirate flag has a skull.", "asr": "A pirate flag has a skull.", "ok": true, "dur": 1.51}
+{"id": "x:spell:1", "text": "I can spell my name.", "asr": "I can spell my name.", "ok": true, "dur": 1.2}
+{"id": "x:spell:2", "text": "Can you spell the word cat?", "asr": "Can you spell the word cat?", "ok": true, "dur": 1.42}
+{"id": "x:stuff:1", "text": "Put your stuff in the bag.", "asr": "Put your stuff in the bag.", "ok": true, "dur": 1.25}
+{"id": "x:stuff:2", "text": "I have a lot of stuff.", "asr": "I have a lot of stuff.", "ok": true, "dur": 1.24}
+{"id": "x:stiff:1", "text": "The new shoes are stiff.", "asr": "The new shoes are stiff.", "ok": true, "dur": 1.25}
+{"id": "x:stiff:2", "text": "My neck feels stiff.", "asr": "My neck feels stiff.", "ok": true, "dur": 1.24}
+{"id": "x:jump:1", "text": "I can jump high.", "asr": "I can jump high.", "ok": true, "dur": 1.04}
+{"id": "x:jump:2", "text": "Frogs jump into the pond.", "asr": "Frogs jump into the pond.", "ok": true, "dur": 1.6}
+{"id": "x:bump:1", "text": "I got a bump on my head.", "asr": "I got a bump on my head.", "ok": true, "dur": 1.4}
+{"id": "x:bump:2", "text": "The car hit a bump.", "asr": "The car hit a bump.", "ok": true, "dur": 1.11}
+{"id": "x:pump:1", "text": "Pump air into the tire.", "asr": "Pump air into the tire.", "ok": true, "dur": 1.36}
+{"id": "x:pump:2", "text": "We got gas at the pump.", "asr": "We got gas at the pump.", "ok": true, "dur": 1.28}
+{"id": "x:lamp:1", "text": "Turn on the lamp.", "asr": "Turn on the lamp.", "ok": true, "dur": 0.95}
+{"id": "x:lamp:2", "text": "The lamp is by my bed.", "asr": "The lamp is by my bed.", "ok": true, "dur": 1.41}
+{"id": "x:camp:1", "text": "We camp in a tent.", "asr": "We camp in a tent.", "ok": true, "dur": 1.21}
+{"id": "x:camp:2", "text": "I go to summer camp.", "asr": "I go to summer camp.", "ok": true, "dur": 1.25}
+{"id": "x:ramp:1", "text": "The car went up the ramp.", "asr": "The car went up the ramp.", "ok": true, "dur": 1.26}
+{"id": "x:ramp:2", "text": "I rode my bike down the ramp.", "asr": "I rode my bike down the ramp.", "ok": true, "dur": 1.5}
+{"id": "x:hand:1", "text": "Hold my hand.", "asr": "Hold my hand.", "ok": true, "dur": 0.96}
+{"id": "x:hand:2", "text": "Raise your hand.", "asr": "Raise your hand.", "ok": true, "dur": 0.94}
+{"id": "x:sand:1", "text": "I dig in the sand.", "asr": "I dig in the sand.", "ok": true, "dur": 1.08}
+{"id": "x:sand:2", "text": "The sand is hot.", "asr": "The sand is hot.", "ok": true, "dur": 1.06}
+{"id": "x:land:1", "text": "The plane will land soon.", "asr": "The plane will land soon.", "ok": true, "dur": 1.25}
+{"id": "x:land:2", "text": "Cows graze on the land.", "asr": "Cows graze on the land.", "ok": true, "dur": 1.3}
+{"id": "x:band:1", "text": "The band plays music.", "asr": "The band plays music.", "ok": true, "dur": 1.3}
+{"id": "x:band:2", "text": "I have a band on my wrist.", "asr": "I have a band on my wrist.", "ok": true, "dur": 1.48}
+{"id": "x:bend:1", "text": "Bend your knees.", "asr": "Bend your knees.", "ok": true, "dur": 0.92}
+{"id": "x:bend:2", "text": "The road has a bend.", "asr": "The road has a bend.", "ok": true, "dur": 1.19}
+{"id": "x:send:1", "text": "I will send you a card.", "asr": "I will send you a card.", "ok": true, "dur": 1.24}
+{"id": "x:send:2", "text": "Send the ball back to me.", "asr": "Send the ball back to me.", "ok": true, "dur": 1.35}
+{"id": "x:mend:1", "text": "Grandma will mend my sock.", "asr": "Grandma will mend my sock.", "ok": true, "dur": 1.46}
+{"id": "x:mend:2", "text": "Can you mend the hole?", "asr": "Can you mend the hole?", "ok": true, "dur": 1.09}
+{"id": "x:pond:1", "text": "Ducks swim in the pond.", "asr": "Ducks swim in the pond.", "ok": true, "dur": 1.28}
+{"id": "x:pond:2", "text": "A frog hops into the pond.", "asr": "A frog hops into the pond.", "ok": true, "dur": 1.7}
+{"id": "x:tent:1", "text": "We sleep in a tent.", "asr": "We sleep in a tent.", "ok": true, "dur": 1.17}
+{"id": "x:tent:2", "text": "The tent is green.", "asr": "The tent is green.", "ok": true, "dur": 1.13}
+{"id": "x:went:1", "text": "We went to the zoo.", "asr": "We went to the zoo.", "ok": true, "dur": 0.96}
+{"id": "x:went:2", "text": "She went home.", "asr": "She went home.", "ok": true, "dur": 0.84}
+{"id": "x:hunt:1", "text": "Owls hunt at night.", "asr": "Owls hunt at night.", "ok": true, "dur": 1.12}
+{"id": "x:hunt:2", "text": "Let's hunt for treasure.", "asr": "Let's hunt for treasure.", "ok": true, "dur": 1.33}
+{"id": "x:mint:1", "text": "Mint gum is my favorite.", "asr": "Mint gum is my favorite.", "ok": true, "dur": 1.49}
+{"id": "x:mint:2", "text": "The mint leaf smells fresh.", "asr": "The mint leaf smells fresh.", "ok": true, "dur": 1.46}
+{"id": "x:lunch:1", "text": "I eat lunch at noon.", "asr": "I eat lunch at noon.", "ok": true, "dur": 1.2}
+{"id": "x:lunch:2", "text": "What is for lunch?", "asr": "What is for lunch?", "ok": true, "dur": 0.94}
+{"id": "x:bench:1", "text": "We sat on the bench.", "asr": "We sat on the bench.", "ok": true, "dur": 1.11}
+{"id": "x:bench:2", "text": "The park has a green bench.", "asr": "The park has a green bench.", "ok": true, "dur": 1.51}
+{"id": "x:pinch:1", "text": "Add a pinch of salt.", "asr": "Add a pinch of salt.", "ok": true, "dur": 1.18}
+{"id": "x:pinch:2", "text": "Do not pinch your sister.", "asr": "Do not pinch your sister.", "ok": true, "dur": 1.3}
+{"id": "x:punch:1", "text": "We drank fruit punch.", "asr": "We drank fruit punch.", "ok": true, "dur": 1.26}
+{"id": "x:punch:2", "text": "Punch a hole in the paper.", "asr": "Punch a hole in the paper.", "ok": true, "dur": 1.41}
+{"id": "x:inch:1", "text": "The bug is one inch long.", "asr": "The bug is one inch long.", "ok": true, "dur": 1.42}
+{"id": "x:inch:2", "text": "I grew an inch this year.", "asr": "I grew an inch this year.", "ok": true, "dur": 1.34}
+{"id": "x:nest:1", "text": "The bird sits in its nest.", "asr": "The bird sits in its nest.", "ok": true, "dur": 1.53}
+{"id": "x:nest:2", "text": "There are eggs in the nest.", "asr": "There are eggs in the nest.", "ok": true, "dur": 1.37}
+{"id": "x:best:1", "text": "You are my best friend.", "asr": "You are my best friend.", "ok": true, "dur": 1.29}
+{"id": "x:best:2", "text": "I did my best.", "asr": "I did my best.", "ok": true, "dur": 1.0}
+{"id": "x:rest:1", "text": "I need to rest.", "asr": "I need to rest.", "ok": true, "dur": 1.01}
+{"id": "x:rest:2", "text": "Rest your head on the pillow.", "asr": "Rest your head on the pillow.", "ok": true, "dur": 1.32}
+{"id": "x:west:1", "text": "The sun sets in the west.", "asr": "The sun sets in the west.", "ok": true, "dur": 1.49}
+{"id": "x:west:2", "text": "We drove west to the sea.", "asr": "We drove west to the sea.", "ok": true, "dur": 1.44}
+{"id": "x:vest:1", "text": "He wore a warm vest.", "asr": "He wore a warm vest.", "ok": true, "dur": 1.32}
+{"id": "x:vest:2", "text": "My vest has two pockets.", "asr": "My vest has two pockets.", "ok": true, "dur": 1.62}
+{"id": "x:test:1", "text": "I took a test at school.", "asr": "I took a test at school.", "ok": true, "dur": 1.29}
+{"id": "x:test:2", "text": "Let's test the new toy.", "asr": "Let's test the new toy.", "ok": true, "dur": 1.36}
+{"id": "x:fist:1", "text": "Make a fist with your hand.", "asr": "Make a fist with your hand.", "ok": true, "dur": 1.41}
+{"id": "x:fist:2", "text": "He held a coin in his fist.", "asr": "He held a coin in his fist.", "ok": true, "dur": 1.5}
+{"id": "x:list:1", "text": "Write a list of names.", "asr": "Write a list of names.", "ok": true, "dur": 1.24}
+{"id": "x:list:2", "text": "Milk is on the shopping list.", "asr": "Milk is on the shopping list.", "ok": true, "dur": 1.52}
+{"id": "x:dust:1", "text": "There is dust on the shelf.", "asr": "There is dust on the shelf.", "ok": true, "dur": 1.38}
+{"id": "x:dust:2", "text": "I dust the table.", "asr": "I dust the table.", "ok": true, "dur": 1.09}
+{"id": "x:must:1", "text": "You must wear a helmet.", "asr": "You must wear a helmet.", "ok": true, "dur": 1.25}
+{"id": "x:must:2", "text": "I must go to bed now.", "asr": "I must go to bed now.", "ok": true, "dur": 1.31}
+{"id": "x:just:1", "text": "I just woke up.", "asr": "I just woke up.", "ok": true, "dur": 1.06}
+{"id": "x:just:2", "text": "It is just a little rain.", "asr": "It is just a little rain.", "ok": true, "dur": 1.3}
+{"id": "x:fast:1", "text": "The car is fast.", "asr": "The car is fast.", "ok": true, "dur": 1.07}
+{"id": "x:fast:2", "text": "I can run fast.", "asr": "I can run fast.", "ok": true, "dur": 1.2}
+{"id": "x:last:1", "text": "I was last in line.", "asr": "I was last in line.", "ok": true, "dur": 1.24}
+{"id": "x:last:2", "text": "This is the last cookie.", "asr": "This is the last cookie.", "ok": true, "dur": 1.4}
+{"id": "x:lost:1", "text": "I lost my shoe.", "asr": "I lost my shoe.", "ok": true, "dur": 1.03}
+{"id": "x:lost:2", "text": "The dog was lost.", "asr": "The dog was lost.", "ok": true, "dur": 1.15}
+{"id": "x:milk:1", "text": "I drink milk every day.", "asr": "I drink milk every day.", "ok": true, "dur": 1.47}
+{"id": "x:milk:2", "text": "Cows give us milk.", "asr": "Cows give us milk.", "ok": true, "dur": 1.15}
+{"id": "x:belt:1", "text": "Buckle your seat belt.", "asr": "Buckle your seat belt.", "ok": true, "dur": 1.28}
+{"id": "x:belt:2", "text": "My belt is too tight.", "asr": "My belt is too tight.", "ok": true, "dur": 1.38}
+{"id": "x:melt:1", "text": "Ice will melt in the sun.", "asr": "Ice will melt in the sun.", "ok": true, "dur": 1.34}
+{"id": "x:melt:2", "text": "The snow began to melt.", "asr": "The snow began to melt.", "ok": true, "dur": 1.47}
+{"id": "x:felt:1", "text": "I felt happy today.", "asr": "I felt happy today.", "ok": true, "dur": 1.17}
+{"id": "x:felt:2", "text": "The kitten felt soft.", "asr": "The kitten felt soft.", "ok": true, "dur": 1.28}
+{"id": "x:help:1", "text": "Can you help me?", "asr": "Can you help me?", "ok": true, "dur": 0.96}
+{"id": "x:help:2", "text": "I help my mom cook.", "asr": "I help my mom cook.", "ok": true, "dur": 1.24}
+{"id": "x:gift:1", "text": "I got a gift for my birthday.", "asr": "I got a gift for my birthday.", "ok": true, "dur": 1.61}
+{"id": "x:gift:2", "text": "She wrapped the gift.", "asr": "She wrapped the gift.", "ok": true, "dur": 1.12}
+{"id": "x:lift:1", "text": "Lift the box with two hands.", "asr": "Lift the box with two hands.", "ok": true, "dur": 1.63}
+{"id": "x:lift:2", "text": "Can you lift me up?", "asr": "Can you lift me up?", "ok": true, "dur": 1.15}
+{"id": "x:left:1", "text": "Turn left at the corner.", "asr": "Turn left at the corner.", "ok": true, "dur": 1.3}
+{"id": "x:left:2", "text": "I write with my left hand.", "asr": "I write with my left hand.", "ok": true, "dur": 1.42}
+{"id": "x:soft:1", "text": "The kitten is soft.", "asr": "The kitten is soft.", "ok": true, "dur": 1.11}
+{"id": "x:soft:2", "text": "My pillow is soft.", "asr": "My pillow is soft.", "ok": true, "dur": 1.16}
+{"id": "x:desk:1", "text": "I sit at my desk.", "asr": "I sit at my desk.", "ok": true, "dur": 1.14}
+{"id": "x:desk:2", "text": "The book is on the desk.", "asr": "The book is on the desk.", "ok": true, "dur": 1.24}
+{"id": "x:mask:1", "text": "I wore a mask to the party.", "asr": "I wore a mask to the party.", "ok": true, "dur": 1.52}
+{"id": "x:mask:2", "text": "The mask covers my face.", "asr": "The mask covers my face.", "ok": true, "dur": 1.53}
+{"id": "x:ask:1", "text": "Ask me a question.", "asr": "Ask me a question.", "ok": true, "dur": 1.09}
+{"id": "x:ask:2", "text": "I will ask my mom.", "asr": "I will ask my mom.", "ok": true, "dur": 1.18}
+{"id": "x:kept:1", "text": "I kept the shell I found.", "asr": "I kept the shell I found.", "ok": true, "dur": 1.42}
+{"id": "x:kept:2", "text": "She kept her room clean.", "asr": "She kept her room clean.", "ok": true, "dur": 1.38}
+{"id": "x:next:1", "text": "You are next in line.", "asr": "You are next in line.", "ok": true, "dur": 1.17}
+{"id": "x:next:2", "text": "What comes next?", "asr": "What comes next?", "ok": true, "dur": 1.02}
+{"id": "x:elf:1", "text": "The elf wore a green hat.", "asr": "The elf wore a green hat.", "ok": true, "dur": 1.42}
+{"id": "x:elf:2", "text": "An elf helped make the toys.", "asr": "An elf helped make the toys.", "ok": true, "dur": 1.62}
+{"id": "x:shelf:1", "text": "The book is on the shelf.", "asr": "The book is on the shelf.", "ok": true, "dur": 1.25}
+{"id": "x:shelf:2", "text": "Put the cup back on the shelf.", "asr": "Put the cup back on the shelf.", "ok": true, "dur": 1.5}
+{"id": "x:ring:1", "text": "She wears a gold ring.", "asr": "She wears a gold ring.", "ok": true, "dur": 1.34}
+{"id": "x:ring:2", "text": "I heard the phone ring.", "asr": "I heard the phone ring.", "ok": true, "dur": 1.21}
+{"id": "x:sing:1", "text": "I like to sing songs.", "asr": "I like to sing songs.", "ok": true, "dur": 1.34}
+{"id": "x:sing:2", "text": "Birds sing in the morning.", "asr": "Birds sing in the morning.", "ok": true, "dur": 1.33}
+{"id": "x:king:1", "text": "The king wears a crown.", "asr": "The king wears a crown.", "ok": true, "dur": 1.26}
+{"id": "x:king:2", "text": "The king has a big castle.", "asr": "The king has a big castle.", "ok": true, "dur": 1.53}
+{"id": "x:wing:1", "text": "The bird hurt its wing.", "asr": "The bird heard its wing.", "ok": true, "dur": 1.29}
+{"id": "x:wing:2", "text": "A plane has more than one wing.", "asr": "A plane has more than one wing.", "ok": true, "dur": 1.74}
+{"id": "x:thing:1", "text": "What is that thing?", "asr": "What is that thing?", "ok": true, "dur": 1.01}
+{"id": "x:thing:2", "text": "My favorite thing is my bike.", "asr": "My favorite thing is my bike.", "ok": true, "dur": 1.58}
+{"id": "x:bring:1", "text": "Bring your coat.", "asr": "Bring your coat.", "ok": true, "dur": 0.89}
+{"id": "x:bring:2", "text": "I will bring a snack.", "asr": "I will bring a snack.", "ok": true, "dur": 1.1}
+{"id": "x:swing:1", "text": "I swing at the park.", "asr": "I swing at the park.", "ok": true, "dur": 1.14}
+{"id": "x:swing:2", "text": "Push me on the swing.", "asr": "Push me on the swing.", "ok": true, "dur": 1.12}
+{"id": "x:sting:1", "text": "Bees can sting.", "asr": "Bees can sting.", "ok": true, "dur": 0.98}
+{"id": "x:sting:2", "text": "The sting hurt my arm.", "asr": "The sting hurt my arm.", "ok": true, "dur": 1.25}
+{"id": "x:song:1", "text": "Sing me a song.", "asr": "Sing me a song.", "ok": true, "dur": 0.92}
+{"id": "x:song:2", "text": "I know that song.", "asr": "I know that song.", "ok": true, "dur": 1.01}
+{"id": "x:long:1", "text": "A snake is long.", "asr": "A snake is long.", "ok": true, "dur": 1.04}
+{"id": "x:long:2", "text": "We waited a long time.", "asr": "We waited a long time.", "ok": true, "dur": 1.29}
+{"id": "x:strong:1", "text": "The ox is strong.", "asr": "The ox is strong.", "ok": true, "dur": 1.07}
+{"id": "x:strong:2", "text": "I am strong like a bear.", "asr": "I am strong like a bear.", "ok": true, "dur": 1.29}
+{"id": "x:hang:1", "text": "Hang up your coat.", "asr": "Hang up your coat.", "ok": true, "dur": 0.98}
+{"id": "x:hang:2", "text": "Monkeys hang from trees.", "asr": "Monkeys hang from trees.", "ok": true, "dur": 1.51}
+{"id": "x:bang:1", "text": "The door shut with a bang.", "asr": "The door shut with a bang.", "ok": true, "dur": 1.35}
+{"id": "x:bang:2", "text": "I bang on the drum.", "asr": "I bang on the drum.", "ok": true, "dur": 1.08}
+{"id": "x:sang:1", "text": "She sang a happy song.", "asr": "She sang a happy song.", "ok": true, "dur": 1.28}
+{"id": "x:sang:2", "text": "We sang to the baby.", "asr": "We sang to the baby.", "ok": true, "dur": 1.17}
+{"id": "x:rang:1", "text": "The bell rang at noon.", "asr": "The bell rang at noon.", "ok": true, "dur": 1.18}
+{"id": "x:rang:2", "text": "The phone rang two times.", "asr": "The phone rang two times.", "ok": true, "dur": 1.56}
+{"id": "x:lung:1", "text": "A lung helps you breathe.", "asr": "A lung helps you breathe.", "ok": true, "dur": 1.35}
+{"id": "x:lung:2", "text": "Air fills each lung.", "asr": "Air fills each lung.", "ok": true, "dur": 1.22}
+{"id": "x:hung:1", "text": "I hung my coat on the hook.", "asr": "I hung my coat on the hook.", "ok": true, "dur": 1.46}
+{"id": "x:hung:2", "text": "The bat hung upside down.", "asr": "The bat hung upside down.", "ok": true, "dur": 1.45}
+{"id": "x:sung:1", "text": "We have sung this song before.", "asr": "We have sung this song before.", "ok": true, "dur": 1.48}
+{"id": "x:sung:2", "text": "The song was sung by the kids.", "asr": "The song was sung by the kids.", "ok": true, "dur": 1.5}
+{"id": "x:pink:1", "text": "The pig is pink.", "asr": "The pig is pink.", "ok": true, "dur": 1.07}
+{"id": "x:pink:2", "text": "I have a pink balloon.", "asr": "I have a pink balloon.", "ok": true, "dur": 1.28}
+{"id": "x:sink:1", "text": "Wash your hands in the sink.", "asr": "Wash your hands in the sink.", "ok": true, "dur": 1.42}
+{"id": "x:sink:2", "text": "A rock will sink in water.", "asr": "A rock will sink in water.", "ok": true, "dur": 1.46}
+{"id": "x:wink:1", "text": "I can wink one eye.", "asr": "I can wink one eye.", "ok": true, "dur": 1.09}
+{"id": "x:wink:2", "text": "She gave me a wink.", "asr": "She gave me a wink.", "ok": true, "dur": 1.17}
+{"id": "x:link:1", "text": "A chain has more than one link.", "asr": "A chain has more than one link.", "ok": true, "dur": 1.7}
+{"id": "x:link:2", "text": "Link your arm with mine.", "asr": "Link your arm with mine.", "ok": true, "dur": 1.35}
+{"id": "x:think:1", "text": "I think it will rain.", "asr": "I think it will rain.", "ok": true, "dur": 1.11}
+{"id": "x:think:2", "text": "Let me think about it.", "asr": "Let me think about it.", "ok": true, "dur": 1.16}
+{"id": "x:drink:1", "text": "I drink water.", "asr": "I drink water.", "ok": true, "dur": 0.96}
+{"id": "x:drink:2", "text": "May I have a drink?", "asr": "May I have a drink?", "ok": true, "dur": 1.05}
+{"id": "x:bank:1", "text": "We keep money in the bank.", "asr": "We keep money in the bank.", "ok": true, "dur": 1.36}
+{"id": "x:bank:2", "text": "I have a piggy bank.", "asr": "I have a piggy bank.", "ok": true, "dur": 1.19}
+{"id": "x:tank:1", "text": "The fish swim in the tank.", "asr": "The fish swim in the tank.", "ok": true, "dur": 1.3}
+{"id": "x:tank:2", "text": "The tank is full of water.", "asr": "The tank is full of water.", "ok": true, "dur": 1.43}
+{"id": "x:thank:1", "text": "Thank you for the gift.", "asr": "Thank you for the gift.", "ok": true, "dur": 1.2}
+{"id": "x:thank:2", "text": "I want to thank my teacher.", "asr": "I want to thank my teacher.", "ok": true, "dur": 1.42}
+{"id": "x:honk:1", "text": "Geese honk as they fly.", "asr": "Geese honk as they fly.", "ok": true, "dur": 1.42}
+{"id": "x:honk:2", "text": "The cars honk their horns.", "asr": "The cars honk their horns.", "ok": true, "dur": 1.45}
+{"id": "x:junk:1", "text": "The box is full of junk.", "asr": "The box is full of junk.", "ok": true, "dur": 1.4}
+{"id": "x:junk:2", "text": "Throw away the junk.", "asr": "Throw away the junk.", "ok": true, "dur": 1.15}
+{"id": "x:bunk:1", "text": "I sleep on the top bunk.", "asr": "I sleep on the top bunk.", "ok": true, "dur": 1.42}
+{"id": "x:bunk:2", "text": "We have bunk beds.", "asr": "We have bunk beds.", "ok": true, "dur": 1.21}
+{"id": "x:skunk:1", "text": "A skunk is black and white.", "asr": "A skunk is black and white.", "ok": true, "dur": 1.54}
+{"id": "x:skunk:2", "text": "The skunk made a bad smell.", "asr": "The skunk made a bad smell.", "ok": true, "dur": 1.47}
+{"id": "x:trunk:1", "text": "An elephant has a long trunk.", "asr": "An elephant has a long trunk.", "ok": true, "dur": 1.71}
+{"id": "x:trunk:2", "text": "The tree trunk is thick.", "asr": "The tree trunk is thick.", "ok": true, "dur": 1.29}
+{"id": "x:cake:1", "text": "I ate a slice of cake.", "asr": "I ate a slice of cake.", "ok": true, "dur": 1.31}
+{"id": "x:cake:2", "text": "The cake has candles.", "asr": "The cake has candles.", "ok": true, "dur": 1.23}
+{"id": "x:bake:1", "text": "We bake cookies.", "asr": "We bake cookies.", "ok": true, "dur": 1.02}
+{"id": "x:bake:2", "text": "I help bake bread.", "asr": "I help bake bread.", "ok": true, "dur": 1.16}
+{"id": "x:make:1", "text": "I make my bed.", "asr": "I make my bed.", "ok": true, "dur": 0.99}
+{"id": "x:make:2", "text": "Let's make a card.", "asr": "Let's make a card.", "ok": true, "dur": 1.11}
+{"id": "x:take:1", "text": "Take my hand.", "asr": "Take my hand.", "ok": true, "dur": 0.94}
+{"id": "x:take:2", "text": "I take the bus to school.", "asr": "I take the bus to school.", "ok": true, "dur": 1.39}
+{"id": "x:wake:1", "text": "I wake up early.", "asr": "I wake up early.", "ok": true, "dur": 1.06}
+{"id": "x:wake:2", "text": "Do not wake the baby.", "asr": "Do not wake the baby.", "ok": true, "dur": 1.21}
+{"id": "x:rake:1", "text": "Rake the leaves in the yard.", "asr": "Rake the leaves in the yard.", "ok": true, "dur": 1.43}
+{"id": "x:rake:2", "text": "The rake is in the shed.", "asr": "The rake is in the shed.", "ok": true, "dur": 1.19}
+{"id": "x:lake:1", "text": "We swim in the lake.", "asr": "We swim in the lake.", "ok": true, "dur": 1.13}
+{"id": "x:lake:2", "text": "Ducks float on the lake.", "asr": "Ducks float on the lake.", "ok": true, "dur": 1.25}
+{"id": "x:snake:1", "text": "The snake slid in the grass.", "asr": "The snakes lit in the grass.", "ok": false, "dur": 1.56}
+{"id": "x:snake:2", "text": "A snake has no legs.", "asr": "A snake has no legs.", "ok": true, "dur": 1.35}
+{"id": "x:shake:1", "text": "Shake the bottle.", "asr": "Shake the bottle.", "ok": true, "dur": 0.9}
+{"id": "x:shake:2", "text": "I shake hands with my friend.", "asr": "I shake hands with my friend.", "ok": true, "dur": 1.48}
+{"id": "x:game:1", "text": "Let's play a game.", "asr": "Let's play a game.", "ok": true, "dur": 1.1}
+{"id": "x:game:2", "text": "We won the game.", "asr": "We won the game.", "ok": true, "dur": 0.9}
+{"id": "x:name:1", "text": "My name starts with a letter.", "asr": "My name starts with a letter.", "ok": true, "dur": 1.5}
+{"id": "x:name:2", "text": "What is your name?", "asr": "What is your name?", "ok": true, "dur": 0.85}
+{"id": "x:same:1", "text": "We have the same hat.", "asr": "We have the same hat.", "ok": true, "dur": 1.15}
+{"id": "x:same:2", "text": "The twins look the same.", "asr": "The twins look the same.", "ok": true, "dur": 1.35}
+{"id": "x:came:1", "text": "My friend came to play.", "asr": "My friend came to play.", "ok": true, "dur": 1.26}
+{"id": "x:came:2", "text": "The dog came when I called.", "asr": "The dog came when I called.", "ok": true, "dur": 1.47}
+{"id": "x:gate:1", "text": "Shut the gate behind you.", "asr": "Shut the gate behind you.", "ok": true, "dur": 1.33}
+{"id": "x:gate:2", "text": "The gate is open.", "asr": "The gate is open.", "ok": true, "dur": 1.11}
+{"id": "x:late:1", "text": "We were late for school.", "asr": "We were late for school.", "ok": true, "dur": 1.16}
+{"id": "x:late:2", "text": "It is late and time for bed.", "asr": "It is late and time for bed.", "ok": true, "dur": 1.66}
+{"id": "x:date:1", "text": "What is the date today?", "asr": "What is the date today?", "ok": true, "dur": 1.17}
+{"id": "x:date:2", "text": "A date is a sweet fruit.", "asr": "A date is a sweet fruit.", "ok": true, "dur": 1.47}
+{"id": "x:plate:1", "text": "Put the food on a plate.", "asr": "Put the food on a plate.", "ok": true, "dur": 1.27}
+{"id": "x:plate:2", "text": "My plate is clean.", "asr": "My plate is clean.", "ok": true, "dur": 1.1}
+{"id": "x:skate:1", "text": "I skate on the ice.", "asr": "I skate on the ice.", "ok": true, "dur": 1.15}
+{"id": "x:skate:2", "text": "I lost one skate.", "asr": "I lost one skate.", "ok": true, "dur": 1.17}
+{"id": "x:tape:1", "text": "Tape the paper to the wall.", "asr": "Tape the paper to the wall.", "ok": true, "dur": 1.35}
+{"id": "x:tape:2", "text": "I need more tape.", "asr": "I need more tape.", "ok": true, "dur": 1.03}
+{"id": "x:cape:1", "text": "The hero wears a cape.", "asr": "The hero wears a cape.", "ok": true, "dur": 1.33}
+{"id": "x:cape:2", "text": "My cape is red.", "asr": "My cape is red.", "ok": true, "dur": 1.04}
+{"id": "x:grape:1", "text": "I ate a green grape.", "asr": "I ate a green grape.", "ok": true, "dur": 1.2}
+{"id": "x:grape:2", "text": "A grape is small and sweet.", "asr": "A grape is small and sweet.", "ok": true, "dur": 1.53}
+{"id": "x:shape:1", "text": "A circle is a round shape.", "asr": "A circle is a round shape.", "ok": true, "dur": 1.51}
+{"id": "x:shape:2", "text": "What shape is the window?", "asr": "What shape is the window?", "ok": true, "dur": 1.4}
+{"id": "x:wave:1", "text": "Wave goodbye.", "asr": "Wave goodbye.", "ok": true, "dur": 0.99}
+{"id": "x:wave:2", "text": "A big wave hit the beach.", "asr": "A big wave hit the beach.", "ok": true, "dur": 1.53}
+{"id": "x:cave:1", "text": "The bear sleeps in a cave.", "asr": "The bear sleeps in a cave.", "ok": true, "dur": 1.4}
+{"id": "x:cave:2", "text": "It is dark in the cave.", "asr": "It is dark in the cave.", "ok": true, "dur": 1.33}
+{"id": "x:gave:1", "text": "I gave my mom a hug.", "asr": "I gave my mom a hug.", "ok": true, "dur": 1.28}
+{"id": "x:gave:2", "text": "She gave me a book.", "asr": "She gave me a book.", "ok": true, "dur": 1.09}
+{"id": "x:save:1", "text": "Save some cake for me.", "asr": "Save some cake for me.", "ok": true, "dur": 1.24}
+{"id": "x:save:2", "text": "I save my coins in a jar.", "asr": "I save my coins in a jar.", "ok": true, "dur": 1.52}
+{"id": "x:brave:1", "text": "The brave girl climbed the tree.", "asr": "The brave girl climbed the tree.", "ok": true, "dur": 1.61}
+{"id": "x:brave:2", "text": "Be brave at the doctor.", "asr": "Be brave at the doctor.", "ok": true, "dur": 1.3}
+{"id": "x:made:1", "text": "I made a card for you.", "asr": "I made a card for you.", "ok": true, "dur": 1.15}
+{"id": "x:made:2", "text": "We made a fort.", "asr": "We made a fort.", "ok": true, "dur": 0.96}
+{"id": "x:shade:1", "text": "We sat in the shade.", "asr": "We sat in the shade.", "ok": true, "dur": 1.11}
+{"id": "x:shade:2", "text": "The tree gives shade.", "asr": "The tree gives shade.", "ok": true, "dur": 1.12}
+{"id": "x:safe:1", "text": "We are safe at home.", "asr": "We are safe at home.", "ok": true, "dur": 1.12}
+{"id": "x:safe:2", "text": "Keep the money in the safe.", "asr": "Keep the money in the safe.", "ok": true, "dur": 1.42}
+{"id": "x:whale:1", "text": "The whale swims in the sea.", "asr": "The whale swims in the sea.", "ok": true, "dur": 1.37}
+{"id": "x:whale:2", "text": "A whale is very big.", "asr": "A whale is very big.", "ok": true, "dur": 1.35}
+{"id": "x:plane:1", "text": "The plane flies in the sky.", "asr": "The plane flies in the sky.", "ok": true, "dur": 1.51}
+{"id": "x:plane:2", "text": "We rode on a plane.", "asr": "We rode on a plane.", "ok": true, "dur": 1.13}
+{"id": "x:cane:1", "text": "Grandpa walks with a cane.", "asr": "Grandpa walks with a cane.", "ok": true, "dur": 1.51}
+{"id": "x:cane:2", "text": "I ate a candy cane.", "asr": "I ate a candy cane.", "ok": true, "dur": 1.27}
+{"id": "x:mane:1", "text": "The lion has a big mane.", "asr": "The lion has a big mane.", "ok": true, "dur": 1.5}
+{"id": "x:mane:2", "text": "I brush the horse's mane.", "asr": "I brush the horse's mane.", "ok": true, "dur": 1.5}
+{"id": "x:vase:1", "text": "Put the flowers in a vase.", "asr": "Put the flowers in a vase.", "ok": true, "dur": 1.45}
+{"id": "x:vase:2", "text": "The vase is on the table.", "asr": "The vase is on the table.", "ok": true, "dur": 1.44}
+{"id": "x:chase:1", "text": "Dogs chase cats.", "asr": "Dogs chase cats.", "ok": true, "dur": 1.22}
+{"id": "x:chase:2", "text": "I chase the ball.", "asr": "I chase the ball.", "ok": true, "dur": 1.0}
+{"id": "x:bike:1", "text": "I ride my bike.", "asr": "I ride my bike.", "ok": true, "dur": 1.01}
+{"id": "x:bike:2", "text": "My bike has two wheels.", "asr": "My bike has two wheels.", "ok": true, "dur": 1.42}
+{"id": "x:like:1", "text": "I like ice cream.", "asr": "I like ice cream.", "ok": true, "dur": 1.06}
+{"id": "x:like:2", "text": "Do you like dogs?", "asr": "Do you like dogs?", "ok": true, "dur": 1.02}
+{"id": "x:hike:1", "text": "We hike up the hill.", "asr": "We hike up the hill.", "ok": true, "dur": 1.06}
+{"id": "x:hike:2", "text": "The hike was long.", "asr": "The hike was long.", "ok": true, "dur": 1.01}
+{"id": "x:kite:1", "text": "Fly a kite in the sky.", "asr": "Fly a kite in the sky.", "ok": true, "dur": 1.28}
+{"id": "x:kite:2", "text": "My kite has a long tail.", "asr": "My kite has a long tail.", "ok": true, "dur": 1.46}
+{"id": "x:bite:1", "text": "Take a bite of the apple.", "asr": "Take a bite of the apple.", "ok": true, "dur": 1.26}
+{"id": "x:bite:2", "text": "The dog will not bite.", "asr": "The dog will not bite.", "ok": true, "dur": 1.24}
+{"id": "x:white:1", "text": "Snow is white.", "asr": "Snow is white.", "ok": true, "dur": 0.95}
+{"id": "x:white:2", "text": "I have a white cat.", "asr": "I have a white cat.", "ok": true, "dur": 1.12}
+{"id": "x:time:1", "text": "What time is it?", "asr": "What time is it?", "ok": true, "dur": 0.95}
+{"id": "x:time:2", "text": "It is time for lunch.", "asr": "It is time for lunch.", "ok": true, "dur": 1.24}
+{"id": "x:lime:1", "text": "A lime is green and sour.", "asr": "A lime is green and sour.", "ok": true, "dur": 1.47}
+{"id": "x:lime:2", "text": "Squeeze the lime into the water.", "asr": "Squeeze the lime into the water.", "ok": true, "dur": 1.69}
+{"id": "x:dime:1", "text": "A dime is a small coin.", "asr": "A dime is a small coin.", "ok": true, "dur": 1.4}
+{"id": "x:dime:2", "text": "I found a dime on the ground.", "asr": "I found a dime on the ground.", "ok": true, "dur": 1.52}
+{"id": "x:five:1", "text": "I have five fingers on my hand.", "asr": "I have five fingers on my hand.", "ok": true, "dur": 1.82}
+{"id": "x:five:2", "text": "My brother is five years old.", "asr": "My brother is five years old.", "ok": true, "dur": 1.76}
+{"id": "x:dive:1", "text": "I dive into the pool.", "asr": "I dive into the pool.", "ok": true, "dur": 1.26}
+{"id": "x:dive:2", "text": "Ducks dive for food.", "asr": "Ducks dive for food.", "ok": true, "dur": 1.27}
+{"id": "x:drive:1", "text": "Mom can drive the car.", "asr": "Mom can drive the car.", "ok": true, "dur": 1.39}
+{"id": "x:drive:2", "text": "We drive to the store.", "asr": "We drive to the store.", "ok": true, "dur": 1.19}
+{"id": "x:hive:1", "text": "Bees make honey in a hive.", "asr": "Bees make honey in a hive.", "ok": true, "dur": 1.44}
+{"id": "x:hive:2", "text": "The hive is full of honey.", "asr": "The hive is full of honey.", "ok": true, "dur": 1.36}
+{"id": "x:nine:1", "text": "I have nine stickers.", "asr": "I have nine stickers.", "ok": true, "dur": 1.27}
+{"id": "x:nine:2", "text": "Count to nine.", "asr": "count to 9", "ok": false, "dur": 0.82}
+{"id": "x:line:1", "text": "Stand in a line.", "asr": "Stand in a line.", "ok": true, "dur": 0.98}
+{"id": "x:line:2", "text": "Draw a line on the paper.", "asr": "Draw a line on the paper.", "ok": true, "dur": 1.45}
+{"id": "x:fine:1", "text": "I feel fine today.", "asr": "I feel fine today.", "ok": true, "dur": 1.22}
+{"id": "x:fine:2", "text": "It is a fine day for a walk.", "asr": "It is a fine day for a walk.", "ok": true, "dur": 1.65}
+{"id": "x:mine:1", "text": "That toy is mine.", "asr": "That toy is mine.", "ok": true, "dur": 1.1}
+{"id": "x:mine:2", "text": "The red cup is mine.", "asr": "The red cup is mine.", "ok": true, "dur": 1.26}
+{"id": "x:pine:1", "text": "A pine tree stays green.", "asr": "A pine tree stays green.", "ok": true, "dur": 1.52}
+{"id": "x:pine:2", "text": "I smell the pine trees.", "asr": "I smell the pine trees.", "ok": true, "dur": 1.43}
+{"id": "x:shine:1", "text": "The stars shine at night.", "asr": "The stars shine at night.", "ok": true, "dur": 1.36}
+{"id": "x:shine:2", "text": "I shine my shoes.", "asr": "I shine my shoes.", "ok": true, "dur": 1.07}
+{"id": "x:vine:1", "text": "Grapes grow on a vine.", "asr": "Grapes grow on a vine.", "ok": true, "dur": 1.3}
+{"id": "x:vine:2", "text": "The vine climbs up the wall.", "asr": "The vine climbs up the wall.", "ok": true, "dur": 1.45}
+{"id": "x:hide:1", "text": "I hide behind the door.", "asr": "I hide behind the door.", "ok": true, "dur": 1.31}
+{"id": "x:hide:2", "text": "Let's hide the gift.", "asr": "Let's hide the gift.", "ok": true, "dur": 1.15}
+{"id": "x:ride:1", "text": "I ride the bus.", "asr": "I ride the bus.", "ok": true, "dur": 1.0}
+{"id": "x:ride:2", "text": "Can I ride the pony?", "asr": "Can I ride the pony?", "ok": true, "dur": 1.18}
+{"id": "x:side:1", "text": "Stand by my side.", "asr": "Stand by my side.", "ok": true, "dur": 1.22}
+{"id": "x:side:2", "text": "Turn the paper to the other side.", "asr": "Turn the paper to the other side.", "ok": true, "dur": 1.68}
+{"id": "x:wide:1", "text": "The river is wide.", "asr": "The river is wide.", "ok": true, "dur": 1.11}
+{"id": "x:wide:2", "text": "Open your mouth wide.", "asr": "Open your mouth wide.", "ok": true, "dur": 1.23}
+{"id": "x:slide:1", "text": "I go down the slide.", "asr": "I go down the slide.", "ok": true, "dur": 1.24}
+{"id": "x:slide:2", "text": "We slide on the ice.", "asr": "We slide on the ice.", "ok": true, "dur": 1.23}
+{"id": "x:pipe:1", "text": "Water flows in a pipe.", "asr": "Water flows in a pipe.", "ok": true, "dur": 1.44}
+{"id": "x:pipe:2", "text": "The pipe is leaking.", "asr": "The pipe is leaking.", "ok": true, "dur": 1.1}
+{"id": "x:ripe:1", "text": "The banana is ripe.", "asr": "The banana is ripe.", "ok": true, "dur": 1.14}
+{"id": "x:ripe:2", "text": "A ripe peach is sweet.", "asr": "A ripe peach is sweet.", "ok": true, "dur": 1.27}
+{"id": "x:wipe:1", "text": "Wipe your face.", "asr": "Wipe your face.", "ok": true, "dur": 0.97}
+{"id": "x:wipe:2", "text": "I wipe the table clean.", "asr": "I wipe the table clean.", "ok": true, "dur": 1.36}
+{"id": "x:mile:1", "text": "We walked one mile.", "asr": "We walked one mile.", "ok": true, "dur": 1.11}
+{"id": "x:mile:2", "text": "The store is a mile away.", "asr": "The store is a mile away.", "ok": true, "dur": 1.38}
+{"id": "x:smile:1", "text": "You have a nice smile.", "asr": "You have a nice smile.", "ok": true, "dur": 1.19}
+{"id": "x:smile:2", "text": "I smile when I am happy.", "asr": "I smile when I am happy.", "ok": true, "dur": 1.47}
+{"id": "x:pile:1", "text": "I jumped in a pile of leaves.", "asr": "I jumped in a pile of leaves.", "ok": true, "dur": 1.61}
+{"id": "x:pile:2", "text": "Put the books in a pile.", "asr": "Put the books in a pile.", "ok": true, "dur": 1.23}
+{"id": "x:size:1", "text": "What size are your shoes?", "asr": "What size are your shoes?", "ok": true, "dur": 1.25}
+{"id": "x:size:2", "text": "The shirt is my size.", "asr": "The shirt is my size.", "ok": true, "dur": 1.32}
+{"id": "x:prize:1", "text": "I won a prize.", "asr": "I won a prize.", "ok": true, "dur": 1.0}
+{"id": "x:prize:2", "text": "The prize is a gold star.", "asr": "The prize is a gold star.", "ok": true, "dur": 1.49}
+{"id": "x:life:1", "text": "A cat has a good life.", "asr": "A cat has a good life.", "ok": true, "dur": 1.36}
+{"id": "x:life:2", "text": "I love my life.", "asr": "I love my life.", "ok": true, "dur": 1.09}
+{"id": "x:home:1", "text": "I am going home.", "asr": "I am going home.", "ok": true, "dur": 1.02}
+{"id": "x:home:2", "text": "My home is warm and cozy.", "asr": "My home is warm and cozy.", "ok": true, "dur": 1.58}
+{"id": "x:bone:1", "text": "The dog has a bone.", "asr": "The dog has a bone.", "ok": true, "dur": 1.15}
+{"id": "x:bone:2", "text": "I broke a bone in my arm.", "asr": "I broke a bone in my arm.", "ok": true, "dur": 1.34}
+{"id": "x:cone:1", "text": "I ate an ice cream cone.", "asr": "I ate an ice cream cone.", "ok": true, "dur": 1.47}
+{"id": "x:cone:2", "text": "The cone is orange.", "asr": "The cone is orange.", "ok": true, "dur": 1.22}
+{"id": "x:stone:1", "text": "I threw a stone in the lake.", "asr": "I threw a stone in the lake.", "ok": true, "dur": 1.4}
+{"id": "x:stone:2", "text": "The wall is made of stone.", "asr": "The wall is made of stone.", "ok": true, "dur": 1.41}
+{"id": "x:rope:1", "text": "We jump rope at recess.", "asr": "We jump rope at recess.", "ok": true, "dur": 1.47}
+{"id": "x:rope:2", "text": "Tie the rope to the tree.", "asr": "Tie the rope to the tree.", "ok": true, "dur": 1.28}
+{"id": "x:hope:1", "text": "I hope you feel better.", "asr": "I hope you feel better.", "ok": true, "dur": 1.29}
+{"id": "x:hope:2", "text": "I hope it snows.", "asr": "I hope it snows.", "ok": true, "dur": 1.03}
+{"id": "x:nose:1", "text": "I smell with my nose.", "asr": "I smell with my nose.", "ok": true, "dur": 1.36}
+{"id": "x:nose:2", "text": "The clown has a red nose.", "asr": "The clown has a red nose.", "ok": true, "dur": 1.58}
+{"id": "x:rose:1", "text": "A rose smells sweet.", "asr": "A rose smells sweet.", "ok": true, "dur": 1.25}
+{"id": "x:rose:2", "text": "She gave me a red rose.", "asr": "She gave me a red rose.", "ok": true, "dur": 1.41}
+{"id": "x:hose:1", "text": "Water the plants with the hose.", "asr": "Water the plants with the hose.", "ok": true, "dur": 1.63}
+{"id": "x:hose:2", "text": "The hose is long and green.", "asr": "The hose is long and green.", "ok": true, "dur": 1.56}
+{"id": "x:those:1", "text": "Those shoes are mine.", "asr": "Those shoes are mine.", "ok": true, "dur": 1.12}
+{"id": "x:those:2", "text": "Look at those birds.", "asr": "Look at those birds.", "ok": true, "dur": 1.13}
+{"id": "x:hole:1", "text": "The dog dug a hole.", "asr": "The dog dug a hole.", "ok": true, "dur": 1.11}
+{"id": "x:hole:2", "text": "My sock has a hole.", "asr": "My sock has a hole.", "ok": true, "dur": 1.15}
+{"id": "x:pole:1", "text": "The flag is on a pole.", "asr": "The flag is on a pole.", "ok": true, "dur": 1.35}
+{"id": "x:pole:2", "text": "I slide down the pole.", "asr": "I slide down the pole.", "ok": true, "dur": 1.26}
+{"id": "x:mole:1", "text": "A mole digs under the ground.", "asr": "A mole digs under the ground.", "ok": true, "dur": 1.64}
+{"id": "x:mole:2", "text": "The mole has tiny eyes.", "asr": "The mole has tiny eyes.", "ok": true, "dur": 1.45}
+{"id": "x:note:1", "text": "I wrote a note to my mom.", "asr": "I wrote a note to my mom.", "ok": true, "dur": 1.4}
+{"id": "x:note:2", "text": "She left a note on the door.", "asr": "She left a note on the door.", "ok": true, "dur": 1.48}
+{"id": "x:vote:1", "text": "We vote for class leader.", "asr": "We vote for class leader.", "ok": true, "dur": 1.42}
+{"id": "x:vote:2", "text": "I vote for pizza.", "asr": "I vote for pizza.", "ok": true, "dur": 1.16}
+{"id": "x:joke:1", "text": "Tell me a funny joke.", "asr": "Tell me a funny joke.", "ok": true, "dur": 1.22}
+{"id": "x:joke:2", "text": "The joke made me laugh.", "asr": "The joke made me laugh.", "ok": true, "dur": 1.26}
+{"id": "x:woke:1", "text": "I woke up early.", "asr": "I woke up early.", "ok": true, "dur": 1.07}
+{"id": "x:woke:2", "text": "The noise woke the baby.", "asr": "The noise woke the baby.", "ok": true, "dur": 1.38}
+{"id": "x:smoke:1", "text": "Smoke came from the fire.", "asr": "Smoke came from the fire.", "ok": true, "dur": 1.41}
+{"id": "x:smoke:2", "text": "I smell smoke.", "asr": "I smell smoke.", "ok": true, "dur": 0.99}
+{"id": "x:broke:1", "text": "I broke my crayon.", "asr": "I broke my crayon.", "ok": true, "dur": 1.24}
+{"id": "x:broke:2", "text": "The cup fell and broke.", "asr": "The cup fell and broke.", "ok": true, "dur": 1.27}
+{"id": "x:poke:1", "text": "Do not poke your brother.", "asr": "Do not poke your brother.", "ok": true, "dur": 1.23}
+{"id": "x:poke:2", "text": "I poke the dough.", "asr": "I poke the dough.", "ok": true, "dur": 0.98}
+{"id": "x:robe:1", "text": "I wear a robe after my bath.", "asr": "I wear a robe after my bath.", "ok": true, "dur": 1.78}
+{"id": "x:robe:2", "text": "The king has a red robe.", "asr": "The king has a red robe.", "ok": true, "dur": 1.44}
+{"id": "x:globe:1", "text": "A globe shows the world.", "asr": "A globe shows the world.", "ok": true, "dur": 1.45}
+{"id": "x:globe:2", "text": "Spin the globe.", "asr": "Spin the globe.", "ok": true, "dur": 0.99}
+{"id": "x:rode:1", "text": "I rode my bike.", "asr": "I rode my bike.", "ok": true, "dur": 1.01}
+{"id": "x:rode:2", "text": "We rode the bus.", "asr": "We rode the bus.", "ok": true, "dur": 0.98}
+{"id": "x:drove:1", "text": "Dad drove us to school.", "asr": "Dad drove us to school.", "ok": true, "dur": 1.31}
+{"id": "x:drove:2", "text": "We drove to the beach.", "asr": "We drove to the beach.", "ok": true, "dur": 1.23}
+{"id": "x:stove:1", "text": "The pot is on the stove.", "asr": "The pot is on the stove.", "ok": true, "dur": 1.39}
+{"id": "x:stove:2", "text": "Do not touch the hot stove.", "asr": "Do not touch the hot stove.", "ok": true, "dur": 1.49}
+{"id": "x:froze:1", "text": "The lake froze in winter.", "asr": "The lake froze in winter.", "ok": true, "dur": 1.4}
+{"id": "x:froze:2", "text": "My fingers froze in the snow.", "asr": "My fingers froze in the snow.", "ok": true, "dur": 1.57}
+{"id": "x:cube:1", "text": "An ice cube is cold.", "asr": "An ice cube is cold.", "ok": true, "dur": 1.32}
+{"id": "x:cube:2", "text": "A cube has six sides.", "asr": "A cube has six sides.", "ok": true, "dur": 1.42}
+{"id": "x:cute:1", "text": "The puppy is so cute.", "asr": "The puppy is so cute.", "ok": true, "dur": 1.26}
+{"id": "x:cute:2", "text": "What a cute baby.", "asr": "What a cute baby.", "ok": true, "dur": 1.03}
+{"id": "x:mule:1", "text": "A mule can carry a heavy load.", "asr": "A mule can carry a heavy load.", "ok": true, "dur": 1.77}
+{"id": "x:mule:2", "text": "The mule ate some hay.", "asr": "The mule ate some hay.", "ok": true, "dur": 1.22}
+{"id": "x:tube:1", "text": "Squeeze the tube of toothpaste.", "asr": "Squeeze the tube of toothpaste.", "ok": true, "dur": 1.66}
+{"id": "x:tube:2", "text": "We float down the river on a tube.", "asr": "We float down the river on a tube.", "ok": true, "dur": 1.74}
+{"id": "x:rule:1", "text": "Follow the rule.", "asr": "Follow the rule.", "ok": true, "dur": 0.86}
+{"id": "x:rule:2", "text": "The rule is to share.", "asr": "The role is to share.", "ok": false, "dur": 1.14}
+{"id": "x:tune:1", "text": "I hum a happy tune.", "asr": "I hum a happy tune.", "ok": true, "dur": 1.25}
+{"id": "x:tune:2", "text": "She played a tune on the piano.", "asr": "She played a tune on the piano.", "ok": true, "dur": 1.6}
+{"id": "x:flute:1", "text": "I play the flute.", "asr": "I play the flute.", "ok": true, "dur": 1.03}
+{"id": "x:flute:2", "text": "The flute makes a sweet sound.", "asr": "The flute makes a sweet sound.", "ok": true, "dur": 1.45}
+{"id": "x:mute:1", "text": "Press mute on the phone.", "asr": "Press Mute on the phone.", "ok": true, "dur": 1.27}
+{"id": "x:mute:2", "text": "Put the television on mute.", "asr": "Put the television on mute.", "ok": true, "dur": 1.52}
+{"id": "x:rude:1", "text": "It is rude to shout.", "asr": "It is rude to shout.", "ok": true, "dur": 1.15}
+{"id": "x:rude:2", "text": "Do not be rude to others.", "asr": "Do not be rude to others.", "ok": true, "dur": 1.4}
+{"id": "x:bee:1", "text": "A bee makes honey.", "asr": "A bee makes honey.", "ok": true, "dur": 1.02}
+{"id": "x:bee:2", "text": "The bee landed on a flower.", "asr": "The bee landed on a flower.", "ok": true, "dur": 1.49}
+{"id": "x:see:1", "text": "I see a bird.", "asr": "I see a bird.", "ok": true, "dur": 0.91}
+{"id": "x:see:2", "text": "Can you see the moon?", "asr": "Can you see the moon?", "ok": true, "dur": 1.09}
+{"id": "x:tree:1", "text": "I climb the tree.", "asr": "I climb the tree.", "ok": true, "dur": 1.01}
+{"id": "x:tree:2", "text": "The tree has green leaves.", "asr": "The tree has green leaves.", "ok": true, "dur": 1.45}
+{"id": "x:free:1", "text": "The bird is free to fly.", "asr": "The bird is free to fly.", "ok": true, "dur": 1.36}
+{"id": "x:free:2", "text": "The balloons are free today.", "asr": "The balloons are free today.", "ok": true, "dur": 1.35}
+{"id": "x:three:1", "text": "I have three cats.", "asr": "I have three cats.", "ok": true, "dur": 1.14}
+{"id": "x:three:2", "text": "Count to three.", "asr": "Count to three.", "ok": true, "dur": 0.89}
+{"id": "x:feet:1", "text": "I have two feet.", "asr": "I have two feet.", "ok": true, "dur": 1.04}
+{"id": "x:feet:2", "text": "My feet are cold.", "asr": "My feet are cold.", "ok": true, "dur": 1.12}
+{"id": "x:meet:1", "text": "Nice to meet you.", "asr": "Nice to meet you.", "ok": true, "dur": 0.98}
+{"id": "x:meet:2", "text": "Let's meet at the park.", "asr": "Let's meet at the park.", "ok": true, "dur": 1.24}
+{"id": "x:sheep:1", "text": "The sheep has soft wool.", "asr": "The sheep has soft wool.", "ok": true, "dur": 1.28}
+{"id": "x:sheep:2", "text": "A sheep says baa.", "asr": "A sheep says ba.", "ok": true, "dur": 1.09}
+{"id": "x:sleep:1", "text": "I sleep in my bed.", "asr": "I sleep in my bed.", "ok": true, "dur": 1.14}
+{"id": "x:sleep:2", "text": "Cats sleep a lot.", "asr": "Cats sleep a lot.", "ok": true, "dur": 1.11}
+{"id": "x:keep:1", "text": "Keep your hands clean.", "asr": "Keep your hands clean.", "ok": true, "dur": 1.23}
+{"id": "x:keep:2", "text": "You can keep the sticker.", "asr": "You can keep the sticker.", "ok": true, "dur": 1.26}
+{"id": "x:deep:1", "text": "The pool is deep.", "asr": "The pool is deep.", "ok": true, "dur": 1.0}
+{"id": "x:deep:2", "text": "Take a deep breath.", "asr": "Take a deep breath.", "ok": true, "dur": 1.07}
+{"id": "x:jeep:1", "text": "We rode in a jeep.", "asr": "We rode in a jeep.", "ok": true, "dur": 1.05}
+{"id": "x:jeep:2", "text": "The jeep drove up the hill.", "asr": "The Jeep drove up the hill.", "ok": true, "dur": 1.35}
+{"id": "x:week:1", "text": "There are seven days in a week.", "asr": "There are seven days in a week.", "ok": true, "dur": 1.58}
+{"id": "x:week:2", "text": "I see grandma every week.", "asr": "I see Grandma every week.", "ok": true, "dur": 1.69}
+{"id": "x:seed:1", "text": "Plant the seed in the dirt.", "asr": "Plant the seed in the dirt.", "ok": true, "dur": 1.46}
+{"id": "x:seed:2", "text": "A seed grows into a plant.", "asr": "A seed grows into a plant.", "ok": true, "dur": 1.56}
+{"id": "x:feed:1", "text": "I feed the cat.", "asr": "I feed the cat.", "ok": true, "dur": 1.0}
+{"id": "x:feed:2", "text": "We feed the ducks.", "asr": "We feed the ducks.", "ok": true, "dur": 1.07}
+{"id": "x:need:1", "text": "I need a drink of water.", "asr": "I need a drink of water.", "ok": true, "dur": 1.42}
+{"id": "x:need:2", "text": "Plants need sun.", "asr": "Plants need sun.", "ok": true, "dur": 1.02}
+{"id": "x:green:1", "text": "Grass is green.", "asr": "Grass is green.", "ok": true, "dur": 0.99}
+{"id": "x:green:2", "text": "I like the green crayon.", "asr": "I like the green crayon.", "ok": true, "dur": 1.4}
+{"id": "x:queen:1", "text": "The queen wears a crown.", "asr": "The queen wears a crown.", "ok": true, "dur": 1.29}
+{"id": "x:queen:2", "text": "The queen bee rules the hive.", "asr": "The queen bee rules the hive.", "ok": true, "dur": 1.59}
+{"id": "x:teeth:1", "text": "Brush your teeth.", "asr": "Brush your teeth.", "ok": true, "dur": 0.95}
+{"id": "x:teeth:2", "text": "A shark has sharp teeth.", "asr": "A shark has sharp teeth.", "ok": true, "dur": 1.28}
+{"id": "x:sweet:1", "text": "Candy is sweet.", "asr": "Candy is sweet.", "ok": true, "dur": 1.05}
+{"id": "x:sweet:2", "text": "The honey is sweet.", "asr": "The honey is sweet.", "ok": true, "dur": 1.09}
+{"id": "x:wheel:1", "text": "A bike has more than one wheel.", "asr": "A bike has more than one wheel.", "ok": true, "dur": 1.6}
+{"id": "x:wheel:2", "text": "The wheel goes round and round.", "asr": "The wheel goes round and round.", "ok": true, "dur": 1.7}
+{"id": "x:feel:1", "text": "I feel happy.", "asr": "I feel happy.", "ok": true, "dur": 0.95}
+{"id": "x:feel:2", "text": "Feel how soft the kitten is.", "asr": "Feel how soft the kitten is.", "ok": true, "dur": 1.59}
+{"id": "x:peel:1", "text": "Peel the banana.", "asr": "Peel the banana.", "ok": true, "dur": 0.95}
+{"id": "x:peel:2", "text": "The orange peel smells good.", "asr": "The orange peel smells good.", "ok": true, "dur": 1.57}
+{"id": "x:heel:1", "text": "My heel hurts.", "asr": "My heel hurts.", "ok": true, "dur": 1.03}
+{"id": "x:heel:2", "text": "The sock has a hole in the heel.", "asr": "The sock has a hole in the heel.", "ok": true, "dur": 1.56}
+{"id": "x:eat:1", "text": "I eat an apple.", "asr": "I eat an apple.", "ok": true, "dur": 1.0}
+{"id": "x:eat:2", "text": "Let's eat lunch.", "asr": "Let's eat lunch.", "ok": true, "dur": 0.97}
+{"id": "x:sea:1", "text": "Fish swim in the sea.", "asr": "Fish swim in the sea.", "ok": true, "dur": 1.1}
+{"id": "x:sea:2", "text": "The sea is deep and blue.", "asr": "The sea is deep and blue.", "ok": true, "dur": 1.31}
+{"id": "x:tea:1", "text": "Grandma drinks hot tea.", "asr": "Grandma drinks hot tea.", "ok": true, "dur": 1.44}
+{"id": "x:tea:2", "text": "We had a tea party.", "asr": "We had a tea party.", "ok": true, "dur": 1.09}
+{"id": "x:pea:1", "text": "A pea is small and green.", "asr": "A pea is small and green.", "ok": true, "dur": 1.47}
+{"id": "x:pea:2", "text": "One pea rolled off my plate.", "asr": "1 P rolled off my plate.", "ok": true, "dur": 1.71}
+{"id": "x:leaf:1", "text": "A leaf fell from the tree.", "asr": "A leaf fell from the tree.", "ok": true, "dur": 1.42}
+{"id": "x:leaf:2", "text": "The bug sat on a leaf.", "asr": "The bug sat on a leaf.", "ok": true, "dur": 1.27}
+{"id": "x:bean:1", "text": "I planted a bean.", "asr": "I planted a bean.", "ok": true, "dur": 1.16}
+{"id": "x:bean:2", "text": "The bean grew into a vine.", "asr": "The bean grew into a vine.", "ok": true, "dur": 1.41}
+{"id": "x:team:1", "text": "Our team won the game.", "asr": "Our team won the game.", "ok": true, "dur": 1.16}
+{"id": "x:team:2", "text": "I am on the red team.", "asr": "I am on the red team.", "ok": true, "dur": 1.21}
+{"id": "x:seat:1", "text": "Sit in your seat.", "asr": "Sit in your seat.", "ok": true, "dur": 0.94}
+{"id": "x:seat:2", "text": "This seat is mine.", "asr": "This seat is mine.", "ok": true, "dur": 1.01}
+{"id": "x:meat:1", "text": "The lion eats meat.", "asr": "The lion eats meat.", "ok": true, "dur": 1.18}
+{"id": "x:meat:2", "text": "We cooked meat on the grill.", "asr": "We cooked meat on the grill.", "ok": true, "dur": 1.33}
+{"id": "x:heat:1", "text": "The sun gives us heat.", "asr": "The sun gives us heat.", "ok": true, "dur": 1.24}
+{"id": "x:heat:2", "text": "Turn on the heat.", "asr": "Turn on the heat.", "ok": true, "dur": 0.96}
+{"id": "x:beach:1", "text": "We play at the beach.", "asr": "We play at the beach.", "ok": true, "dur": 1.14}
+{"id": "x:beach:2", "text": "The beach has soft sand.", "asr": "The beach has soft sand.", "ok": true, "dur": 1.35}
+{"id": "x:peach:1", "text": "I ate a juicy peach.", "asr": "I ate a juicy peach.", "ok": true, "dur": 1.29}
+{"id": "x:peach:2", "text": "A peach is soft and sweet.", "asr": "A peach is soft and sweet.", "ok": true, "dur": 1.56}
+{"id": "x:teach:1", "text": "I will teach you a song.", "asr": "I will teach you a song.", "ok": true, "dur": 1.26}
+{"id": "x:teach:2", "text": "Can you teach me to swim?", "asr": "Can you teach me to swim?", "ok": true, "dur": 1.39}
+{"id": "x:reach:1", "text": "I can reach the shelf.", "asr": "I can reach the shelf.", "ok": true, "dur": 1.25}
+{"id": "x:reach:2", "text": "Reach for the sky.", "asr": "Reach for the sky.", "ok": true, "dur": 1.03}
+{"id": "x:beak:1", "text": "The bird has a yellow beak.", "asr": "The bird has a yellow beak.", "ok": true, "dur": 1.54}
+{"id": "x:beak:2", "text": "A duck eats with its beak.", "asr": "A duck eats with its beak.", "ok": true, "dur": 1.41}
+{"id": "x:speak:1", "text": "Please speak softly.", "asr": "Please speak softly.", "ok": true, "dur": 1.15}
+{"id": "x:speak:2", "text": "I can speak two languages.", "asr": "I can speak two languages.", "ok": true, "dur": 1.57}
+{"id": "x:clean:1", "text": "My hands are clean.", "asr": "My hands are clean.", "ok": true, "dur": 1.1}
+{"id": "x:clean:2", "text": "Let's clean the room.", "asr": "Let's clean the room.", "ok": true, "dur": 1.12}
+{"id": "x:dream:1", "text": "I had a good dream.", "asr": "I had a good dream.", "ok": true, "dur": 1.13}
+{"id": "x:dream:2", "text": "I dream about flying.", "asr": "I dream about flying.", "ok": true, "dur": 1.25}
+{"id": "x:cream:1", "text": "I like ice cream.", "asr": "I like ice cream.", "ok": true, "dur": 1.06}
+{"id": "x:cream:2", "text": "Put cream on the pie.", "asr": "Put cream on the pie.", "ok": true, "dur": 1.16}
+{"id": "x:steam:1", "text": "Steam comes from the hot pot.", "asr": "Steam comes from the hot pot.", "ok": true, "dur": 1.6}
+{"id": "x:steam:2", "text": "The train runs on steam.", "asr": "The train runs on steam.", "ok": true, "dur": 1.43}
+{"id": "x:mean:1", "text": "What does this word mean?", "asr": "What does this word mean?", "ok": true, "dur": 1.22}
+{"id": "x:mean:2", "text": "It is not nice to be mean.", "asr": "It is not nice to be mean.", "ok": true, "dur": 1.51}
+{"id": "x:seal:1", "text": "The seal claps its flippers.", "asr": "The seal claps its flippers.", "ok": true, "dur": 1.59}
+{"id": "x:seal:2", "text": "A seal swims in the sea.", "asr": "A seal swims in the sea.", "ok": true, "dur": 1.38}
+{"id": "x:meal:1", "text": "Dinner is my favorite meal.", "asr": "Dinner is my favorite meal.", "ok": true, "dur": 1.5}
+{"id": "x:meal:2", "text": "We ate a big meal.", "asr": "We ate a big meal.", "ok": true, "dur": 1.11}
+{"id": "x:east:1", "text": "The sun comes up in the east.", "asr": "The sun comes up in the east.", "ok": true, "dur": 1.56}
+{"id": "x:east:2", "text": "We drove east to the city.", "asr": "We drove east to the city.", "ok": true, "dur": 1.46}
+{"id": "x:rain:1", "text": "I hear the rain.", "asr": "I hear the rain.", "ok": true, "dur": 0.94}
+{"id": "x:rain:2", "text": "The rain makes puddles.", "asr": "The rain makes puddles.", "ok": true, "dur": 1.26}
+{"id": "x:train:1", "text": "The train goes fast.", "asr": "The train goes fast.", "ok": true, "dur": 1.31}
+{"id": "x:train:2", "text": "We rode on a train.", "asr": "We rode on a train.", "ok": true, "dur": 1.19}
+{"id": "x:brain:1", "text": "I think with my brain.", "asr": "I think with my brain.", "ok": true, "dur": 1.2}
+{"id": "x:brain:2", "text": "Your brain is in your head.", "asr": "Your brain is in your head.", "ok": true, "dur": 1.31}
+{"id": "x:chain:1", "text": "The bike has a chain.", "asr": "The bike has a chain.", "ok": true, "dur": 1.15}
+{"id": "x:chain:2", "text": "She wears a gold chain.", "asr": "She wears a gold chain.", "ok": true, "dur": 1.3}
+{"id": "x:pain:1", "text": "I have a pain in my tooth.", "asr": "I have a pain in my tooth.", "ok": true, "dur": 1.45}
+{"id": "x:pain:2", "text": "The pain went away.", "asr": "The pain went away.", "ok": true, "dur": 1.09}
+{"id": "x:paint:1", "text": "I paint a picture.", "asr": "I paint a picture.", "ok": true, "dur": 1.08}
+{"id": "x:paint:2", "text": "The paint is still wet.", "asr": "The paint is still wet.", "ok": true, "dur": 1.26}
+{"id": "x:tail:1", "text": "The dog wags its tail.", "asr": "The dog wags its tail.", "ok": true, "dur": 1.37}
+{"id": "x:tail:2", "text": "A cat has a long tail.", "asr": "A cat has a long tail.", "ok": true, "dur": 1.31}
+{"id": "x:mail:1", "text": "I got a letter in the mail.", "asr": "I got a letter in the mail.", "ok": true, "dur": 1.31}
+{"id": "x:mail:2", "text": "The mail comes at noon.", "asr": "The mail comes at noon.", "ok": true, "dur": 1.24}
+{"id": "x:nail:1", "text": "Hit the nail with a hammer.", "asr": "Hit the nail with a hammer.", "ok": true, "dur": 1.36}
+{"id": "x:nail:2", "text": "I broke my nail.", "asr": "I broke my nail.", "ok": true, "dur": 1.05}
+{"id": "x:snail:1", "text": "A snail is very slow.", "asr": "A snail is very slow.", "ok": true, "dur": 1.37}
+{"id": "x:snail:2", "text": "The snail hides in its shell.", "asr": "The snail hides in its shell.", "ok": true, "dur": 1.44}
+{"id": "x:sail:1", "text": "The boat has a white sail.", "asr": "The boat has a white sail.", "ok": true, "dur": 1.37}
+{"id": "x:sail:2", "text": "We sail across the lake.", "asr": "We sail across the lake.", "ok": true, "dur": 1.39}
+{"id": "x:wait:1", "text": "Wait for me!", "asr": "Wait for me.", "ok": true, "dur": 0.74}
+{"id": "x:wait:2", "text": "We wait for the bus.", "asr": "We wait for the bus.", "ok": true, "dur": 1.17}
+{"id": "x:paid:1", "text": "I paid for the toy.", "asr": "I paid for the toy.", "ok": true, "dur": 1.18}
+{"id": "x:paid:2", "text": "Mom paid at the store.", "asr": "Mom paid at the store.", "ok": true, "dur": 1.24}
+{"id": "x:braid:1", "text": "She has a long braid.", "asr": "She has a long braid.", "ok": true, "dur": 1.28}
+{"id": "x:braid:2", "text": "I can braid my hair.", "asr": "I can braid my hair.", "ok": true, "dur": 1.23}
+{"id": "x:drain:1", "text": "Water goes down the drain.", "asr": "Water goes down the drain.", "ok": true, "dur": 1.54}
+{"id": "x:drain:2", "text": "The drain is clogged.", "asr": "The drain is clogged.", "ok": true, "dur": 1.1}
+{"id": "x:day:1", "text": "Today is a sunny day.", "asr": "Today is a sunny day.", "ok": true, "dur": 1.26}
+{"id": "x:day:2", "text": "I had a great day.", "asr": "I had a great day.", "ok": true, "dur": 1.06}
+{"id": "x:play:1", "text": "Let's play outside.", "asr": "Let's play outside.", "ok": true, "dur": 1.18}
+{"id": "x:play:2", "text": "I play with my friends.", "asr": "I play with my friends.", "ok": true, "dur": 1.28}
+{"id": "x:say:1", "text": "What did you say?", "asr": "What did you say?", "ok": true, "dur": 0.88}
+{"id": "x:say:2", "text": "Say please and thank you.", "asr": "Say please and thank you.", "ok": true, "dur": 1.32}
+{"id": "x:way:1", "text": "Which way do we go?", "asr": "Which way do we go?", "ok": true, "dur": 1.17}
+{"id": "x:way:2", "text": "This is the way home.", "asr": "This is the way home.", "ok": true, "dur": 1.19}
+{"id": "x:hay:1", "text": "Horses eat hay.", "asr": "Horses eat hay.", "ok": true, "dur": 1.07}
+{"id": "x:hay:2", "text": "The barn is full of hay.", "asr": "The barn is full of hay.", "ok": true, "dur": 1.29}
+{"id": "x:stay:1", "text": "Stay here with me.", "asr": "Stay here with me.", "ok": true, "dur": 1.01}
+{"id": "x:stay:2", "text": "We stay home when it rains.", "asr": "We stay home when it rains.", "ok": true, "dur": 1.48}
+{"id": "x:tray:1", "text": "Put the cups on the tray.", "asr": "Put the cups on the tray.", "ok": true, "dur": 1.28}
+{"id": "x:tray:2", "text": "The tray is full of cookies.", "asr": "The tray is full of cookies.", "ok": true, "dur": 1.54}
+{"id": "x:may:1", "text": "May I have a cookie?", "asr": "May I have a cookie?", "ok": true, "dur": 1.1}
+{"id": "x:may:2", "text": "You may go outside.", "asr": "You may go outside.", "ok": true, "dur": 1.15}
+{"id": "x:pay:1", "text": "I pay with coins.", "asr": "I pay with coins.", "ok": true, "dur": 1.16}
+{"id": "x:pay:2", "text": "We pay for the food.", "asr": "We pay for the food.", "ok": true, "dur": 1.1}
+{"id": "x:clay:1", "text": "I made a bowl out of clay.", "asr": "I made a bowl out of clay.", "ok": true, "dur": 1.38}
+{"id": "x:clay:2", "text": "The clay is soft.", "asr": "The clay is soft.", "ok": true, "dur": 1.06}
+{"id": "x:gray:1", "text": "The elephant is gray.", "asr": "The elephant is grey.", "ok": true, "dur": 1.21}
+{"id": "x:gray:2", "text": "The sky is gray today.", "asr": "The sky is grey today.", "ok": true, "dur": 1.35}
+{"id": "x:spray:1", "text": "Spray the plants with water.", "asr": "Spray the plants with water.", "ok": true, "dur": 1.57}
+{"id": "x:spray:2", "text": "I spray the window to clean it.", "asr": "I spray the window to clean it.", "ok": true, "dur": 1.54}
+{"id": "x:boat:1", "text": "The boat floats on the water.", "asr": "The boat floats on the water.", "ok": true, "dur": 1.43}
+{"id": "x:boat:2", "text": "We rode in a boat.", "asr": "We rowed in a boat.", "ok": true, "dur": 1.07}
+{"id": "x:coat:1", "text": "Put on your coat.", "asr": "Put on your coat.", "ok": true, "dur": 0.94}
+{"id": "x:coat:2", "text": "My coat is warm.", "asr": "My coat is warm.", "ok": true, "dur": 1.07}
+{"id": "x:goat:1", "text": "The goat eats grass.", "asr": "The goat eats grass.", "ok": true, "dur": 1.24}
+{"id": "x:goat:2", "text": "A goat has two horns.", "asr": "A goat has two horns.", "ok": true, "dur": 1.37}
+{"id": "x:road:1", "text": "Cars drive on the road.", "asr": "Cars drive on the road.", "ok": true, "dur": 1.4}
+{"id": "x:road:2", "text": "Look both ways on the road.", "asr": "Look both ways on the road.", "ok": true, "dur": 1.52}
+{"id": "x:toad:1", "text": "A toad hops in the garden.", "asr": "A toad hops in the garden.", "ok": true, "dur": 1.52}
+{"id": "x:toad:2", "text": "The toad has bumpy skin.", "asr": "The toad has bumpy skin.", "ok": true, "dur": 1.51}
+{"id": "x:soap:1", "text": "Wash your hands with soap.", "asr": "Wash your hands with soap.", "ok": true, "dur": 1.35}
+{"id": "x:soap:2", "text": "The soap smells good.", "asr": "The soap smells good.", "ok": true, "dur": 1.21}
+{"id": "x:loaf:1", "text": "We baked a loaf of bread.", "asr": "We baked a loaf of bread.", "ok": true, "dur": 1.42}
+{"id": "x:loaf:2", "text": "Cut the loaf into slices.", "asr": "Cut the loaf into slices.", "ok": true, "dur": 1.58}
+{"id": "x:toast:1", "text": "I eat toast for breakfast.", "asr": "I eat toast for breakfast.", "ok": true, "dur": 1.52}
+{"id": "x:toast:2", "text": "Put jam on the toast.", "asr": "Put jam on the toast.", "ok": true, "dur": 1.26}
+{"id": "x:coach:1", "text": "The coach helps our team.", "asr": "The coach helps our team.", "ok": true, "dur": 1.38}
+{"id": "x:coach:2", "text": "My coach blew the whistle.", "asr": "My coach blew the whistle.", "ok": true, "dur": 1.36}
+{"id": "x:roast:1", "text": "We roast marshmallows.", "asr": "We roast marshmallows.", "ok": true, "dur": 1.4}
+{"id": "x:roast:2", "text": "The roast is in the oven.", "asr": "The roast is in the oven.", "ok": true, "dur": 1.35}
+{"id": "x:float:1", "text": "Boats float on water.", "asr": "Boats float on water.", "ok": true, "dur": 1.18}
+{"id": "x:float:2", "text": "I float on my back.", "asr": "I float on my back.", "ok": true, "dur": 1.15}
+{"id": "x:foam:1", "text": "The waves have white foam.", "asr": "The waves have white foam.", "ok": true, "dur": 1.46}
+{"id": "x:foam:2", "text": "The soap made foam.", "asr": "The soap made foam.", "ok": true, "dur": 1.07}
+{"id": "x:soak:1", "text": "Soak the beans in water.", "asr": "Soak the beans in water.", "ok": true, "dur": 1.42}
+{"id": "x:soak:2", "text": "I soak in the tub.", "asr": "I soak in the tub.", "ok": true, "dur": 1.05}
+{"id": "x:load:1", "text": "The truck has a big load.", "asr": "The truck has a big load.", "ok": true, "dur": 1.48}
+{"id": "x:load:2", "text": "Load the toys into the box.", "asr": "Load the toys into the box.", "ok": true, "dur": 1.66}
+{"id": "x:goal:1", "text": "I kicked a goal.", "asr": "I kicked a goal.", "ok": true, "dur": 0.94}
+{"id": "x:goal:2", "text": "My goal is to learn to swim.", "asr": "My goal is to learn to swim.", "ok": true, "dur": 1.72}
+{"id": "x:snow:1", "text": "The snow is cold.", "asr": "The snow is cold.", "ok": true, "dur": 1.09}
+{"id": "x:snow:2", "text": "We play in the snow.", "asr": "We play in the snow.", "ok": true, "dur": 1.11}
+{"id": "x:grow:1", "text": "Plants grow in the sun.", "asr": "Plants grow in the sun.", "ok": true, "dur": 1.29}
+{"id": "x:grow:2", "text": "I will grow tall.", "asr": "I will grow tall.", "ok": true, "dur": 1.01}
+{"id": "x:low:1", "text": "The plane flew low.", "asr": "The plane flew low.", "ok": true, "dur": 1.1}
+{"id": "x:low:2", "text": "The shelf is low.", "asr": "The shelf is low.", "ok": true, "dur": 1.04}
+{"id": "x:row:1", "text": "Sit in the front row.", "asr": "Sit in the front row.", "ok": true, "dur": 1.14}
+{"id": "x:row:2", "text": "Row the boat.", "asr": "Row the boat.", "ok": true, "dur": 0.86}
+{"id": "x:show:1", "text": "Show me your drawing.", "asr": "Show me your drawing.", "ok": true, "dur": 1.01}
+{"id": "x:show:2", "text": "We watched a puppet show.", "asr": "We watched a puppet show.", "ok": true, "dur": 1.32}
+{"id": "x:slow:1", "text": "A turtle is slow.", "asr": "A turtle is slow.", "ok": true, "dur": 1.11}
+{"id": "x:slow:2", "text": "Slow down, please.", "asr": "Slow down please.", "ok": true, "dur": 1.14}
+{"id": "x:blow:1", "text": "Blow out the candles.", "asr": "Blow out the candles.", "ok": true, "dur": 1.2}
+{"id": "x:blow:2", "text": "I blow bubbles.", "asr": "I blow bubbles.", "ok": true, "dur": 1.04}
+{"id": "x:crow:1", "text": "A crow is a black bird.", "asr": "A crow is a black bird.", "ok": true, "dur": 1.49}
+{"id": "x:crow:2", "text": "The crow sat on the fence.", "asr": "The crow sat on the fence.", "ok": true, "dur": 1.42}
+{"id": "x:glow:1", "text": "The stars glow at night.", "asr": "The stars glow at night.", "ok": true, "dur": 1.38}
+{"id": "x:glow:2", "text": "My toy can glow in the dark.", "asr": "My toy can glow in the dark.", "ok": true, "dur": 1.64}
+{"id": "x:throw:1", "text": "Throw the ball to me.", "asr": "Throw the ball to me.", "ok": true, "dur": 1.11}
+{"id": "x:throw:2", "text": "I throw rocks in the pond.", "asr": "I throw rocks in the pond.", "ok": true, "dur": 1.5}
+{"id": "x:mow:1", "text": "We mow the grass.", "asr": "We mow the grass.", "ok": true, "dur": 0.98}
+{"id": "x:mow:2", "text": "Dad will mow the lawn.", "asr": "Dad will mow the lawn.", "ok": true, "dur": 1.11}
+{"id": "x:yellow:1", "text": "The sun is yellow.", "asr": "The sun is yellow.", "ok": true, "dur": 1.05}
+{"id": "x:yellow:2", "text": "I have a yellow duck.", "asr": "I have a yellow duck.", "ok": true, "dur": 1.23}
+{"id": "x:window:1", "text": "Open the window.", "asr": "Open the window.", "ok": true, "dur": 0.93}
+{"id": "x:window:2", "text": "I look out the window.", "asr": "I look out the window.", "ok": true, "dur": 1.11}
+{"id": "x:pillow:1", "text": "My pillow is soft.", "asr": "My pillow is soft.", "ok": true, "dur": 1.16}
+{"id": "x:pillow:2", "text": "I rest my head on a pillow.", "asr": "I rest my head on a pillow.", "ok": true, "dur": 1.49}
+{"id": "x:car:1", "text": "We ride in the car.", "asr": "We ride in the car.", "ok": true, "dur": 1.06}
+{"id": "x:car:2", "text": "The car is red.", "asr": "The car is red.", "ok": true, "dur": 0.97}
+{"id": "x:star:1", "text": "I see a star in the sky.", "asr": "I see a star in the sky.", "ok": true, "dur": 1.34}
+{"id": "x:star:2", "text": "You get a gold star.", "asr": "You get a gold star.", "ok": true, "dur": 1.13}
+{"id": "x:far:1", "text": "The moon is far away.", "asr": "The moon is far away.", "ok": true, "dur": 1.24}
+{"id": "x:far:2", "text": "How far can you jump?", "asr": "How far can you jump?", "ok": true, "dur": 1.28}
+{"id": "x:jar:1", "text": "The jam is in a jar.", "asr": "The jam is in a jar.", "ok": true, "dur": 1.24}
+{"id": "x:jar:2", "text": "Open the jar, please.", "asr": "Open the jar please.", "ok": true, "dur": 1.33}
+{"id": "x:farm:1", "text": "Cows and pigs stay on a farm.", "asr": "Cows and pigs stay on a farm.", "ok": true, "dur": 1.81}
+{"id": "x:farm:2", "text": "We visited a farm.", "asr": "We visited a farm.", "ok": true, "dur": 1.21}
+{"id": "x:arm:1", "text": "I hurt my arm.", "asr": "I hurt my arm.", "ok": true, "dur": 0.97}
+{"id": "x:arm:2", "text": "Raise your arm.", "asr": "Raise your arm.", "ok": true, "dur": 0.86}
+{"id": "x:park:1", "text": "We play at the park.", "asr": "We play at the park.", "ok": true, "dur": 1.14}
+{"id": "x:park:2", "text": "Park the car here.", "asr": "Park the car here.", "ok": true, "dur": 1.03}
+{"id": "x:dark:1", "text": "It is dark at night.", "asr": "It is dark at night.", "ok": true, "dur": 1.16}
+{"id": "x:dark:2", "text": "I am not afraid of the dark.", "asr": "I am not afraid of the dark.", "ok": true, "dur": 1.54}
+{"id": "x:bark:1", "text": "Dogs bark at cats.", "asr": "Dogs bark at cats.", "ok": true, "dur": 1.29}
+{"id": "x:bark:2", "text": "The tree has rough bark.", "asr": "The tree has rough bark.", "ok": true, "dur": 1.41}
+{"id": "x:shark:1", "text": "A shark has sharp teeth.", "asr": "A shark has sharp teeth.", "ok": true, "dur": 1.28}
+{"id": "x:shark:2", "text": "The shark swims fast.", "asr": "The shark swims fast.", "ok": true, "dur": 1.36}
+{"id": "x:barn:1", "text": "The horse sleeps in the barn.", "asr": "The horse sleeps in the barn.", "ok": true, "dur": 1.41}
+{"id": "x:barn:2", "text": "The barn is red.", "asr": "The barn is red.", "ok": true, "dur": 1.0}
+{"id": "x:yarn:1", "text": "Grandma knits with yarn.", "asr": "Grandma knits with yarn.", "ok": true, "dur": 1.44}
+{"id": "x:yarn:2", "text": "The cat plays with yarn.", "asr": "The cat plays with yarn.", "ok": true, "dur": 1.36}
+{"id": "x:cart:1", "text": "Push the cart at the store.", "asr": "Push the cart at the store.", "ok": true, "dur": 1.3}
+{"id": "x:cart:2", "text": "The horse pulls a cart.", "asr": "The horse pulls a cart.", "ok": true, "dur": 1.32}
+{"id": "x:art:1", "text": "I love art class.", "asr": "I love art class.", "ok": true, "dur": 1.21}
+{"id": "x:art:2", "text": "We made art with paint.", "asr": "We made art with paint.", "ok": true, "dur": 1.25}
+{"id": "x:start:1", "text": "Let's start the game.", "asr": "Let's start the game.", "ok": true, "dur": 1.14}
+{"id": "x:start:2", "text": "The race will start soon.", "asr": "The race will start soon.", "ok": true, "dur": 1.3}
+{"id": "x:hard:1", "text": "The rock is hard.", "asr": "The rock is hard.", "ok": true, "dur": 0.95}
+{"id": "x:hard:2", "text": "I work hard at school.", "asr": "I work hard at school.", "ok": true, "dur": 1.23}
+{"id": "x:card:1", "text": "I made a card for you.", "asr": "I made a card for you.", "ok": true, "dur": 1.15}
+{"id": "x:card:2", "text": "Pick a card.", "asr": "Pick a card.", "ok": true, "dur": 0.77}
+{"id": "x:yard:1", "text": "We play in the yard.", "asr": "We play in the yard.", "ok": true, "dur": 1.17}
+{"id": "x:yard:2", "text": "The dog runs in the yard.", "asr": "The dog runs in the yard.", "ok": true, "dur": 1.41}
+{"id": "x:scarf:1", "text": "I wear a scarf in winter.", "asr": "I wear a scarf in winter.", "ok": true, "dur": 1.41}
+{"id": "x:scarf:2", "text": "My scarf is long and warm.", "asr": "My scarf is long and warm.", "ok": true, "dur": 1.62}
+{"id": "x:fork:1", "text": "I eat with a fork.", "asr": "I eat with a fork.", "ok": true, "dur": 1.11}
+{"id": "x:fork:2", "text": "The fork is next to the plate.", "asr": "The fork is next to the plate.", "ok": true, "dur": 1.65}
+{"id": "x:corn:1", "text": "I like to eat corn.", "asr": "I like to eat corn.", "ok": true, "dur": 1.15}
+{"id": "x:corn:2", "text": "The corn is yellow.", "asr": "The corn is yellow.", "ok": true, "dur": 1.06}
+{"id": "x:horn:1", "text": "Honk the horn.", "asr": "Honk the horn", "ok": true, "dur": 0.9}
+{"id": "x:horn:2", "text": "A rhino has a big horn.", "asr": "A rhino has a big horn.", "ok": true, "dur": 1.46}
+{"id": "x:born:1", "text": "The baby was born today.", "asr": "The baby was born today.", "ok": true, "dur": 1.42}
+{"id": "x:born:2", "text": "I was born in the spring.", "asr": "I was born in the spring.", "ok": true, "dur": 1.31}
+{"id": "x:torn:1", "text": "My shirt is torn.", "asr": "My shirt is torn.", "ok": true, "dur": 1.03}
+{"id": "x:torn:2", "text": "The page was torn.", "asr": "The page was torn.", "ok": true, "dur": 1.07}
+{"id": "x:storm:1", "text": "The storm was loud.", "asr": "The storm was loud.", "ok": true, "dur": 1.12}
+{"id": "x:storm:2", "text": "A storm is coming.", "asr": "A storm is coming.", "ok": true, "dur": 1.07}
+{"id": "x:short:1", "text": "My hair is short.", "asr": "My hair is short.", "ok": true, "dur": 1.09}
+{"id": "x:short:2", "text": "This pencil is too short.", "asr": "This pencil is too short.", "ok": true, "dur": 1.48}
+{"id": "x:sport:1", "text": "My favorite sport is soccer.", "asr": "My favorite sport is soccer.", "ok": true, "dur": 1.62}
+{"id": "x:sport:2", "text": "Swimming is a fun sport.", "asr": "Swimming is a fun sport.", "ok": true, "dur": 1.5}
+{"id": "x:fort:1", "text": "We built a fort with pillows.", "asr": "We built a fort with pillows.", "ok": true, "dur": 1.56}
+{"id": "x:fort:2", "text": "The fort has tall walls.", "asr": "The fort has tall walls.", "ok": true, "dur": 1.44}
+{"id": "x:north:1", "text": "Birds fly north in spring.", "asr": "Birds fly north in spring.", "ok": true, "dur": 1.55}
+{"id": "x:north:2", "text": "It is cold up north.", "asr": "It is cold up north.", "ok": true, "dur": 1.3}
+{"id": "x:porch:1", "text": "We sit on the porch.", "asr": "We sit on the porch.", "ok": true, "dur": 1.18}
+{"id": "x:porch:2", "text": "The cat sleeps on the porch.", "asr": "The cat sleeps on the porch.", "ok": true, "dur": 1.5}
+{"id": "x:torch:1", "text": "The torch lit up the cave.", "asr": "The torch lit up the cave.", "ok": true, "dur": 1.48}
+{"id": "x:torch:2", "text": "He held the torch high.", "asr": "He held the torch high.", "ok": true, "dur": 1.25}
+{"id": "x:cord:1", "text": "Plug in the cord.", "asr": "Plug in the cord.", "ok": true, "dur": 0.93}
+{"id": "x:cord:2", "text": "The lamp has a long cord.", "asr": "The lamp has a long cord.", "ok": true, "dur": 1.46}
+{"id": "x:cork:1", "text": "The bottle has a cork.", "asr": "The bottle has a cork.", "ok": true, "dur": 1.23}
+{"id": "x:cork:2", "text": "A cork floats on water.", "asr": "A cork floats on water.", "ok": true, "dur": 1.34}
+{"id": "x:thorn:1", "text": "A rose has a sharp thorn.", "asr": "A rose has a sharp thorn.", "ok": true, "dur": 1.54}
+{"id": "x:thorn:2", "text": "The thorn poked my finger.", "asr": "The thorn poked my finger.", "ok": true, "dur": 1.44}
+{"id": "x:her:1", "text": "I gave her a flower.", "asr": "I gave her a flower.", "ok": true, "dur": 1.14}
+{"id": "x:her:2", "text": "That is her hat.", "asr": "That is her hat.", "ok": true, "dur": 0.96}
+{"id": "x:fern:1", "text": "A fern is a green plant.", "asr": "A fern is a green plant.", "ok": true, "dur": 1.53}
+{"id": "x:fern:2", "text": "The fern grows in the shade.", "asr": "The fern grows in the shade.", "ok": true, "dur": 1.44}
+{"id": "x:herd:1", "text": "A herd of cows ate grass.", "asr": "A herd of cows ate grass.", "ok": true, "dur": 1.58}
+{"id": "x:herd:2", "text": "We saw a herd of elephants.", "asr": "We saw a herd of elephants.", "ok": true, "dur": 1.57}
+{"id": "x:perch:1", "text": "The bird sat on a perch.", "asr": "The bird sat on a perch.", "ok": true, "dur": 1.36}
+{"id": "x:perch:2", "text": "Birds perch on the wire.", "asr": "Birds perch on the wire.", "ok": true, "dur": 1.38}
+{"id": "x:river:1", "text": "Fish swim in the river.", "asr": "Fish swim in the river.", "ok": true, "dur": 1.31}
+{"id": "x:river:2", "text": "We crossed the river.", "asr": "We cross the river.", "ok": true, "dur": 1.1}
+{"id": "x:never:1", "text": "I never give up.", "asr": "I never give up.", "ok": true, "dur": 1.04}
+{"id": "x:never:2", "text": "Never touch a hot stove.", "asr": "Never touch a hot stove.", "ok": true, "dur": 1.54}
+{"id": "x:under:1", "text": "The cat hid under the bed.", "asr": "The cat hid under the bed.", "ok": true, "dur": 1.4}
+{"id": "x:under:2", "text": "I looked under the table.", "asr": "I looked under the table.", "ok": true, "dur": 1.23}
+{"id": "x:winter:1", "text": "It snows in winter.", "asr": "It snows in winter.", "ok": true, "dur": 1.28}
+{"id": "x:winter:2", "text": "Winter is cold.", "asr": "Winter is cold.", "ok": true, "dur": 1.12}
+{"id": "x:sister:1", "text": "My sister is kind.", "asr": "My sister is kind.", "ok": true, "dur": 1.21}
+{"id": "x:sister:2", "text": "I play with my sister.", "asr": "I play with my sister.", "ok": true, "dur": 1.28}
+{"id": "x:finger:1", "text": "I cut my finger.", "asr": "I cut my finger.", "ok": true, "dur": 1.09}
+{"id": "x:finger:2", "text": "Point with your finger.", "asr": "Point with your finger.", "ok": true, "dur": 1.11}
+{"id": "x:silver:1", "text": "The spoon is silver.", "asr": "The spoon is silver.", "ok": true, "dur": 1.25}
+{"id": "x:silver:2", "text": "I won a silver medal.", "asr": "I won a silver medal.", "ok": true, "dur": 1.32}
+{"id": "x:number:1", "text": "Pick a number.", "asr": "Pick a number.", "ok": true, "dur": 0.81}
+{"id": "x:number:2", "text": "Seven is my favorite number.", "asr": "7 is my favorite number.", "ok": true, "dur": 1.76}
+{"id": "x:bird:1", "text": "The bird sings a song.", "asr": "The bird sings a song.", "ok": true, "dur": 1.22}
+{"id": "x:bird:2", "text": "A bird built a nest.", "asr": "A bird built a nest.", "ok": true, "dur": 1.31}
+{"id": "x:girl:1", "text": "The girl rode her bike.", "asr": "The girl rode her bike.", "ok": true, "dur": 1.3}
+{"id": "x:girl:2", "text": "That girl is my friend.", "asr": "That girl is my friend.", "ok": true, "dur": 1.36}
+{"id": "x:shirt:1", "text": "I wear a blue shirt.", "asr": "I wear a blue shirt.", "ok": true, "dur": 1.2}
+{"id": "x:shirt:2", "text": "My shirt has buttons.", "asr": "My shirt has buttons.", "ok": true, "dur": 1.23}
+{"id": "x:dirt:1", "text": "Plants grow in dirt.", "asr": "Plants grow in dirt.", "ok": true, "dur": 1.31}
+{"id": "x:dirt:2", "text": "My hands are full of dirt.", "asr": "My hands are full of dirt.", "ok": true, "dur": 1.46}
+{"id": "x:first:1", "text": "I was first in line.", "asr": "I was first in line.", "ok": true, "dur": 1.28}
+{"id": "x:first:2", "text": "This is my first day.", "asr": "This is my first day.", "ok": true, "dur": 1.28}
+{"id": "x:third:1", "text": "I came in third place.", "asr": "I came in third place.", "ok": true, "dur": 1.31}
+{"id": "x:third:2", "text": "This is my third cookie.", "asr": "This is my third cookie.", "ok": true, "dur": 1.52}
+{"id": "x:stir:1", "text": "Stir the soup.", "asr": "Stir the soup.", "ok": true, "dur": 0.86}
+{"id": "x:stir:2", "text": "I stir the paint.", "asr": "I stir the paint.", "ok": true, "dur": 0.97}
+{"id": "x:skirt:1", "text": "She wore a pink skirt.", "asr": "She wore a pink skirt.", "ok": true, "dur": 1.26}
+{"id": "x:skirt:2", "text": "My skirt twirls when I spin.", "asr": "My skirt twirls when I spin.", "ok": true, "dur": 1.66}
+{"id": "x:chirp:1", "text": "Birds chirp in the morning.", "asr": "Birds chirp in the morning.", "ok": true, "dur": 1.41}
+{"id": "x:chirp:2", "text": "I hear a cricket chirp.", "asr": "I hear a cricket chirp.", "ok": true, "dur": 1.25}
+{"id": "x:swirl:1", "text": "Swirl the paint around.", "asr": "Swirl the paint around.", "ok": true, "dur": 1.41}
+{"id": "x:swirl:2", "text": "The ice cream has a swirl.", "asr": "The ice cream has a swirl.", "ok": true, "dur": 1.5}
+{"id": "x:twirl:1", "text": "I twirl like a dancer.", "asr": "I twirl like a dancer.", "ok": true, "dur": 1.39}
+{"id": "x:twirl:2", "text": "Watch me twirl around.", "asr": "Watch me twirl around.", "ok": true, "dur": 1.41}
+{"id": "x:turn:1", "text": "Turn the page.", "asr": "Turn the page.", "ok": true, "dur": 0.9}
+{"id": "x:turn:2", "text": "It is my turn.", "asr": "It is my turn.", "ok": true, "dur": 0.95}
+{"id": "x:burn:1", "text": "Do not burn the toast.", "asr": "Do not burn the toast.", "ok": true, "dur": 1.23}
+{"id": "x:burn:2", "text": "The fire will burn all night.", "asr": "The fire will burn all night.", "ok": true, "dur": 1.55}
+{"id": "x:hurt:1", "text": "I hurt my knee.", "asr": "I hurt my knee.", "ok": true, "dur": 0.91}
+{"id": "x:hurt:2", "text": "Does your tooth hurt?", "asr": "Does your tooth hurt?", "ok": true, "dur": 1.11}
+{"id": "x:fur:1", "text": "The cat has soft fur.", "asr": "The cat has soft fur.", "ok": true, "dur": 1.22}
+{"id": "x:fur:2", "text": "A bear has thick fur.", "asr": "A bear has thick fur.", "ok": true, "dur": 1.18}
+{"id": "x:surf:1", "text": "I surf on the waves.", "asr": "I surf on the waves.", "ok": true, "dur": 1.25}
+{"id": "x:surf:2", "text": "We play in the surf.", "asr": "We play in the surf.", "ok": true, "dur": 1.15}
+{"id": "x:curl:1", "text": "I curl up in bed.", "asr": "I curl up in bed.", "ok": true, "dur": 1.16}
+{"id": "x:curl:2", "text": "She has a curl in her hair.", "asr": "She has a curl in her hair.", "ok": true, "dur": 1.42}
+{"id": "x:church:1", "text": "The church has a tall bell.", "asr": "The church has a tall bell.", "ok": true, "dur": 1.31}
+{"id": "x:church:2", "text": "We sang at church.", "asr": "We sang at church.", "ok": true, "dur": 1.05}
+{"id": "x:nurse:1", "text": "The nurse helped me feel better.", "asr": "The nurse helped me feel better.", "ok": true, "dur": 1.65}
+{"id": "x:nurse:2", "text": "A nurse works at the hospital.", "asr": "A nurse works at the hospital.", "ok": true, "dur": 1.8}
+{"id": "x:purse:1", "text": "Mom keeps her keys in her purse.", "asr": "Mom keeps her keys in her purse.", "ok": true, "dur": 1.86}
+{"id": "x:purse:2", "text": "The purse is red.", "asr": "The purse is red.", "ok": true, "dur": 1.05}
+{"id": "x:burst:1", "text": "The balloon burst.", "asr": "The balloon burst.", "ok": true, "dur": 1.05}
+{"id": "x:burst:2", "text": "I burst out laughing.", "asr": "I burst out laughing.", "ok": true, "dur": 1.31}
+{"id": "x:burger:1", "text": "I ate a burger for lunch.", "asr": "I ate a burger for lunch.", "ok": true, "dur": 1.39}
+{"id": "x:burger:2", "text": "The burger has cheese.", "asr": "The burger has cheese.", "ok": true, "dur": 1.24}
+{"id": "x:moon:1", "text": "The moon is bright tonight.", "asr": "The moon is bright tonight.", "ok": true, "dur": 1.3}
+{"id": "x:moon:2", "text": "I see the moon.", "asr": "I see the moon.", "ok": true, "dur": 0.89}
+{"id": "x:food:1", "text": "I love good food.", "asr": "I love good food.", "ok": true, "dur": 1.1}
+{"id": "x:food:2", "text": "The food is on the table.", "asr": "The food is on the table.", "ok": true, "dur": 1.3}
+{"id": "x:zoo:1", "text": "We saw a lion at the zoo.", "asr": "We saw a lion at the zoo.", "ok": true, "dur": 1.34}
+{"id": "x:zoo:2", "text": "The zoo has many animals.", "asr": "The zoo has many animals.", "ok": true, "dur": 1.6}
+{"id": "x:boot:1", "text": "I lost my boot.", "asr": "I lost my boot.", "ok": true, "dur": 1.08}
+{"id": "x:boot:2", "text": "My boot is full of mud.", "asr": "My boot is full of mud.", "ok": true, "dur": 1.29}
+{"id": "x:spoon:1", "text": "I eat soup with a spoon.", "asr": "I eat soup with a spoon.", "ok": true, "dur": 1.31}
+{"id": "x:spoon:2", "text": "Stir it with a spoon.", "asr": "Stir it with a spoon.", "ok": true, "dur": 1.16}
+{"id": "x:pool:1", "text": "I swim in the pool.", "asr": "I swim in the pool.", "ok": true, "dur": 1.09}
+{"id": "x:pool:2", "text": "The pool is cold.", "asr": "The pool is cold.", "ok": true, "dur": 1.07}
+{"id": "x:roof:1", "text": "The cat is on the roof.", "asr": "The cat is on the roof.", "ok": true, "dur": 1.29}
+{"id": "x:roof:2", "text": "Rain falls on the roof.", "asr": "Rain falls on the roof.", "ok": true, "dur": 1.37}
+{"id": "x:broom:1", "text": "Sweep the floor with a broom.", "asr": "Sweep the floor with a broom.", "ok": true, "dur": 1.43}
+{"id": "x:broom:2", "text": "The broom is in the closet.", "asr": "The broom is in the closet.", "ok": true, "dur": 1.48}
+{"id": "x:room:1", "text": "My room is clean.", "asr": "My room is clean.", "ok": true, "dur": 1.06}
+{"id": "x:room:2", "text": "This room is big.", "asr": "This room is big.", "ok": true, "dur": 1.1}
+{"id": "x:tooth:1", "text": "I lost a tooth.", "asr": "I lost a tooth.", "ok": true, "dur": 1.01}
+{"id": "x:tooth:2", "text": "My tooth is loose.", "asr": "My tooth is loose.", "ok": true, "dur": 1.17}
+{"id": "x:cool:1", "text": "The water is cool.", "asr": "The water is cool.", "ok": true, "dur": 1.1}
+{"id": "x:cool:2", "text": "That is a cool toy.", "asr": "That is a cool toy.", "ok": true, "dur": 1.18}
+{"id": "x:tool:1", "text": "A hammer is a tool.", "asr": "A hammer is a tool.", "ok": true, "dur": 1.22}
+{"id": "x:tool:2", "text": "Pick the right tool.", "asr": "Pick the right tool.", "ok": true, "dur": 1.07}
+{"id": "x:soon:1", "text": "We will eat soon.", "asr": "We will eat soon.", "ok": true, "dur": 0.92}
+{"id": "x:soon:2", "text": "See you soon.", "asr": "See you soon.", "ok": true, "dur": 0.85}
+{"id": "x:zoom:1", "text": "The cars zoom by.", "asr": "The cars zoom by.", "ok": true, "dur": 1.15}
+{"id": "x:zoom:2", "text": "I zoom down the slide.", "asr": "I zoom down the slide.", "ok": true, "dur": 1.26}
+{"id": "x:hoop:1", "text": "Throw the ball in the hoop.", "asr": "Throw the ball in the hoop.", "ok": true, "dur": 1.31}
+{"id": "x:hoop:2", "text": "I spin a hula hoop.", "asr": "I spin a hula hoop.", "ok": true, "dur": 1.13}
+{"id": "x:scoop:1", "text": "I want one scoop of ice cream.", "asr": "I want one scoop of ice cream.", "ok": true, "dur": 1.66}
+{"id": "x:scoop:2", "text": "Scoop the sand into the bucket.", "asr": "Scoop the sand into the bucket.", "ok": true, "dur": 1.66}
+{"id": "x:goose:1", "text": "The goose honks loudly.", "asr": "The goose honks loudly.", "ok": true, "dur": 1.33}
+{"id": "x:goose:2", "text": "A goose swims in the pond.", "asr": "A goose swims in the pond.", "ok": true, "dur": 1.55}
+{"id": "x:moose:1", "text": "A moose has big antlers.", "asr": "A moose has big antlers.", "ok": true, "dur": 1.53}
+{"id": "x:moose:2", "text": "The moose walked in the woods.", "asr": "The moose walked in the woods.", "ok": true, "dur": 1.53}
+{"id": "x:boo:1", "text": "The ghost said boo.", "asr": "The ghost said boo.", "ok": true, "dur": 1.09}
+{"id": "x:boo:2", "text": "I jumped out and yelled boo.", "asr": "I jumped out and yelled boo.", "ok": true, "dur": 1.56}
+{"id": "x:book:1", "text": "I got a new book.", "asr": "I got a new book.", "ok": true, "dur": 1.06}
+{"id": "x:book:2", "text": "This book has pictures.", "asr": "This book has pictures.", "ok": true, "dur": 1.37}
+{"id": "x:look:1", "text": "Look at the stars.", "asr": "Look at the stars.", "ok": true, "dur": 1.03}
+{"id": "x:look:2", "text": "Look both ways.", "asr": "Look both ways.", "ok": true, "dur": 1.09}
+{"id": "x:cook:1", "text": "I help cook dinner.", "asr": "I help cook dinner.", "ok": true, "dur": 1.14}
+{"id": "x:cook:2", "text": "The cook made soup.", "asr": "The cook made soup.", "ok": true, "dur": 1.03}
+{"id": "x:hook:1", "text": "Hang your coat on the hook.", "asr": "Hang your coat on the hook.", "ok": true, "dur": 1.27}
+{"id": "x:hook:2", "text": "The fish bit the hook.", "asr": "The fish bit the hook.", "ok": true, "dur": 1.24}
+{"id": "x:took:1", "text": "I took a nap.", "asr": "I took a nap.", "ok": true, "dur": 0.87}
+{"id": "x:took:2", "text": "She took my hand.", "asr": "She took my hand.", "ok": true, "dur": 1.04}
+{"id": "x:foot:1", "text": "I hopped on one foot.", "asr": "I hopped on one foot.", "ok": true, "dur": 1.28}
+{"id": "x:foot:2", "text": "My foot fits in the shoe.", "asr": "My foot fits in the shoe.", "ok": true, "dur": 1.35}
+{"id": "x:good:1", "text": "You are a good friend.", "asr": "You are a good friend.", "ok": true, "dur": 1.16}
+{"id": "x:good:2", "text": "The soup tastes good.", "asr": "The soup tastes good.", "ok": true, "dur": 1.27}
+{"id": "x:wood:1", "text": "The table is made of wood.", "asr": "The table is made of wood.", "ok": true, "dur": 1.59}
+{"id": "x:wood:2", "text": "We put wood on the fire.", "asr": "We put wood on the fire.", "ok": true, "dur": 1.3}
+{"id": "x:hood:1", "text": "Pull up your hood.", "asr": "Pull up your hood.", "ok": true, "dur": 0.96}
+{"id": "x:hood:2", "text": "My coat has a hood.", "asr": "My coat has a hood.", "ok": true, "dur": 1.17}
+{"id": "x:stood:1", "text": "I stood on one leg.", "asr": "I stood on one leg.", "ok": true, "dur": 1.22}
+{"id": "x:stood:2", "text": "We stood in line.", "asr": "We stood in line.", "ok": true, "dur": 1.0}
+{"id": "x:shook:1", "text": "I shook the rattle.", "asr": "I shook the rattle.", "ok": true, "dur": 1.02}
+{"id": "x:shook:2", "text": "The dog shook off the water.", "asr": "The dog shook off the water.", "ok": true, "dur": 1.42}
+{"id": "x:wool:1", "text": "Sheep give us wool.", "asr": "Sheep give us wool.", "ok": true, "dur": 1.11}
+{"id": "x:wool:2", "text": "My hat is made of wool.", "asr": "My hat is made of wool.", "ok": true, "dur": 1.45}
+{"id": "x:out:1", "text": "Let's go out to play.", "asr": "Let's go out to play.", "ok": true, "dur": 1.27}
+{"id": "x:out:2", "text": "Take the trash out.", "asr": "Take the trash out.", "ok": true, "dur": 1.09}
+{"id": "x:loud:1", "text": "The drum is loud.", "asr": "The drum is loud.", "ok": true, "dur": 1.04}
+{"id": "x:loud:2", "text": "Do not be so loud.", "asr": "Do not be so loud.", "ok": true, "dur": 1.18}
+{"id": "x:cloud:1", "text": "I see a white cloud.", "asr": "I see a white cloud.", "ok": true, "dur": 1.12}
+{"id": "x:cloud:2", "text": "The cloud looks like a bunny.", "asr": "The cloud looks like a bunny.", "ok": true, "dur": 1.52}
+{"id": "x:house:1", "text": "My house has a red door.", "asr": "My house has a red door.", "ok": true, "dur": 1.43}
+{"id": "x:house:2", "text": "We painted the house blue.", "asr": "We painted the house blue.", "ok": true, "dur": 1.33}
+{"id": "x:mouse:1", "text": "The mouse ate the cheese.", "asr": "The mouse ate the cheese.", "ok": true, "dur": 1.21}
+{"id": "x:mouse:2", "text": "A mouse is small.", "asr": "A mouse is small.", "ok": true, "dur": 1.02}
+{"id": "x:round:1", "text": "A ball is round.", "asr": "A ball is round.", "ok": true, "dur": 1.02}
+{"id": "x:round:2", "text": "The table is round.", "asr": "The table is round.", "ok": true, "dur": 1.16}
+{"id": "x:sound:1", "text": "I hear a sound.", "asr": "I hear a sound.", "ok": true, "dur": 0.95}
+{"id": "x:sound:2", "text": "What is that sound?", "asr": "What is that sound?", "ok": true, "dur": 1.07}
+{"id": "x:found:1", "text": "I found my shoe.", "asr": "I found my shoe.", "ok": true, "dur": 0.96}
+{"id": "x:found:2", "text": "She found a penny.", "asr": "She found a penny.", "ok": true, "dur": 1.01}
+{"id": "x:ground:1", "text": "The leaf fell to the ground.", "asr": "The leaf fell to the ground.", "ok": true, "dur": 1.41}
+{"id": "x:ground:2", "text": "Sit on the ground.", "asr": "Sit on the ground.", "ok": true, "dur": 0.98}
+{"id": "x:mouth:1", "text": "Open your mouth.", "asr": "Open your mouse.", "ok": false, "dur": 0.94}
+{"id": "x:mouth:2", "text": "I chew with my mouth shut.", "asr": "I chew with my mouth shut.", "ok": true, "dur": 1.47}
+{"id": "x:south:1", "text": "Birds fly south in winter.", "asr": "Birds fly south in winter.", "ok": true, "dur": 1.57}
+{"id": "x:south:2", "text": "We drove south to the beach.", "asr": "We drove south to the beach.", "ok": true, "dur": 1.5}
+{"id": "x:shout:1", "text": "Do not shout inside.", "asr": "Do not shout inside.", "ok": true, "dur": 1.22}
+{"id": "x:shout:2", "text": "I shout for joy.", "asr": "I shout for joy.", "ok": true, "dur": 1.04}
+{"id": "x:count:1", "text": "I can count to ten.", "asr": "I can count to 10.", "ok": true, "dur": 1.23}
+{"id": "x:count:2", "text": "Count the apples.", "asr": "Count the apples.", "ok": true, "dur": 1.04}
+{"id": "x:couch:1", "text": "We sit on the couch.", "asr": "We sit on the couch.", "ok": true, "dur": 1.17}
+{"id": "x:couch:2", "text": "The dog sleeps on the couch.", "asr": "The dog sleeps on the couch.", "ok": true, "dur": 1.49}
+{"id": "x:proud:1", "text": "I am proud of you.", "asr": "I am proud of you.", "ok": true, "dur": 0.98}
+{"id": "x:proud:2", "text": "She felt proud of her work.", "asr": "She felt proud of her work.", "ok": true, "dur": 1.41}
+{"id": "x:cow:1", "text": "The cow says moo.", "asr": "The cow says moo.", "ok": true, "dur": 0.98}
+{"id": "x:cow:2", "text": "A cow gives milk.", "asr": "A cow gives milk.", "ok": true, "dur": 1.16}
+{"id": "x:how:1", "text": "How are you today?", "asr": "How are you today?", "ok": true, "dur": 0.97}
+{"id": "x:how:2", "text": "Show me how to do it.", "asr": "Show me how to do it.", "ok": true, "dur": 1.11}
+{"id": "x:now:1", "text": "It is time to go now.", "asr": "It is time to go now.", "ok": true, "dur": 1.31}
+{"id": "x:now:2", "text": "I am ready now.", "asr": "I am ready now.", "ok": true, "dur": 0.92}
+{"id": "x:wow:1", "text": "Wow, that is a big cake!", "asr": "Wow, that is a big cake.", "ok": true, "dur": 1.36}
+{"id": "x:wow:2", "text": "I said wow when I saw it.", "asr": "I said wow when I saw it.", "ok": true, "dur": 1.49}
+{"id": "x:down:1", "text": "Sit down, please.", "asr": "Sit down please.", "ok": true, "dur": 1.09}
+{"id": "x:down:2", "text": "The ball rolled down the hill.", "asr": "The ball rolled down the hills.", "ok": true, "dur": 1.44}
+{"id": "x:town:1", "text": "Our town has a big park.", "asr": "Our town has a big park.", "ok": true, "dur": 1.57}
+{"id": "x:town:2", "text": "Let's walk to town.", "asr": "Let's walk to town.", "ok": true, "dur": 1.24}
+{"id": "x:brown:1", "text": "The bear is brown.", "asr": "The bear is brown.", "ok": true, "dur": 1.02}
+{"id": "x:brown:2", "text": "I have brown shoes.", "asr": "I have brown shoes.", "ok": true, "dur": 1.17}
+{"id": "x:crown:1", "text": "The king wears a crown.", "asr": "The king wears a crown.", "ok": true, "dur": 1.26}
+{"id": "x:crown:2", "text": "Her crown is made of gold.", "asr": "Her crown is made of gold.", "ok": true, "dur": 1.56}
+{"id": "x:clown:1", "text": "The clown made me laugh.", "asr": "The clown made me laugh.", "ok": true, "dur": 1.31}
+{"id": "x:clown:2", "text": "A clown has a red nose.", "asr": "A clown has a red nose.", "ok": true, "dur": 1.56}
+{"id": "x:owl:1", "text": "An owl says hoot.", "asr": "An owl says hoot.", "ok": true, "dur": 1.08}
+{"id": "x:owl:2", "text": "The owl sleeps in the day.", "asr": "The owl sleeps in the day.", "ok": true, "dur": 1.38}
+{"id": "x:howl:1", "text": "Wolves howl at the moon.", "asr": "Wolves howl at the moon.", "ok": true, "dur": 1.28}
+{"id": "x:howl:2", "text": "I heard a dog howl.", "asr": "I heard a dog howl.", "ok": true, "dur": 1.14}
+{"id": "x:growl:1", "text": "Bears growl loudly.", "asr": "Bears growl loudly.", "ok": true, "dur": 1.22}
+{"id": "x:growl:2", "text": "I heard the dog growl.", "asr": "I heard the dog growl.", "ok": true, "dur": 1.23}
+{"id": "x:flower:1", "text": "The flower smells sweet.", "asr": "The flower smells sweet.", "ok": true, "dur": 1.38}
+{"id": "x:flower:2", "text": "I picked a flower.", "asr": "I picked a flower.", "ok": true, "dur": 1.04}
+{"id": "x:shower:1", "text": "I take a shower.", "asr": "I take a shower.", "ok": true, "dur": 1.01}
+{"id": "x:shower:2", "text": "A rain shower passed by.", "asr": "A rain shower passed by.", "ok": true, "dur": 1.43}
+{"id": "x:coin:1", "text": "I found a coin.", "asr": "I found a coin.", "ok": true, "dur": 0.93}
+{"id": "x:coin:2", "text": "Flip the coin.", "asr": "Flip the coin.", "ok": true, "dur": 0.89}
+{"id": "x:oil:1", "text": "Cook the egg in oil.", "asr": "Cook the egg in oil.", "ok": true, "dur": 1.15}
+{"id": "x:oil:2", "text": "The car needs oil.", "asr": "The car needs oil.", "ok": true, "dur": 0.99}
+{"id": "x:boil:1", "text": "Boil the water for pasta.", "asr": "Boil the water for pasta.", "ok": true, "dur": 1.51}
+{"id": "x:boil:2", "text": "The soup began to boil.", "asr": "The soup began to boil.", "ok": true, "dur": 1.42}
+{"id": "x:soil:1", "text": "Plants grow in soil.", "asr": "Plants grow in soil.", "ok": true, "dur": 1.27}
+{"id": "x:soil:2", "text": "The soil is wet.", "asr": "The soil is wet.", "ok": true, "dur": 1.05}
+{"id": "x:point:1", "text": "Point to the red one.", "asr": "Point to the red one.", "ok": true, "dur": 1.11}
+{"id": "x:point:2", "text": "The pencil has a sharp point.", "asr": "The pencil has a sharp point.", "ok": true, "dur": 1.66}
+{"id": "x:join:1", "text": "Come join our game.", "asr": "Come join our game.", "ok": true, "dur": 1.13}
+{"id": "x:join:2", "text": "I want to join the team.", "asr": "I want to join the team.", "ok": true, "dur": 1.25}
+{"id": "x:foil:1", "text": "Wrap the food in foil.", "asr": "Wrap the food in foil.", "ok": true, "dur": 1.31}
+{"id": "x:foil:2", "text": "The foil is shiny.", "asr": "The foil is shiny.", "ok": true, "dur": 1.07}
+{"id": "x:coil:1", "text": "The snake curled into a coil.", "asr": "The snake curled into a coil.", "ok": true, "dur": 1.51}
+{"id": "x:coil:2", "text": "Coil the rope up.", "asr": "Coil the rope up.", "ok": true, "dur": 1.03}
+{"id": "x:spoil:1", "text": "Do not spoil the surprise.", "asr": "Do not spoil the surprise.", "ok": true, "dur": 1.47}
+{"id": "x:spoil:2", "text": "Milk will spoil in the sun.", "asr": "Milk will spoil in the sun.", "ok": true, "dur": 1.45}
+{"id": "x:noise:1", "text": "What is that noise?", "asr": "What is that noise?", "ok": true, "dur": 1.12}
+{"id": "x:noise:2", "text": "The truck makes a loud noise.", "asr": "The truck makes a loud noise.", "ok": true, "dur": 1.54}
+{"id": "x:boy:1", "text": "The boy kicked the ball.", "asr": "The boy kicks the ball.", "ok": true, "dur": 1.17}
+{"id": "x:boy:2", "text": "That boy is my brother.", "asr": "That boy is my brother.", "ok": true, "dur": 1.33}
+{"id": "x:toy:1", "text": "This is my favorite toy.", "asr": "This is my favorite toy.", "ok": true, "dur": 1.44}
+{"id": "x:toy:2", "text": "I got a new toy.", "asr": "I got a new toy.", "ok": true, "dur": 1.06}
+{"id": "x:joy:1", "text": "The puppy jumps for joy.", "asr": "The puppy jumps for joy.", "ok": true, "dur": 1.38}
+{"id": "x:joy:2", "text": "Singing brings me joy.", "asr": "Singing brings me joy.", "ok": true, "dur": 1.3}
+{"id": "x:enjoy:1", "text": "I enjoy playing outside.", "asr": "I enjoy playing outside.", "ok": true, "dur": 1.44}
+{"id": "x:enjoy:2", "text": "We enjoy a good story.", "asr": "We enjoy a good story.", "ok": true, "dur": 1.28}
+{"id": "x:cowboy:1", "text": "The cowboy rides a horse.", "asr": "The cowboy rides a horse.", "ok": true, "dur": 1.46}
+{"id": "x:cowboy:2", "text": "A cowboy wears a big hat.", "asr": "A cowboy wears a big hat.", "ok": true, "dur": 1.63}
+{"id": "x:soy:1", "text": "I drink soy milk.", "asr": "I drink soy milk.", "ok": true, "dur": 1.1}
+{"id": "x:soy:2", "text": "Soy sauce is salty.", "asr": "Soy sauce is salty.", "ok": true, "dur": 1.25}
+{"id": "x:tack:2", "text": "This tack is small and sharp.", "asr": "This tack is small and sharp.", "ok": true, "dur": 1.54}
+{"id": "x:peck:1", "text": "The bird will peck the seed.", "asr": "The bird will peck the seed.", "ok": true, "dur": 1.32}
+{"id": "x:snake:1", "text": "The snake hid in the grass.", "asr": "The snake hid in the grass.", "ok": true, "dur": 1.49}
+{"id": "x:rule:2", "text": "We follow the rule at school.", "asr": "We follow the rule at school.", "ok": true, "dur": 1.41}
+{"id": "x:mouth:1", "text": "Open your mouth wide.", "asr": "Open your mouth wide.", "ok": true, "dur": 1.23}

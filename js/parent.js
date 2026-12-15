@@ -95,6 +95,12 @@
     else {
       h += '<p class="p-note">These ' + flagged.length + ' clips were not recognised cleanly by the automatic check. Many will be fine. Listen, and re-record any that sound off.</p><div class="p-list">' + flagged.map(function (w) { return wordRow(w); }).join('') + '</div>';
     }
+    var fx = (A.index.checkx || []);
+    if (fx.length) {
+      h += '<p class="p-note">In these ' + fx.length + ' sentences the automatic check heard a slightly different form of the word (for example "hills" for "hill").</p><div class="p-list">' + fx.map(function (x) {
+        return '<div class="p-rec"><b>' + esc(x[0].split(':')[1]) + '</b><span>' + esc(x[1]) + '</span><button type="button" class="p-mini" data-act="play" data-id="' + esc(x[0]) + '">Hear</button></div>';
+      }).join('') + '</div>';
+    }
     return h;
   }
   function wordRow(w) {
@@ -102,6 +108,7 @@
     return '<div class="p-rec" data-w="' + esc(w) + '"><b>' + esc(w) + '</b>' +
       '<button type="button" class="p-mini" data-act="play" data-id="w:' + esc(w) + '">Hear</button>' +
       '<button type="button" class="p-mini" data-act="play" data-id="s:' + esc(w) + '">Hear slow</button>' +
+      (A.has('x:' + w + ':1') ? '<button type="button" class="p-mini" data-act="play" data-id="x:' + esc(w) + ':1">Sentence 1</button><button type="button" class="p-mini" data-act="play" data-id="x:' + esc(w) + ':2">Sentence 2</button>' : '') +
       '<button type="button" class="p-mini rec" data-act="rec" data-id="w:' + esc(w) + '">' + (has ? 'Re-record' : 'Record') + '</button>' +
       '<button type="button" class="p-mini rec" data-act="rec" data-id="s:' + esc(w) + '">' + (hasS ? 'Re-record slow' : 'Record slow') + '</button>' +
       (has || hasS ? '<button type="button" class="p-mini" data-act="delrec" data-ids="w:' + esc(w) + ',s:' + esc(w) + '">Use built-in</button>' : '') + '</div>';
@@ -135,7 +142,8 @@
     h += '<h3>Play</h3>' +
       '<div class="p-row"><label>Words per session: <select data-set="len" data-num="1">' + [6, 8, 10, 12, 15].map(function (n) { return opt(n, n, s.settings.len); }).join('') + '</select></label></div>' +
       '<div class="p-row"><label>Spelling-bee rounds (review words spelled with no boxes and no hints): <select data-set="bee" data-bool="1">' + opt(true, 'On', s.settings.bee) + opt(false, 'Off', s.settings.bee) + '</select></label></div>' +
-      '<div class="p-row"><label>Letters on offer: <select data-set="kb">' + opt('auto', 'Grows with his level', s.settings.kb) + opt('full', 'Every consonant, always', s.settings.kb) + '</select></label></div>' +
+      '<div class="p-row"><label>Letters on offer: <select data-set="kb">' + opt('auto', 'All vowels and 9 to 15 consonants, growing with his level', s.settings.kb) + opt('full', 'Every consonant, always', s.settings.kb) + '</select></label></div>' +
+      '<div class="p-row"><label>Bubble game after each finished session: <select data-set="game" data-bool="1">' + opt(true, 'On', s.settings.game !== false) + opt(false, 'Off', s.settings.game !== false) + '</select></label></div>' +
       '<div class="p-row"><label>Working level: <select data-act-change="level">' + d.levels.map(function (lv, i) { return opt(i, (i + 1) + '. ' + lv.title, s.cur); }).join('') + '</select></label></div>' +
       '<div class="p-row"><button type="button" class="p-btn" data-act="replace">Run the placement game again</button></div>';
     h += '<h3>Backup</h3><p class="p-note">Progress lives on this device only. Copy the backup code somewhere safe now and then (Notes, email to yourself). Voice recordings are not included.</p>' +
@@ -151,9 +159,11 @@
   /* ---------- Help ---------- */
   function vHelp() {
     return '<h3>How a word works</h3><ul>' +
-      '<li><b>New words</b> are built sound by sound. Each box is one sound, so "ship" has three boxes and <i>sh</i> is one tile. A wrong tile just wobbles; a second miss replays the word slowly; a third makes the right tile glow.</li>' +
-      '<li><b>Review words</b> are spelling-bee rounds: no boxes, single letters only, and nothing is checked until he taps the green check. If it is not right, the game rebuilds the word with him straight away.</li>' +
-      '<li>The speaker repeats the word. The turtle says it slowly. The speaker-with-question-mark repeats the instructions.</li></ul>' +
+      '<li>He always spells <b>one letter at a time</b>. Letter pairs such as <i>sh</i>, <i>ee</i> or <i>ar</i> appear as pairs only in the queen bee lessons.</li>' +
+      '<li><b>New words</b> show one box per sound, so "ship" has three boxes and the first box is wide because that sound takes two letters. A wrong letter just wobbles; a second miss replays the word slowly; a third makes the right letter glow.</li>' +
+      '<li><b>Review words</b> are spelling-bee rounds: no boxes, and nothing is checked until he taps the green check. If it is not right, the game rebuilds the word with him straight away.</li>' +
+      '<li>The speaker repeats the word. The turtle says it slowly. The speech bubble uses it in a sentence (two per word, taking turns). The speaker with a question mark repeats the instructions.</li>' +
+      '<li>Finishing a session earns one <b>bubble game</b>: he pops the bubbles that match the queen bee\'s letter. It leans on letters he has mixed up, and it can be switched off in Settings.</li></ul>' +
       '<h3>How mastery works</h3><ul>' +
       '<li>A word spelled right the first time comes back two days later as a bee round. Right again, and it is known by heart.</li>' +
       '<li>A missed word becomes a <b>sleepy bee</b>. It returns a few words later, again the next day, and needs three clean spellings on different days to be known by heart.</li>' +

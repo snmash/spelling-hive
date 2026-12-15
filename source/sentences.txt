@@ -1,0 +1,736 @@
+cat|The cat sat on my lap.|My cat likes to nap.
+hat|Put a hat on your head.|My hat is big and red.
+bat|A bat flies at night.|Hit the ball with the bat.
+rat|A rat has a long tail.|The rat ran into a hole.
+mat|Wipe your feet on the mat.|The dog sleeps on a mat.
+map|The map shows us the way.|We found the park on the map.
+cap|He wore a red cap.|Put the cap back on the pen.
+nap|The baby took a nap.|I am sleepy and need a nap.
+bag|Put the apples in the bag.|My bag is full of books.
+tag|We played tag at the park.|The tag shows the price.
+van|We rode in a big van.|The van is full of boxes.
+pan|Cook the egg in a pan.|The pan is very hot.
+can|I can jump very high.|Open the can of beans.
+fan|The fan keeps us cool.|Turn on the fan, please.
+jam|I like jam on my toast.|She put jam on the bread.
+ham|I ate ham for lunch.|He likes ham and cheese.
+dad|My dad gives me a ride.|I hug my dad every day.
+sad|She was sad when it rained.|A hug helps when you feel sad.
+mad|He got mad and stomped his feet.|Please do not be mad at me.
+pig|The pig rolls in the mud.|A pig says oink.
+big|An elephant is very big.|I have a big red ball.
+dig|Dogs dig holes in the yard.|Let's dig in the sand.
+wig|The clown wore a funny wig.|She put on a pink wig.
+pin|A pin is very sharp.|Hold the paper up with a pin.
+bin|Put the toys in the bin.|The trash goes in the bin.
+fin|A shark has a fin.|The fish moved its fin.
+win|I hope we win the game.|Did you win the race?
+lip|I bit my lip.|He has jam on his lip.
+zip|Zip up your coat.|Can you zip my bag?
+tip|The tip of the pencil broke.|Stand on the tip of your toes.
+dip|Dip the chip in the sauce.|I dip my toes in the water.
+hip|Put your hand on your hip.|She bumped her hip on the table.
+sit|Please sit on the chair.|Let's sit on the rug.
+hit|He hit the ball hard.|I hit the drum with a stick.
+lid|Put the lid on the pot.|The jar has a tight lid.
+bib|The baby wears a bib.|Her bib has food on it.
+rib|He poked me in the rib.|I ate a rib for dinner.
+six|I have six crayons.|My sister is six years old.
+mix|Mix the eggs and the milk.|We mix red and blue paint.
+fix|Dad can fix my bike.|Let's fix the broken toy.
+him|I gave him a cookie.|We waved at him.
+dog|The dog wags its tail.|My dog loves to play fetch.
+log|The frog sat on a log.|We put a log on the fire.
+fog|I can not see in the fog.|The fog hid the hills.
+jog|We jog around the park.|Mom likes to jog in the morning.
+hog|A hog is a big pig.|The hog ate all the corn.
+hot|The soup is too hot.|It is hot in the sun.
+pot|The soup is in the pot.|Put the plant in a pot.
+dot|Draw a dot on the paper.|The ladybug has a black dot.
+got|I got a new book.|She got wet in the rain.
+not|I am not tired yet.|Do not touch the stove.
+lot|I have a lot of toys.|We ate a lot of grapes.
+box|The toy came in a box.|Put the blocks in the box.
+fox|The fox has a bushy tail.|A red fox ran by.
+mop|Clean the floor with a mop.|The mop is wet.
+top|The bird sat on top of the tree.|Put the lid on top.
+hop|A bunny can hop.|Can you hop on one foot?
+pop|The balloon went pop.|Pop the bubbles with your finger.
+mom|My mom gives the best hugs.|I helped my mom cook.
+job|You did a good job.|Her job is to help animals.
+rod|He fishes with a rod.|The curtain hangs on a rod.
+nod|Nod your head for yes.|I saw him nod at me.
+sun|The sun is bright today.|The sun comes up in the morning.
+run|I can run very fast.|Let's run to the swings.
+fun|The party was so much fun.|It is fun to play outside.
+bun|I ate a burger on a bun.|The bun is soft and warm.
+bus|We ride the bus to school.|The yellow bus is here.
+cup|I drink milk from a cup.|My cup is empty.
+pup|The pup wagged its tail.|A pup is a baby dog.
+bug|A bug crawled on the leaf.|I found a green bug.
+rug|The cat sleeps on the rug.|We sat on the soft rug.
+mug|Dad drinks coffee from a mug.|My mug has a bear on it.
+hug|Give me a big hug.|I hug my teddy bear.
+jug|Pour water from the jug.|The jug is full of juice.
+dug|The dog dug a hole.|We dug in the sand.
+tub|I take a bath in the tub.|The tub is full of bubbles.
+sub|A sub goes under the sea.|The sub went deep down.
+rub|Rub your hands to get warm.|I rub the dog's belly.
+nut|The squirrel ate a nut.|A nut has a hard shell.
+hut|They sleep in a little hut.|The hut is made of sticks.
+mud|The pig sat in the mud.|My boots are full of mud.
+bud|The flower bud will open soon.|I see a bud on the plant.
+gum|Do not swallow your gum.|I blew a bubble with my gum.
+hum|I hum a happy song.|Bees hum as they fly.
+up|The balloon went up in the sky.|Stand up, please.
+bed|I sleep in my bed.|Time to go to bed.
+red|The apple is red.|I have a red truck.
+fed|I fed the fish.|She fed the baby.
+hen|The hen laid an egg.|A hen says cluck.
+pen|I write with a pen.|The pen has blue ink.
+ten|I have ten fingers.|Count to ten with me.
+men|Two men fixed the road.|The men carried a big box.
+den|The fox sleeps in its den.|A bear sleeps in a den.
+net|I caught a fish in the net.|The ball went into the net.
+wet|My socks got wet.|The dog is wet from the rain.
+jet|The jet flew very fast.|A jet is a fast plane.
+pet|My pet is a hamster.|Can I pet your dog?
+vet|The vet helps sick animals.|We took the cat to the vet.
+get|I will get my shoes.|Can you get the ball?
+let|Please let me help.|Mom let me stay up late.
+set|Please set the table.|I have a set of blocks.
+met|I met a new friend today.|We met at the park.
+leg|I hurt my leg.|The table has a broken leg.
+beg|Dogs beg for treats.|I beg you to stay.
+peg|Hang your coat on the peg.|The peg fits in the hole.
+web|The spider made a web.|A fly got stuck in the web.
+yes|I said yes to the cake.|Yes, I can help you.
+hem|The hem of my dress ripped.|Mom fixed the hem of my pants.
+yet|I am not done yet.|Is it time yet?
+bit|I bit into the apple.|I am a little bit tired.
+but|I am small but strong.|I like peas but not beans.
+bet|I bet you can do it.|I bet it will rain today.
+bad|The milk went bad.|I had a bad dream.
+bid|We bid them goodbye at the door.|I bid you good night.
+pat|Pat the dog gently.|Give yourself a pat on the back.
+pit|A peach has a pit inside.|The ball fell in the pit.
+tap|Tap the drum with your hand.|Water comes out of the tap.
+tan|The puppy is tan and white.|He wore tan pants.
+tin|The cookies are in a tin.|The can is made of tin.
+rag|Wipe the table with a rag.|The rag is wet and dirty.
+rig|The big rig drove down the road.|A rig is a very big truck.
+lap|The kitten sat on my lap.|I ran one lap around the track.
+sip|Take a sip of water.|I sip my juice slowly.
+sap|Sap is sticky and comes from trees.|The tree sap got on my hands.
+dim|The light is dim at night.|It is too dim to see the page.
+dam|Beavers build a dam.|The dam holds back the water.
+hid|I hid under the bed.|The cat hid in a box.
+had|I had eggs for breakfast.|We had fun at the zoo.
+wag|Dogs wag their tails.|Watch the puppy wag its tail.
+fat|The cat is fat and fluffy.|That is a big fat pumpkin.
+fit|These shoes do not fit.|The toy can fit in my hand.
+sat|I sat on the chair.|The bird sat on the fence.
+gap|I have a gap in my teeth.|The dog ran through a gap in the fence.
+kid|The kid rode a bike.|A baby goat is called a kid.
+kit|We built a robot from a kit.|The first aid kit has bandages.
+keg|A keg is a small barrel.|The keg was full of juice.
+kin|Your family is your kin.|All my kin came to the party.
+cub|The bear cub followed its mom.|A baby lion is a cub.
+cod|A cod is a kind of fish.|We ate cod for dinner.
+cop|The cop helped us cross the street.|A cop drives a police car.
+cot|I slept on a cot at camp.|The cot is a small bed.
+cob|I ate corn on the cob.|The corn cob was yellow.
+cab|We took a cab to the airport.|The yellow cab stopped for us.
+cut|Cut the paper with scissors.|I got a cut on my knee.
+cog|A cog is a wheel with teeth.|The clock has a cog inside.
+duck|The duck swims in the pond.|A duck says quack.
+luck|Good luck in your game!|I had good luck today.
+tuck|Tuck in your shirt.|Mom will tuck me into bed.
+puck|He hit the puck with his stick.|The hockey puck slid on the ice.
+sock|I lost one sock.|My sock has a hole.
+rock|I found a smooth rock.|The lizard sat on a rock.
+lock|Lock the door, please.|The key opens the lock.
+dock|The boat is at the dock.|We fished from the dock.
+back|I carry a bag on my back.|Come back soon!
+pack|Pack your bag for the trip.|I got a pack of stickers.
+sack|The sack is full of potatoes.|He carried a big sack.
+tack|Hang the picture with a tack.|This tack is small and sharp.
+rack|Hang your coat on the rack.|The bikes are on the rack.
+kick|Kick the ball to me.|I can kick very far.
+sick|I stayed home sick today.|She feels sick and needs rest.
+pick|Pick a card from the pile.|We pick apples from the tree.
+lick|I lick my ice cream.|The dog gave me a lick.
+tick|The clock goes tick tock.|I hear the tick of the clock.
+neck|A giraffe has a long neck.|I wear a scarf on my neck.
+deck|We ate lunch on the deck.|Shuffle the deck of cards.
+peck|The bird will peck the seed.|The bird gave a peck at the bread.
+bell|Ring the bell.|The bell rings at school.
+tell|Tell me a story.|Can you tell me your name?
+sell|They sell apples at the store.|I will sell lemonade.
+yell|Do not yell inside.|We yell and cheer at the game.
+well|You did very well.|They got water from the well.
+hill|We ran up the hill.|I rode my sled down the hill.
+fill|Fill the cup with water.|Let's fill the bucket with sand.
+will|I will help you.|It will be sunny today.
+pill|The doctor gave me a pill.|Take the pill with water.
+doll|She plays with her doll.|The doll has a blue dress.
+gull|A gull flew over the sea.|The gull ate my sandwich.
+off|Turn off the light.|Take off your shoes.
+puff|A puff of smoke went up.|I blew a puff of air.
+huff|I huff and puff up the hill.|He left in a huff.
+cuff|The cuff of my sleeve is wet.|Roll up the cuff of your pants.
+miss|I miss my grandma.|Do not miss the bus.
+kiss|Give your mom a kiss.|I blew a kiss goodbye.
+hiss|Snakes hiss when they are scared.|I heard the cat hiss.
+mess|My room is a mess.|Clean up the mess, please.
+boss|The boss tells us what to do.|She is the boss of the shop.
+toss|Toss the ball to me.|I toss the coin in the air.
+buzz|Bees buzz around the flowers.|I hear a buzz in my ear.
+fizz|The soda has a lot of fizz.|Hear the bubbles fizz.
+fuzz|The peach has soft fuzz.|There is fuzz on my sweater.
+jazz|We danced to jazz music.|Grandpa loves to play jazz.
+ship|The ship sails on the sea.|A big ship came to the dock.
+shop|We shop for food.|The toy shop is open.
+shed|The tools are in the shed.|Dad built a shed in the yard.
+shut|Shut the door, please.|My eyes are shut.
+shin|I bumped my shin on the table.|The ball hit my shin.
+shot|The nurse gave me a shot.|He took a shot at the goal.
+shell|I found a shell on the beach.|A turtle has a hard shell.
+fish|The fish swims in the tank.|I caught a big fish.
+dish|Wash your dish in the sink.|The dish is full of fruit.
+wish|Make a wish and blow.|I wish I could fly.
+rush|We had to rush to the bus.|Do not rush your work.
+hush|Hush, the baby is asleep.|Hush now and listen.
+cash|She paid with cash.|I keep my cash in a jar.
+mash|Mash the potatoes with a fork.|I mash the banana for the baby.
+dash|I dash to the door.|We made a dash for the bus.
+rash|I have an itchy rash.|The rash on my arm is red.
+mesh|The net is made of mesh.|The bag has a mesh pocket.
+chip|I ate one chip.|The cup has a chip in it.
+chin|I have food on my chin.|He rubbed his chin.
+chop|Chop the carrots for the soup.|We chop wood for the fire.
+chat|I chat with my friend.|Let's have a little chat.
+chess|Grandpa taught me to play chess.|We play chess on a board.
+chill|There is a chill in the air.|Chill the juice in the fridge.
+check|Check your work.|Let me check the time.
+chick|The chick came out of the egg.|A baby hen is a chick.
+chug|The train goes chug chug.|I hear the engine chug along.
+chum|He is my best chum.|I play with my chum at school.
+much|Thank you so much.|How much milk is left?
+rich|The king is very rich.|The cake is rich and sweet.
+such|It is such a nice day.|You are such a good friend.
+thin|The paper is thin.|A thin slice of cheese, please.
+thick|The book is thick.|I like thick slices of bread.
+thud|The book fell with a thud.|I heard a loud thud.
+this|I like this book.|This is my friend.
+that|Look at that bird.|I want that one.
+then|We ate, and then we played.|First wash, then dry.
+them|I gave them a gift.|Tell them to come in.
+bath|I take a bath at night.|The bath is nice and warm.
+math|I like to do math.|We count in math class.
+path|Follow the path in the woods.|The path goes to the lake.
+moth|A moth flew to the light.|The moth has soft wings.
+with|Come play with me.|I eat soup with a spoon.
+when|Tell me when you are ready.|When is your birthday?
+whip|Whip the cream until it is fluffy.|The rider cracked a whip.
+which|Which one do you want?|Tell me which way to go.
+stop|Stop at the red light.|The bus will stop here.
+step|Take one step forward.|Watch your step.
+spin|I spin around and around.|Watch the top spin.
+spot|The dog has a black spot.|This is my favorite spot.
+snap|I can snap my fingers.|The twig broke with a snap.
+swim|Fish swim in the sea.|I like to swim in the pool.
+sled|We ride a sled in the snow.|The sled went down the hill.
+slip|Do not slip on the ice.|I slip my shoes on.
+slug|A slug is slow and slimy.|The slug left a shiny trail.
+skip|I skip down the street.|Let's skip rope.
+flag|The flag waves on the pole.|Our flag is red, white, and blue.
+flip|Flip the pancake over.|I can do a flip.
+flat|The tire is flat.|The paper is flat on the desk.
+frog|The frog jumped in the pond.|A frog says ribbit.
+clap|Clap your hands.|We clap after the show.
+club|I joined the art club.|Our club meets on Monday.
+clip|Clip the papers together.|I wear a clip in my hair.
+crab|A crab walks sideways.|The crab has big claws.
+crib|The baby sleeps in a crib.|Her crib has soft blankets.
+drum|I bang on my drum.|The drum is very loud.
+drip|Water will drip from the tap.|I hear the rain drip.
+drop|Do not drop the glass.|A drop of rain fell on me.
+trip|We took a trip to the beach.|Do not trip on the rug.
+trap|The mouse got out of the trap.|We set a trap for the bug.
+twin|My twin looks just like me.|She has a twin sister.
+grin|He has a big grin.|I grin when I am happy.
+grab|Grab my hand.|I grab my coat and go.
+glad|I am glad you came.|She was glad to see me.
+plug|Pull the plug in the tub.|Plug in the lamp.
+plum|I ate a sweet plum.|The plum is purple.
+plan|We have a plan for today.|I plan to build a fort.
+plus|Two plus two is four.|One plus one is two.
+truck|The truck is big and loud.|A fire truck raced by.
+block|I put one block on top.|We walked around the block.
+black|The cat is black.|The night sky is black.
+brick|The house is made of brick.|He set a brick on the wall.
+brush|Brush your teeth.|I brush my hair.
+crash|The blocks fell with a crash.|I heard a loud crash.
+fresh|The bread is fresh and warm.|I like fresh fruit.
+smell|I smell cookies baking.|Flowers smell sweet.
+spill|Do not spill your milk.|I will wipe up the spill.
+still|Sit still, please.|It is still raining.
+stick|The dog found a stick.|Glue will stick the paper.
+snack|I want a snack.|An apple is a good snack.
+clock|The clock says it is noon.|Look at the clock on the wall.
+dress|She wore a blue dress.|I dress myself in the morning.
+grass|The grass is green.|We sat on the grass.
+cross|Cross the street with me.|Draw a cross on the map.
+sniff|Dogs sniff the ground.|I sniff the flower.
+cliff|The goat stood on a cliff.|Stay away from the cliff.
+fluff|The pillow is full of fluff.|The chick is a ball of fluff.
+flash|I saw a flash of light.|The camera has a flash.
+trash|Put the trash in the can.|We take out the trash.
+crush|Crush the can with your foot.|I crush the crackers for soup.
+glass|I drink from a glass.|The window is made of glass.
+press|Press the button.|I press the paper flat.
+drill|Dad made a hole with the drill.|We had a fire drill at school.
+grill|We cook burgers on the grill.|The grill is hot.
+skull|The skull protects your brain.|A pirate flag has a skull.
+spell|I can spell my name.|Can you spell the word cat?
+stuff|Put your stuff in the bag.|I have a lot of stuff.
+stiff|The new shoes are stiff.|My neck feels stiff.
+jump|I can jump high.|Frogs jump into the pond.
+bump|I got a bump on my head.|The car hit a bump.
+pump|Pump air into the tire.|We got gas at the pump.
+lamp|Turn on the lamp.|The lamp is by my bed.
+camp|We camp in a tent.|I go to summer camp.
+ramp|The car went up the ramp.|I rode my bike down the ramp.
+hand|Hold my hand.|Raise your hand.
+sand|I dig in the sand.|The sand is hot.
+land|The plane will land soon.|Cows graze on the land.
+band|The band plays music.|I have a band on my wrist.
+bend|Bend your knees.|The road has a bend.
+send|I will send you a card.|Send the ball back to me.
+mend|Grandma will mend my sock.|Can you mend the hole?
+pond|Ducks swim in the pond.|A frog hops into the pond.
+tent|We sleep in a tent.|The tent is green.
+went|We went to the zoo.|She went home.
+hunt|Owls hunt at night.|Let's hunt for treasure.
+mint|Mint gum is my favorite.|The mint leaf smells fresh.
+lunch|I eat lunch at noon.|What is for lunch?
+bench|We sat on the bench.|The park has a green bench.
+pinch|Add a pinch of salt.|Do not pinch your sister.
+punch|We drank fruit punch.|Punch a hole in the paper.
+inch|The bug is one inch long.|I grew an inch this year.
+nest|The bird sits in its nest.|There are eggs in the nest.
+best|You are my best friend.|I did my best.
+rest|I need to rest.|Rest your head on the pillow.
+west|The sun sets in the west.|We drove west to the sea.
+vest|He wore a warm vest.|My vest has two pockets.
+test|I took a test at school.|Let's test the new toy.
+fist|Make a fist with your hand.|He held a coin in his fist.
+list|Write a list of names.|Milk is on the shopping list.
+dust|There is dust on the shelf.|I dust the table.
+must|You must wear a helmet.|I must go to bed now.
+just|I just woke up.|It is just a little rain.
+fast|The car is fast.|I can run fast.
+last|I was last in line.|This is the last cookie.
+lost|I lost my shoe.|The dog was lost.
+milk|I drink milk every day.|Cows give us milk.
+belt|Buckle your seat belt.|My belt is too tight.
+melt|Ice will melt in the sun.|The snow began to melt.
+felt|I felt happy today.|The kitten felt soft.
+help|Can you help me?|I help my mom cook.
+gift|I got a gift for my birthday.|She wrapped the gift.
+lift|Lift the box with two hands.|Can you lift me up?
+left|Turn left at the corner.|I write with my left hand.
+soft|The kitten is soft.|My pillow is soft.
+desk|I sit at my desk.|The book is on the desk.
+mask|I wore a mask to the party.|The mask covers my face.
+ask|Ask me a question.|I will ask my mom.
+kept|I kept the shell I found.|She kept her room clean.
+next|You are next in line.|What comes next?
+elf|The elf wore a green hat.|An elf helped make the toys.
+shelf|The book is on the shelf.|Put the cup back on the shelf.
+ring|She wears a gold ring.|I heard the phone ring.
+sing|I like to sing songs.|Birds sing in the morning.
+king|The king wears a crown.|The king has a big castle.
+wing|The bird hurt its wing.|A plane has more than one wing.
+thing|What is that thing?|My favorite thing is my bike.
+bring|Bring your coat.|I will bring a snack.
+swing|I swing at the park.|Push me on the swing.
+sting|Bees can sting.|The sting hurt my arm.
+song|Sing me a song.|I know that song.
+long|A snake is long.|We waited a long time.
+strong|The ox is strong.|I am strong like a bear.
+hang|Hang up your coat.|Monkeys hang from trees.
+bang|The door shut with a bang.|I bang on the drum.
+sang|She sang a happy song.|We sang to the baby.
+rang|The bell rang at noon.|The phone rang two times.
+lung|A lung helps you breathe.|Air fills each lung.
+hung|I hung my coat on the hook.|The bat hung upside down.
+sung|We have sung this song before.|The song was sung by the kids.
+pink|The pig is pink.|I have a pink balloon.
+sink|Wash your hands in the sink.|A rock will sink in water.
+wink|I can wink one eye.|She gave me a wink.
+link|A chain has more than one link.|Link your arm with mine.
+think|I think it will rain.|Let me think about it.
+drink|I drink water.|May I have a drink?
+bank|We keep money in the bank.|I have a piggy bank.
+tank|The fish swim in the tank.|The tank is full of water.
+thank|Thank you for the gift.|I want to thank my teacher.
+honk|Geese honk as they fly.|The cars honk their horns.
+junk|The box is full of junk.|Throw away the junk.
+bunk|I sleep on the top bunk.|We have bunk beds.
+skunk|A skunk is black and white.|The skunk made a bad smell.
+trunk|An elephant has a long trunk.|The tree trunk is thick.
+cake|I ate a slice of cake.|The cake has candles.
+bake|We bake cookies.|I help bake bread.
+make|I make my bed.|Let's make a card.
+take|Take my hand.|I take the bus to school.
+wake|I wake up early.|Do not wake the baby.
+rake|Rake the leaves in the yard.|The rake is in the shed.
+lake|We swim in the lake.|Ducks float on the lake.
+snake|The snake hid in the grass.|A snake has no legs.
+shake|Shake the bottle.|I shake hands with my friend.
+game|Let's play a game.|We won the game.
+name|My name starts with a letter.|What is your name?
+same|We have the same hat.|The twins look the same.
+came|My friend came to play.|The dog came when I called.
+gate|Shut the gate behind you.|The gate is open.
+late|We were late for school.|It is late and time for bed.
+date|What is the date today?|A date is a sweet fruit.
+plate|Put the food on a plate.|My plate is clean.
+skate|I skate on the ice.|I lost one skate.
+tape|Tape the paper to the wall.|I need more tape.
+cape|The hero wears a cape.|My cape is red.
+grape|I ate a green grape.|A grape is small and sweet.
+shape|A circle is a round shape.|What shape is the window?
+wave|Wave goodbye.|A big wave hit the beach.
+cave|The bear sleeps in a cave.|It is dark in the cave.
+gave|I gave my mom a hug.|She gave me a book.
+save|Save some cake for me.|I save my coins in a jar.
+brave|The brave girl climbed the tree.|Be brave at the doctor.
+made|I made a card for you.|We made a fort.
+shade|We sat in the shade.|The tree gives shade.
+safe|We are safe at home.|Keep the money in the safe.
+whale|The whale swims in the sea.|A whale is very big.
+plane|The plane flies in the sky.|We rode on a plane.
+cane|Grandpa walks with a cane.|I ate a candy cane.
+mane|The lion has a big mane.|I brush the horse's mane.
+vase|Put the flowers in a vase.|The vase is on the table.
+chase|Dogs chase cats.|I chase the ball.
+bike|I ride my bike.|My bike has two wheels.
+like|I like ice cream.|Do you like dogs?
+hike|We hike up the hill.|The hike was long.
+kite|Fly a kite in the sky.|My kite has a long tail.
+bite|Take a bite of the apple.|The dog will not bite.
+white|Snow is white.|I have a white cat.
+time|What time is it?|It is time for lunch.
+lime|A lime is green and sour.|Squeeze the lime into the water.
+dime|A dime is a small coin.|I found a dime on the ground.
+five|I have five fingers on my hand.|My brother is five years old.
+dive|I dive into the pool.|Ducks dive for food.
+drive|Mom can drive the car.|We drive to the store.
+hive|Bees make honey in a hive.|The hive is full of honey.
+nine|I have nine stickers.|Count to nine.
+line|Stand in a line.|Draw a line on the paper.
+fine|I feel fine today.|It is a fine day for a walk.
+mine|That toy is mine.|The red cup is mine.
+pine|A pine tree stays green.|I smell the pine trees.
+shine|The stars shine at night.|I shine my shoes.
+vine|Grapes grow on a vine.|The vine climbs up the wall.
+hide|I hide behind the door.|Let's hide the gift.
+ride|I ride the bus.|Can I ride the pony?
+side|Stand by my side.|Turn the paper to the other side.
+wide|The river is wide.|Open your mouth wide.
+slide|I go down the slide.|We slide on the ice.
+pipe|Water flows in a pipe.|The pipe is leaking.
+ripe|The banana is ripe.|A ripe peach is sweet.
+wipe|Wipe your face.|I wipe the table clean.
+mile|We walked one mile.|The store is a mile away.
+smile|You have a nice smile.|I smile when I am happy.
+pile|I jumped in a pile of leaves.|Put the books in a pile.
+size|What size are your shoes?|The shirt is my size.
+prize|I won a prize.|The prize is a gold star.
+life|A cat has a good life.|I love my life.
+home|I am going home.|My home is warm and cozy.
+bone|The dog has a bone.|I broke a bone in my arm.
+cone|I ate an ice cream cone.|The cone is orange.
+stone|I threw a stone in the lake.|The wall is made of stone.
+rope|We jump rope at recess.|Tie the rope to the tree.
+hope|I hope you feel better.|I hope it snows.
+nose|I smell with my nose.|The clown has a red nose.
+rose|A rose smells sweet.|She gave me a red rose.
+hose|Water the plants with the hose.|The hose is long and green.
+those|Those shoes are mine.|Look at those birds.
+hole|The dog dug a hole.|My sock has a hole.
+pole|The flag is on a pole.|I slide down the pole.
+mole|A mole digs under the ground.|The mole has tiny eyes.
+note|I wrote a note to my mom.|She left a note on the door.
+vote|We vote for class leader.|I vote for pizza.
+joke|Tell me a funny joke.|The joke made me laugh.
+woke|I woke up early.|The noise woke the baby.
+smoke|Smoke came from the fire.|I smell smoke.
+broke|I broke my crayon.|The cup fell and broke.
+poke|Do not poke your brother.|I poke the dough.
+robe|I wear a robe after my bath.|The king has a red robe.
+globe|A globe shows the world.|Spin the globe.
+rode|I rode my bike.|We rode the bus.
+drove|Dad drove us to school.|We drove to the beach.
+stove|The pot is on the stove.|Do not touch the hot stove.
+froze|The lake froze in winter.|My fingers froze in the snow.
+cube|An ice cube is cold.|A cube has six sides.
+cute|The puppy is so cute.|What a cute baby.
+mule|A mule can carry a heavy load.|The mule ate some hay.
+tube|Squeeze the tube of toothpaste.|We float down the river on a tube.
+rule|Follow the rule.|We follow the rule at school.
+tune|I hum a happy tune.|She played a tune on the piano.
+flute|I play the flute.|The flute makes a sweet sound.
+mute|Press mute on the phone.|Put the television on mute.
+rude|It is rude to shout.|Do not be rude to others.
+bee|A bee makes honey.|The bee landed on a flower.
+see|I see a bird.|Can you see the moon?
+tree|I climb the tree.|The tree has green leaves.
+free|The bird is free to fly.|The balloons are free today.
+three|I have three cats.|Count to three.
+feet|I have two feet.|My feet are cold.
+meet|Nice to meet you.|Let's meet at the park.
+sheep|The sheep has soft wool.|A sheep says baa.
+sleep|I sleep in my bed.|Cats sleep a lot.
+keep|Keep your hands clean.|You can keep the sticker.
+deep|The pool is deep.|Take a deep breath.
+jeep|We rode in a jeep.|The jeep drove up the hill.
+week|There are seven days in a week.|I see grandma every week.
+seed|Plant the seed in the dirt.|A seed grows into a plant.
+feed|I feed the cat.|We feed the ducks.
+need|I need a drink of water.|Plants need sun.
+green|Grass is green.|I like the green crayon.
+queen|The queen wears a crown.|The queen bee rules the hive.
+teeth|Brush your teeth.|A shark has sharp teeth.
+sweet|Candy is sweet.|The honey is sweet.
+wheel|A bike has more than one wheel.|The wheel goes round and round.
+feel|I feel happy.|Feel how soft the kitten is.
+peel|Peel the banana.|The orange peel smells good.
+heel|My heel hurts.|The sock has a hole in the heel.
+eat|I eat an apple.|Let's eat lunch.
+sea|Fish swim in the sea.|The sea is deep and blue.
+tea|Grandma drinks hot tea.|We had a tea party.
+pea|A pea is small and green.|One pea rolled off my plate.
+leaf|A leaf fell from the tree.|The bug sat on a leaf.
+bean|I planted a bean.|The bean grew into a vine.
+team|Our team won the game.|I am on the red team.
+seat|Sit in your seat.|This seat is mine.
+meat|The lion eats meat.|We cooked meat on the grill.
+heat|The sun gives us heat.|Turn on the heat.
+beach|We play at the beach.|The beach has soft sand.
+peach|I ate a juicy peach.|A peach is soft and sweet.
+teach|I will teach you a song.|Can you teach me to swim?
+reach|I can reach the shelf.|Reach for the sky.
+beak|The bird has a yellow beak.|A duck eats with its beak.
+speak|Please speak softly.|I can speak two languages.
+clean|My hands are clean.|Let's clean the room.
+dream|I had a good dream.|I dream about flying.
+cream|I like ice cream.|Put cream on the pie.
+steam|Steam comes from the hot pot.|The train runs on steam.
+mean|What does this word mean?|It is not nice to be mean.
+seal|The seal claps its flippers.|A seal swims in the sea.
+meal|Dinner is my favorite meal.|We ate a big meal.
+east|The sun comes up in the east.|We drove east to the city.
+rain|I hear the rain.|The rain makes puddles.
+train|The train goes fast.|We rode on a train.
+brain|I think with my brain.|Your brain is in your head.
+chain|The bike has a chain.|She wears a gold chain.
+pain|I have a pain in my tooth.|The pain went away.
+paint|I paint a picture.|The paint is still wet.
+tail|The dog wags its tail.|A cat has a long tail.
+mail|I got a letter in the mail.|The mail comes at noon.
+nail|Hit the nail with a hammer.|I broke my nail.
+snail|A snail is very slow.|The snail hides in its shell.
+sail|The boat has a white sail.|We sail across the lake.
+wait|Wait for me!|We wait for the bus.
+paid|I paid for the toy.|Mom paid at the store.
+braid|She has a long braid.|I can braid my hair.
+drain|Water goes down the drain.|The drain is clogged.
+day|Today is a sunny day.|I had a great day.
+play|Let's play outside.|I play with my friends.
+say|What did you say?|Say please and thank you.
+way|Which way do we go?|This is the way home.
+hay|Horses eat hay.|The barn is full of hay.
+stay|Stay here with me.|We stay home when it rains.
+tray|Put the cups on the tray.|The tray is full of cookies.
+may|May I have a cookie?|You may go outside.
+pay|I pay with coins.|We pay for the food.
+clay|I made a bowl out of clay.|The clay is soft.
+gray|The elephant is gray.|The sky is gray today.
+spray|Spray the plants with water.|I spray the window to clean it.
+boat|The boat floats on the water.|We rode in a boat.
+coat|Put on your coat.|My coat is warm.
+goat|The goat eats grass.|A goat has two horns.
+road|Cars drive on the road.|Look both ways on the road.
+toad|A toad hops in the garden.|The toad has bumpy skin.
+soap|Wash your hands with soap.|The soap smells good.
+loaf|We baked a loaf of bread.|Cut the loaf into slices.
+toast|I eat toast for breakfast.|Put jam on the toast.
+coach|The coach helps our team.|My coach blew the whistle.
+roast|We roast marshmallows.|The roast is in the oven.
+float|Boats float on water.|I float on my back.
+foam|The waves have white foam.|The soap made foam.
+soak|Soak the beans in water.|I soak in the tub.
+load|The truck has a big load.|Load the toys into the box.
+goal|I kicked a goal.|My goal is to learn to swim.
+snow|The snow is cold.|We play in the snow.
+grow|Plants grow in the sun.|I will grow tall.
+low|The plane flew low.|The shelf is low.
+row|Sit in the front row.|Row the boat.
+show|Show me your drawing.|We watched a puppet show.
+slow|A turtle is slow.|Slow down, please.
+blow|Blow out the candles.|I blow bubbles.
+crow|A crow is a black bird.|The crow sat on the fence.
+glow|The stars glow at night.|My toy can glow in the dark.
+throw|Throw the ball to me.|I throw rocks in the pond.
+mow|We mow the grass.|Dad will mow the lawn.
+yellow|The sun is yellow.|I have a yellow duck.
+window|Open the window.|I look out the window.
+pillow|My pillow is soft.|I rest my head on a pillow.
+car|We ride in the car.|The car is red.
+star|I see a star in the sky.|You get a gold star.
+far|The moon is far away.|How far can you jump?
+jar|The jam is in a jar.|Open the jar, please.
+farm|Cows and pigs stay on a farm.|We visited a farm.
+arm|I hurt my arm.|Raise your arm.
+park|We play at the park.|Park the car here.
+dark|It is dark at night.|I am not afraid of the dark.
+bark|Dogs bark at cats.|The tree has rough bark.
+shark|A shark has sharp teeth.|The shark swims fast.
+barn|The horse sleeps in the barn.|The barn is red.
+yarn|Grandma knits with yarn.|The cat plays with yarn.
+cart|Push the cart at the store.|The horse pulls a cart.
+art|I love art class.|We made art with paint.
+start|Let's start the game.|The race will start soon.
+hard|The rock is hard.|I work hard at school.
+card|I made a card for you.|Pick a card.
+yard|We play in the yard.|The dog runs in the yard.
+scarf|I wear a scarf in winter.|My scarf is long and warm.
+fork|I eat with a fork.|The fork is next to the plate.
+corn|I like to eat corn.|The corn is yellow.
+horn|Honk the horn.|A rhino has a big horn.
+born|The baby was born today.|I was born in the spring.
+torn|My shirt is torn.|The page was torn.
+storm|The storm was loud.|A storm is coming.
+short|My hair is short.|This pencil is too short.
+sport|My favorite sport is soccer.|Swimming is a fun sport.
+fort|We built a fort with pillows.|The fort has tall walls.
+north|Birds fly north in spring.|It is cold up north.
+porch|We sit on the porch.|The cat sleeps on the porch.
+torch|The torch lit up the cave.|He held the torch high.
+cord|Plug in the cord.|The lamp has a long cord.
+cork|The bottle has a cork.|A cork floats on water.
+thorn|A rose has a sharp thorn.|The thorn poked my finger.
+her|I gave her a flower.|That is her hat.
+fern|A fern is a green plant.|The fern grows in the shade.
+herd|A herd of cows ate grass.|We saw a herd of elephants.
+perch|The bird sat on a perch.|Birds perch on the wire.
+river|Fish swim in the river.|We crossed the river.
+never|I never give up.|Never touch a hot stove.
+under|The cat hid under the bed.|I looked under the table.
+winter|It snows in winter.|Winter is cold.
+sister|My sister is kind.|I play with my sister.
+finger|I cut my finger.|Point with your finger.
+silver|The spoon is silver.|I won a silver medal.
+number|Pick a number.|Seven is my favorite number.
+bird|The bird sings a song.|A bird built a nest.
+girl|The girl rode her bike.|That girl is my friend.
+shirt|I wear a blue shirt.|My shirt has buttons.
+dirt|Plants grow in dirt.|My hands are full of dirt.
+first|I was first in line.|This is my first day.
+third|I came in third place.|This is my third cookie.
+stir|Stir the soup.|I stir the paint.
+skirt|She wore a pink skirt.|My skirt twirls when I spin.
+chirp|Birds chirp in the morning.|I hear a cricket chirp.
+swirl|Swirl the paint around.|The ice cream has a swirl.
+twirl|I twirl like a dancer.|Watch me twirl around.
+turn|Turn the page.|It is my turn.
+burn|Do not burn the toast.|The fire will burn all night.
+hurt|I hurt my knee.|Does your tooth hurt?
+fur|The cat has soft fur.|A bear has thick fur.
+surf|I surf on the waves.|We play in the surf.
+curl|I curl up in bed.|She has a curl in her hair.
+church|The church has a tall bell.|We sang at church.
+nurse|The nurse helped me feel better.|A nurse works at the hospital.
+purse|Mom keeps her keys in her purse.|The purse is red.
+burst|The balloon burst.|I burst out laughing.
+burger|I ate a burger for lunch.|The burger has cheese.
+moon|The moon is bright tonight.|I see the moon.
+food|I love good food.|The food is on the table.
+zoo|We saw a lion at the zoo.|The zoo has many animals.
+boot|I lost my boot.|My boot is full of mud.
+spoon|I eat soup with a spoon.|Stir it with a spoon.
+pool|I swim in the pool.|The pool is cold.
+roof|The cat is on the roof.|Rain falls on the roof.
+broom|Sweep the floor with a broom.|The broom is in the closet.
+room|My room is clean.|This room is big.
+tooth|I lost a tooth.|My tooth is loose.
+cool|The water is cool.|That is a cool toy.
+tool|A hammer is a tool.|Pick the right tool.
+soon|We will eat soon.|See you soon.
+zoom|The cars zoom by.|I zoom down the slide.
+hoop|Throw the ball in the hoop.|I spin a hula hoop.
+scoop|I want one scoop of ice cream.|Scoop the sand into the bucket.
+goose|The goose honks loudly.|A goose swims in the pond.
+moose|A moose has big antlers.|The moose walked in the woods.
+boo|The ghost said boo.|I jumped out and yelled boo.
+book|I got a new book.|This book has pictures.
+look|Look at the stars.|Look both ways.
+cook|I help cook dinner.|The cook made soup.
+hook|Hang your coat on the hook.|The fish bit the hook.
+took|I took a nap.|She took my hand.
+foot|I hopped on one foot.|My foot fits in the shoe.
+good|You are a good friend.|The soup tastes good.
+wood|The table is made of wood.|We put wood on the fire.
+hood|Pull up your hood.|My coat has a hood.
+stood|I stood on one leg.|We stood in line.
+shook|I shook the rattle.|The dog shook off the water.
+wool|Sheep give us wool.|My hat is made of wool.
+out|Let's go out to play.|Take the trash out.
+loud|The drum is loud.|Do not be so loud.
+cloud|I see a white cloud.|The cloud looks like a bunny.
+house|My house has a red door.|We painted the house blue.
+mouse|The mouse ate the cheese.|A mouse is small.
+round|A ball is round.|The table is round.
+sound|I hear a sound.|What is that sound?
+found|I found my shoe.|She found a penny.
+ground|The leaf fell to the ground.|Sit on the ground.
+mouth|Open your mouth wide.|I chew with my mouth shut.
+south|Birds fly south in winter.|We drove south to the beach.
+shout|Do not shout inside.|I shout for joy.
+count|I can count to ten.|Count the apples.
+couch|We sit on the couch.|The dog sleeps on the couch.
+proud|I am proud of you.|She felt proud of her work.
+cow|The cow says moo.|A cow gives milk.
+how|How are you today?|Show me how to do it.
+now|It is time to go now.|I am ready now.
+wow|Wow, that is a big cake!|I said wow when I saw it.
+down|Sit down, please.|The ball rolled down the hill.
+town|Our town has a big park.|Let's walk to town.
+brown|The bear is brown.|I have brown shoes.
+crown|The king wears a crown.|Her crown is made of gold.
+clown|The clown made me laugh.|A clown has a red nose.
+owl|An owl says hoot.|The owl sleeps in the day.
+howl|Wolves howl at the moon.|I heard a dog howl.
+growl|Bears growl loudly.|I heard the dog growl.
+flower|The flower smells sweet.|I picked a flower.
+shower|I take a shower.|A rain shower passed by.
+coin|I found a coin.|Flip the coin.
+oil|Cook the egg in oil.|The car needs oil.
+boil|Boil the water for pasta.|The soup began to boil.
+soil|Plants grow in soil.|The soil is wet.
+point|Point to the red one.|The pencil has a sharp point.
+join|Come join our game.|I want to join the team.
+foil|Wrap the food in foil.|The foil is shiny.
+coil|The snake curled into a coil.|Coil the rope up.
+spoil|Do not spoil the surprise.|Milk will spoil in the sun.
+noise|What is that noise?|The truck makes a loud noise.
+boy|The boy kicked the ball.|That boy is my brother.
+toy|This is my favorite toy.|I got a new toy.
+joy|The puppy jumps for joy.|Singing brings me joy.
+enjoy|I enjoy playing outside.|We enjoy a good story.
+cowboy|The cowboy rides a horse.|A cowboy wears a big hat.
+soy|I drink soy milk.|Soy sauce is salty.
